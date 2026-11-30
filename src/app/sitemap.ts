@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const inCat = ALL_ARTICLES.filter((a) => a.category === c.name);
     return {
       url: `${SITE.url}/categoria/${c.slug}/`,
-      lastModified: newest(inCat.map((a) => a.updated)),
+      lastModified: newest([c.reviewedAt, ...inCat.map((a) => a.updated)]),
       changeFrequency: "weekly" as const,
       priority: 0.7,
     };

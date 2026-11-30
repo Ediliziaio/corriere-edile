@@ -6,6 +6,7 @@ import ArticleCard, { articleUrl } from "@/components/ArticleCard";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
 import { getArticlesByCategory } from "@/data/fullArticles";
 import { CATEGORY_LIST, categoryUrl, getCategoryBySlug } from "@/lib/categories";
+import { CATEGORY_READING_PATHS } from "@/data/categoryReadingPaths";
 
 /**
  * Pagina categoria — hub editoriale per il crawl flow:
@@ -27,13 +28,13 @@ export async function generateMetadata({
   const category = getCategoryBySlug(slug);
   if (!category) return { title: "Categoria non trovata" };
   return {
-    title: category.name,
+    title: category.seoTitle,
     description: category.description,
     alternates: { canonical: categoryUrl(category.slug) },
     openGraph: {
       type: "website",
       url: absUrl(categoryUrl(category.slug)),
-      title: `${category.name} | Corriere Edile`,
+      title: `${category.seoTitle} | Corriere Edile`,
       description: category.description,
       images: [
         {
@@ -46,7 +47,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${category.name} | Corriere Edile`,
+      title: `${category.seoTitle} | Corriere Edile`,
       description: category.description,
       images: [`/images/og/categoria-${category.slug}.jpg`],
     },
@@ -63,10 +64,11 @@ export default async function CategoryPage({
   if (!category) notFound();
 
   const articles = getArticlesByCategory(category.name);
+  const readingPath = CATEGORY_READING_PATHS[category.slug];
   // Con trailing slash: identico al rel=canonical emesso dai metadata
   const canonical = absUrl(categoryUrl(category.slug));
 
-  // CollectionPage + ItemList: la griglia diventa eleggibile per caroselli/sitelinks in SERP
+  // Descrive la raccolta visibile; non promette specifici risultati di ricerca.
   const jsonLdBlocks = [
     {
       "@context": "https://schema.org",
@@ -80,6 +82,7 @@ export default async function CategoryPage({
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
+      numberOfItems: articles.length,
       itemListElement: articles.map((a, i) => ({
         "@type": "ListItem",
         position: i + 1,
@@ -114,11 +117,27 @@ export default async function CategoryPage({
 
         <header className="mb-8 border-b-2 border-gold-500 pb-4">
           <h1 className="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">{category.name}</h1>
-          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{category.description}</p>
+          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{category.introduction}</p>
           <p className="mt-2 text-sm font-semibold text-gold-600">
             {articles.length} {articles.length === 1 ? "articolo" : "articoli"} in questa sezione
           </p>
         </header>
+
+        {readingPath && (
+          <section aria-labelledby="percorso-lettura" className="mb-8 border-b border-border pb-6">
+            <h2 id="percorso-lettura" className="font-serif text-2xl font-bold text-navy-900">{readingPath.title}</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{readingPath.introduction}</p>
+            <ol className="mt-4 max-w-3xl list-decimal space-y-4 pl-5 leading-relaxed">
+              {readingPath.steps.map((step) => (
+                <li key={step.slug}>
+                  <strong>{step.label}.</strong>{" "}
+                  <Link href={articleUrl(step.slug)} className="font-semibold text-navy-900 underline">{step.link}</Link>
+                  <p className="mt-1 text-muted-foreground">{step.description}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
         {category.slug === "normativa" && (
           <section aria-labelledby="percorso-documenti" className="mb-8 border-b border-border pb-6">
