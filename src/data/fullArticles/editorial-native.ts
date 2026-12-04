@@ -2780,190 +2780,319 @@ export const editorialNative: FullArticle[] = [
     "sponsor": "Innovasol"
   },
   {
-    "slug": "green-energy-group-progettare-la-ricarica-pensando-allimmobile",
-    "category": "Prodotti & Materiali",
-    "title": "Green Energy Group: colonnine di ricarica per casa e azienda",
-    "metaTitle": "Green Energy Group: colonnine di ricarica per veicoli",
-    "metaDescription": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
-    "keywords": [
-      "Green Energy Group",
-      "colonnine di ricarica",
-      "ricarica veicoli elettrici",
-      "fotovoltaico e ricarica"
-    ],
-    "subtitle": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
-    "excerpt": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
-    "published": "2026-10-22T07:18:01Z",
-    "updated": "2026-11-18",
-    "readingTime": 4,
-    "author": {
-      "name": "Redazione Corriere Edile",
-      "role": "Redazione",
-      "bio": "La redazione di Corriere Edile."
+  "slug": "green-energy-group-progettare-la-ricarica-pensando-allimmobile",
+  "category": "Prodotti & Materiali",
+  "title": "Green Energy Group: colonnine di ricarica per casa e azienda",
+  "metaTitle": "Green Energy Group: colonnine di ricarica per veicoli",
+  "metaDescription": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
+  "keywords": [
+    "Green Energy Group",
+    "colonnine di ricarica",
+    "ricarica veicoli elettrici",
+    "fotovoltaico e ricarica"
+  ],
+  "subtitle": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
+  "excerpt": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
+  "published": "2026-10-22T07:18:01Z",
+  "updated": "2026-12-04",
+  "readingTime": 16,
+  "author": {
+    "name": "Redazione Corriere Edile",
+    "role": "Redazione",
+    "bio": "La redazione di Corriere Edile."
+  },
+  "image": "/images/articoli/green-energy-group-progettare-la-ricarica-pensando-allimmobile.jpg",
+  "imageAlt": "Casa illustrativa con fotovoltaico, accumulo e ricarica, non una realizzazione documentata di Green Energy Group",
+  "imageCaption": "Illustrazione generata con IA. Non rappresenta un intervento reale dell’azienda.",
+  "summary": [
+    "Il punto di ricarica va valutato nel luogo in cui sarà utilizzato. Le abitudini del veicolo e le condizioni dell’immobile aiutano a impostare la richiesta."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Green Energy Group propone colonnine di ricarica per veicoli elettrici, da valutare per la casa e per gli spazi aziendali. La scelta riguarda sia il dispositivo sia il parcheggio in cui sarà utilizzato: contano il veicolo, il tempo di sosta e il rapporto con gli altri consumi dell’edificio."
     },
-    "image": "/images/articoli/green-energy-group-progettare-la-ricarica-pensando-allimmobile.jpg",
-    "imageAlt": "Casa illustrativa con fotovoltaico, accumulo e ricarica, non una realizzazione documentata di Green Energy Group",
-    "imageCaption": "Illustrazione generata con IA. Non rappresenta un intervento reale dell’azienda.",
-    "summary": [
-      "Il punto di ricarica va valutato nel luogo in cui sarà utilizzato. Le abitudini del veicolo e le condizioni dell’immobile aiutano a impostare la richiesta."
-    ],
-    "body": [
-      {
-        "type": "p",
-        "text": "Green Energy Group propone colonnine di ricarica per veicoli elettrici, da valutare per la casa e per gli spazi aziendali. La scelta riguarda sia il dispositivo sia il parcheggio in cui sarà utilizzato: contano il veicolo, il tempo di sosta e il rapporto con gli altri consumi dell’edificio."
-      },
-      {
-        "type": "p",
-        "text": "Un posto privato, un’autorimessa condivisa e l’area di un’attività hanno usi diversi. Per definire il progetto è utile descrivere chi utilizzerà la ricarica e quando il veicolo sarà presente. La verifica dell’impianto e delle condizioni del luogo permette poi di individuare una configurazione adatta, invece di scegliere soltanto una potenza di catalogo."
-      },
-      {
-        "type": "h2",
-        "id": "sezione-1",
-        "text": "La posizione come informazione iniziale"
-      },
-      {
-        "type": "p",
-        "text": "Indica il luogo previsto, gli accessi e la normale disposizione del veicolo. Aggiungi i documenti disponibili sugli impianti senza intervenire sulle apparecchiature per raccogliere dati. Se l'area è condivisa, descrivi questa condizione e chiedi quali verifiche e interlocutori siano necessari."
-      },
-      {
-        "type": "p",
-        "text": "Non serve arrivare con un tracciato tecnico già deciso. È invece utile distinguere il luogo desiderato dalle possibilità da accertare, evitando che una preferenza venga interpretata come soluzione già verificata."
-      },
-      {
-        "type": "h2",
-        "id": "sezione-4",
-        "text": "Raccontare l'utilizzo del veicolo"
-      },
-      {
-        "type": "p",
-        "text": "Annota quando il mezzo rimane presso l'immobile e quali esigenze di utilizzo hai normalmente. Segnala se il progetto riguarda un veicolo già presente o un acquisto futuro. Una richiesta così formulata aiuta a discutere funzioni e configurazione senza partire soltanto dal valore di potenza mostrato in una scheda prodotto."
-      },
-      {
-        "type": "p",
-        "text": "Nel confronto con Green Energy Group, domanda come verranno descritte le opere e le eventuali funzioni di gestione. Ogni caratteristica che ti interessa dovrebbe essere identificata nell'offerta, con le condizioni applicabili alla soluzione proposta."
-      },
-      {
-        "type": "h2",
-        "id": "sezione-7",
-        "text": "Collegare installazione e consegna"
-      },
-      {
-        "type": "p",
-        "text": "Chiedi quali documenti e istruzioni riceverai e chi sarà il riferimento per l'utilizzo successivo. Se l'intervento deve essere coordinato con altri lavori, indica il loro stato e fai emergere le informazioni ancora mancanti prima dell'ordine."
-      },
-      {
-        "type": "p",
-        "text": "Puoi conoscere la proposta dalla pagina colonnine di Green Energy Group. Presentare veicolo, parcheggio e documenti disponibili offre una base concreta al primo contatto: aiuta a ragionare su un servizio inserito nell'immobile, non su un dispositivo acquistato separatamente dal luogo in cui dovrà funzionare."
-      },
-      {
-        "type": "h2",
-        "id": "approfondimento-0",
-        "text": "La prima informazione è come viene usato il parcheggio"
-      },
-      {
-        "type": "p",
-        "text": "Indica chi utilizzerà il punto di ricarica, quando il mezzo è normalmente presente e quali spostamenti deve poter effettuare dopo la sosta. Se l'area è condivisa, segnala quali informazioni possiedi sulla sua gestione, senza presumere autorizzazioni non verificate. La pagina Green Energy Group dedicata alle colonnine presenta soluzioni di ricarica: per discutere un progetto specifico occorre però rendere riconoscibili condizioni dell'immobile ed esigenze degli utilizzatori."
-      },
-      {
-        "type": "h2",
-        "id": "approfondimento-2",
-        "text": "Collegare la richiesta agli altri usi dell'edificio"
-      },
-      {
-        "type": "p",
-        "text": "Raccogli documenti disponibili e descrivi quali utilizzi coincidono con la possibile ricarica. Non scegliere una potenza soltanto in base a un valore visto in una scheda commerciale. Chiedi quali verifiche siano pertinenti all'impianto e come verrà valutata la gestione delle richieste contemporanee. Una proposta leggibile distingue informazioni osservate, condizioni da accertare e funzioni comprese nella soluzione. I limiti non devono essere ricostruiti dall'utilizzatore dopo l'installazione."
-      },
-      {
-        "type": "table",
-        "head": [
-          "Elemento del progetto",
-          "Informazione da discutere"
+    {
+      "type": "p",
+      "text": "Un posto privato, un’autorimessa condivisa e l’area di un’attività hanno usi diversi. Per definire il progetto è utile descrivere chi utilizzerà la ricarica e quando il veicolo sarà presente. La verifica dell’impianto e delle condizioni del luogo permette poi di individuare una configurazione adatta, invece di scegliere soltanto una potenza di catalogo."
+    },
+    {
+      "type": "h2",
+      "id": "sezione-1",
+      "text": "La posizione come informazione iniziale"
+    },
+    {
+      "type": "p",
+      "text": "Indica il luogo previsto, gli accessi e la normale disposizione del veicolo. Aggiungi i documenti disponibili sugli impianti senza intervenire sulle apparecchiature per raccogliere dati. Se l'area è condivisa, descrivi questa condizione e chiedi quali verifiche e interlocutori siano necessari."
+    },
+    {
+      "type": "p",
+      "text": "Non serve arrivare con un tracciato tecnico già deciso. È invece utile distinguere il luogo desiderato dalle possibilità da accertare, evitando che una preferenza venga interpretata come soluzione già verificata."
+    },
+    {
+      "type": "h2",
+      "id": "sezione-4",
+      "text": "Raccontare l'utilizzo del veicolo"
+    },
+    {
+      "type": "p",
+      "text": "Annota quando il mezzo rimane presso l'immobile e quali esigenze di utilizzo hai normalmente. Segnala se il progetto riguarda un veicolo già presente o un acquisto futuro. Una richiesta così formulata aiuta a discutere funzioni e configurazione senza partire soltanto dal valore di potenza mostrato in una scheda prodotto."
+    },
+    {
+      "type": "p",
+      "text": "Nel confronto con Green Energy Group, domanda come verranno descritte le opere e le eventuali funzioni di gestione. Ogni caratteristica che ti interessa dovrebbe essere identificata nell'offerta, con le condizioni applicabili alla soluzione proposta."
+    },
+    {
+      "type": "h2",
+      "id": "sezione-7",
+      "text": "Collegare installazione e consegna"
+    },
+    {
+      "type": "p",
+      "text": "Chiedi quali documenti e istruzioni riceverai e chi sarà il riferimento per l'utilizzo successivo. Se l'intervento deve essere coordinato con altri lavori, indica il loro stato e fai emergere le informazioni ancora mancanti prima dell'ordine."
+    },
+    {
+      "type": "p",
+      "text": "Puoi conoscere la proposta dalla pagina colonnine di Green Energy Group. Presentare veicolo, parcheggio e documenti disponibili offre una base concreta al primo contatto: aiuta a ragionare su un servizio inserito nell'immobile, non su un dispositivo acquistato separatamente dal luogo in cui dovrà funzionare."
+    },
+    {
+      "type": "h2",
+      "id": "approfondimento-0",
+      "text": "La prima informazione è come viene usato il parcheggio"
+    },
+    {
+      "type": "p",
+      "text": "Indica chi utilizzerà il punto di ricarica, quando il mezzo è normalmente presente e quali spostamenti deve poter effettuare dopo la sosta. Se l'area è condivisa, segnala quali informazioni possiedi sulla sua gestione, senza presumere autorizzazioni non verificate. La pagina Green Energy Group dedicata alle colonnine presenta soluzioni di ricarica: per discutere un progetto specifico occorre però rendere riconoscibili condizioni dell'immobile ed esigenze degli utilizzatori."
+    },
+    {
+      "type": "h2",
+      "id": "approfondimento-2",
+      "text": "Collegare la richiesta agli altri usi dell'edificio"
+    },
+    {
+      "type": "p",
+      "text": "Raccogli documenti disponibili e descrivi quali utilizzi coincidono con la possibile ricarica. Non scegliere una potenza soltanto in base a un valore visto in una scheda commerciale. Chiedi quali verifiche siano pertinenti all'impianto e come verrà valutata la gestione delle richieste contemporanee. Una proposta leggibile distingue informazioni osservate, condizioni da accertare e funzioni comprese nella soluzione. I limiti non devono essere ricostruiti dall'utilizzatore dopo l'installazione."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Elemento del progetto",
+        "Informazione da discutere"
+      ],
+      "rows": [
+        [
+          "Sosta del veicolo",
+          "Orari e disponibilità richiesta alla partenza"
         ],
-        "rows": [
-          [
-            "Sosta del veicolo",
-            "Orari e disponibilità richiesta alla partenza"
-          ],
-          [
-            "Area di installazione",
-            "Accessi, percorso e condizioni da verificare"
-          ],
-          [
-            "Edificio",
-            "Altri utilizzi e documenti disponibili"
-          ]
+        [
+          "Area di installazione",
+          "Accessi, percorso e condizioni da verificare"
+        ],
+        [
+          "Edificio",
+          "Altri utilizzi e documenti disponibili"
         ]
-      },
-      {
-        "type": "h2",
-        "id": "approfondimento-5",
-        "text": "Un esempio: il mezzo rientra quando la casa è occupata"
-      },
-      {
-        "type": "p",
-        "text": "Se il veicolo viene collegato al rientro della famiglia, la richiesta si inserisce in un momento in cui possono essere attivi altri utilizzi. Non è un motivo per ricavare da soli una configurazione: è uno scenario da descrivere a chi segue la valutazione. Chiedi quali modalità siano previste e come vengano comprese dall'utilizzatore. L'esempio è organizzativo e non rappresenta una prestazione garantita o una regola valida per ogni impianto domestico."
-      },
-      {
-        "type": "h2",
-        "id": "approfondimento-7",
-        "text": "Chiarire comandi, accessi e documenti"
-      },
-      {
-        "type": "p",
-        "text": "Prima di approvare, domanda come verrà avviata o gestita la ricarica nella configurazione proposta e chi potrà utilizzare le funzioni previste. Se sono presenti servizi digitali, chiarisci le modalità di consegna degli accessi autorizzati. Conserva identificativi e istruzioni con i riferimenti per l'assistenza. La semplicità non consiste soltanto nel collegare il mezzo: consiste nel poter capire il comportamento del sistema e formulare una richiesta precisa quando qualcosa richiede un chiarimento."
-      },
-      {
-        "type": "h2",
-        "id": "servizio-azienda",
-        "text": "Ricarica e fotovoltaico nello stesso progetto"
-      },
-      {
-        "type": "p",
-        "text": "Se nell’immobile è già presente un impianto fotovoltaico, segnala questa informazione nel primo contatto con Green Energy Group. La ricarica può essere discussa insieme alla produzione e agli altri utilizzi elettrici, mantenendo chiari gli orari in cui il mezzo resta parcheggiato. Anche senza fotovoltaico, il punto di partenza rimane l’uso reale: un’auto che rientra la sera, un mezzo aziendale fermo durante il giorno o più utilizzatori della stessa area pongono domande diverse. La proposta deve spiegare come verrà utilizzato il sistema, quali funzioni comprende e quali verifiche sono necessarie prima dell’installazione."
-      },
-      {
-        "type": "h2",
-        "id": "informazioni-azienda",
-        "text": "Informazioni e contatti"
-      },
-      {
-        "type": "p",
-        "text": "[Richiedi informazioni a Green Energy Group](https://greenenergygroup.it/contatti/ \"sponsored\")"
-      },
-      {
-        "type": "h2",
-        "id": "letture-correlate",
-        "text": "Approfondimenti nella testata"
-      },
-      {
-        "type": "list",
-        "items": [
-          "[Fotovoltaico in edilizia 2026: incentivi, obblighi e opportunità per le imprese](/articolo/fotovoltaico-edilizia-2026-incentivi/)",
-          "[Efficienza energetica nei condomini: gli interventi che aumentano il valore degli immobili](/articolo/efficienza-energetica-condomini-2026/)"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "approfondimento-5",
+      "text": "Un esempio: il mezzo rientra quando la casa è occupata"
+    },
+    {
+      "type": "p",
+      "text": "Se il veicolo viene collegato al rientro della famiglia, la richiesta si inserisce in un momento in cui possono essere attivi altri utilizzi. Non è un motivo per ricavare da soli una configurazione: è uno scenario da descrivere a chi segue la valutazione. Chiedi quali modalità siano previste e come vengano comprese dall'utilizzatore. L'esempio è organizzativo e non rappresenta una prestazione garantita o una regola valida per ogni impianto domestico."
+    },
+    {
+      "type": "h2",
+      "id": "approfondimento-7",
+      "text": "Chiarire comandi, accessi e documenti"
+    },
+    {
+      "type": "p",
+      "text": "Prima di approvare, domanda come verrà avviata o gestita la ricarica nella configurazione proposta e chi potrà utilizzare le funzioni previste. Se sono presenti servizi digitali, chiarisci le modalità di consegna degli accessi autorizzati. Conserva identificativi e istruzioni con i riferimenti per l'assistenza. La semplicità non consiste soltanto nel collegare il mezzo: consiste nel poter capire il comportamento del sistema e formulare una richiesta precisa quando qualcosa richiede un chiarimento."
+    },
+    {
+      "type": "h2",
+      "id": "servizio-azienda",
+      "text": "Ricarica e fotovoltaico nello stesso progetto"
+    },
+    {
+      "type": "p",
+      "text": "Se nell’immobile è già presente un impianto fotovoltaico, segnala questa informazione nel primo contatto con Green Energy Group. La ricarica può essere discussa insieme alla produzione e agli altri utilizzi elettrici, mantenendo chiari gli orari in cui il mezzo resta parcheggiato. Anche senza fotovoltaico, il punto di partenza rimane l’uso reale: un’auto che rientra la sera, un mezzo aziendale fermo durante il giorno o più utilizzatori della stessa area pongono domande diverse. La proposta deve spiegare come verrà utilizzato il sistema, quali funzioni comprende e quali verifiche sono necessarie prima dell’installazione."
+    },
+    {
+      "type": "h2",
+      "id": "informazioni-azienda",
+      "text": "Informazioni e contatti"
+    },
+    {
+      "type": "p",
+      "text": "[Richiedi informazioni a Green Energy Group](https://greenenergygroup.it/contatti/ \"sponsored\")"
+    },
+    {
+      "type": "h2",
+      "id": "letture-correlate",
+      "text": "Approfondimenti nella testata"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Fotovoltaico in edilizia 2026: incentivi, obblighi e opportunità per le imprese](/articolo/fotovoltaico-edilizia-2026-incentivi/)",
+        "[Efficienza energetica nei condomini: gli interventi che aumentano il valore degli immobili](/articolo/efficienza-energetica-condomini-2026/)"
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "scheda-confronto-proposte-ricarica",
+      "text": "Una scheda per confrontare due proposte di ricarica sullo stesso immobile"
+    },
+    {
+      "type": "p",
+      "text": "Prima di confrontare le proposte, consegna ai referenti una descrizione identica del contesto: posto previsto, utilizzo del veicolo, documenti disponibili e punti ancora da verificare. Se un interlocutore ragiona su una posizione e l’altro su un’alternativa diversa, le due offerte non descrivono lo stesso intervento. La differenza va resa esplicita prima di confrontare le cifre, senza presumere che tutto ciò che non è scritto sia compreso."
+    },
+    {
+      "type": "table",
+      "caption": "Traccia di confronto organizzativo: le soluzioni tecniche devono essere verificate dai professionisti incaricati.",
+      "head": [
+        "Voce da confrontare",
+        "Cosa annotare per ogni proposta",
+        "Quando chiedere un chiarimento"
+      ],
+      "rows": [
+        [
+          "Posizione e utilizzo",
+          "Area considerata, veicolo e condizioni d’uso comunicate",
+          "Le alternative partono da luoghi o abitudini differenti"
+        ],
+        [
+          "Attività comprese",
+          "Forniture e lavorazioni indicate nell’offerta",
+          "Un’attività necessaria non è descritta"
+        ],
+        [
+          "Informazioni mancanti",
+          "Documento o verifica richiesti, con referente",
+          "Una conclusione dipende da un dato ancora assente"
+        ],
+        [
+          "Interfacce con altri lavori",
+          "Attività da coordinare e interlocutori coinvolti",
+          "Sono previsti interventi su superfici o impianti"
+        ],
+        [
+          "Consegna e assistenza",
+          "Documentazione prevista e canale di contatto",
+          "Non è chiaro a chi rivolgersi per un problema"
         ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Posso scegliere una colonnina dal solo valore di potenza?",
-        "a": "Quel valore non descrive da solo il progetto dell'immobile. Condividi esigenze e condizioni disponibili e chiedi le verifiche pertinenti alla configurazione e all'impianto."
-      },
-      {
-        "q": "Come descrivo un parcheggio condiviso?",
-        "a": "Indica come viene utilizzato e quali informazioni o documenti possiedi. Mantieni visibili le questioni organizzative o autorizzative ancora da verificare con i soggetti pertinenti."
-      },
-      {
-        "q": "La ricarica richiede sempre un'app?",
-        "a": "Dipende dalla soluzione proposta. Chiedi quali comandi e modalità di accesso siano compresi e come verranno spiegati e consegnati agli utilizzatori autorizzati."
-      }
-    ],
-    "tags": [
-      "Prodotti & Materiali"
-    ],
-    "related": [
-      "fotovoltaico-edilizia-2026-incentivi",
-      "efficienza-energetica-condomini-2026"
-    ],
-    "sponsor": "Green Energy Group"
-  }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Per usare la scheda, dedica una riga a ogni differenza. Collega l’annotazione alla versione del documento e riporta la risposta del referente senza modificarne il significato. Se una lavorazione sarà quantificata soltanto dopo una verifica, registrala come condizione aperta. Questo evita di presentare come definitivo un totale che dipende ancora da informazioni da raccogliere. Il confronto non assegna punteggi tecnici e non individua automaticamente la proposta migliore."
+    },
+    {
+      "type": "p",
+      "text": "Un esempio illustrativo: il proprietario preferisce una posizione vicina al parcheggio abituale, ma una proposta considera un punto diverso. La prima domanda non è quale soluzione sia più economica: è capire quale posizione venga effettivamente valutata e quali conseguenze debbano essere verificate. Dopo il chiarimento, aggiorna entrambe le alternative usando la stessa descrizione del luogo. Non ricavare da questa traccia percorsi, potenze o dimensionamenti: questi aspetti richiedono le verifiche di competenza."
+    },
+    {
+      "type": "p",
+      "text": "La scheda può essere portata al confronto con Green Energy Group insieme ai documenti già disponibili. Serve a rendere leggibili richieste e differenze, lasciando ai referenti tecnici le valutazioni sull’impianto. Se una decisione cambia, conserva il riferimento precedente come superato e rendi riconoscibile la versione che deve essere discussa. Il risultato utile è sapere quali informazioni sono confermate e quale domanda impedisce ancora di chiudere il confronto."
+    },
+    {
+      "type": "h2",
+      "id": "tre-contesti-uso-ricarica",
+      "text": "Tre descrizioni d’uso da tenere separate"
+    },
+    {
+      "type": "p",
+      "text": "Per preparare il confronto è utile scrivere una descrizione d’uso prima di elencare i prodotti. Nell’abitazione privata racconta quando il veicolo è normalmente presente, dove viene parcheggiato e quali cambiamenti dell’immobile sono già previsti. Se non conosci un dato, segnala che manca: il referente potrà spiegare quali informazioni servano per procedere. Una giornata ideale non descrive necessariamente le abitudini della famiglia, quindi indica anche le situazioni ricorrenti che rendono diverso l’utilizzo del posto auto."
+    },
+    {
+      "type": "p",
+      "text": "In uno spazio condiviso, distingui chi utilizza l’area da chi può dare informazioni sulle sue condizioni. Prepara una descrizione degli accessi e delle attività che convivono nello stesso luogo, senza presentare come già approvata una modifica ancora da discutere. Il confronto iniziale può servire proprio a individuare gli interlocutori e i documenti mancanti. Non trasformare il possesso di una fotografia o di una chiave in una conferma delle possibilità di intervento."
+    },
+    {
+      "type": "p",
+      "text": "Per un’attività aziendale, separa invece le esigenze di mezzi del personale, veicoli di servizio e visitatori. Sono esempi di utilizzo da descrivere, non configurazioni tecniche pronte. Indica chi dovrà gestire le richieste quotidiane, come vengono segnalate le difficoltà e chi può autorizzare cambiamenti organizzativi. Se una proposta parte soltanto dal numero di posti disponibili, chiedi come tenga conto delle situazioni d’uso effettivamente comunicate. La stessa quantità di veicoli non descrive da sola la stessa esigenza."
+    },
+    {
+      "type": "h2",
+      "id": "coordinamento-ricarica-lavori",
+      "text": "Coordinare la ricarica con i lavori già previsti"
+    },
+    {
+      "type": "p",
+      "text": "Quando sono previsti altri interventi, prepara una sequenza delle decisioni che coinvolgono più persone. Il punto utile non è stabilire da soli come realizzare un collegamento, ma capire quali informazioni debbano passare tra chi segue gli spazi e chi valuta l’impianto. Se una superficie sarà completata prima del confronto sulla ricarica, porta questa circostanza ai referenti prima di considerare definitiva la programmazione."
+    },
+    {
+      "type": "p",
+      "text": "Raccogli soltanto i documenti che hai già a disposizione e rendili riconoscibili per data e contenuto. Una pianta non aggiornata può mostrare una posizione che non esiste più; una proposta precedente può riferirsi a un uso diverso del parcheggio. Accompagna quindi gli allegati con una nota che dica cosa rappresentano e cosa potrebbe essere cambiato. La selezione delle informazioni serve a formulare domande migliori, senza attribuire a un documento un valore che nessuno ha verificato."
+    },
+    {
+      "type": "p",
+      "text": "Per ogni punto di contatto, scrivi chi deve fornire una risposta e chi dovrà riceverla. Un accordo espresso soltanto durante una telefonata può non arrivare a chi organizza le altre lavorazioni. Chiedi un riepilogo quando la risposta modifica il perimetro o la sequenza discussa. Se la decisione resta aperta, riportala come tale insieme al passaggio che dipende dal chiarimento. Questo aiuta a distinguere una scadenza desiderata da un programma che i soggetti coinvolti hanno effettivamente concordato."
+    },
+    {
+      "type": "h2",
+      "id": "esempio-informazioni-ricarica",
+      "text": "Un esempio di confronto con informazioni incomplete"
+    },
+    {
+      "type": "p",
+      "text": "Immagina un’attività che chieda una proposta per la ricarica nel parcheggio, senza aver ancora deciso chi utilizzerà il servizio. Il primo documento può contenere una posizione preferita e una descrizione delle abitudini dei mezzi, ma non una valutazione definitiva dell’impianto. È un esempio illustrativo di raccolta delle informazioni: non rappresenta una realizzazione o un risultato commerciale di Green Energy Group."
+    },
+    {
+      "type": "p",
+      "text": "Durante il confronto emergono due usi differenti: il mezzo di servizio resta fermo in alcuni periodi della giornata, mentre i visitatori hanno soste variabili. La richiesta utile è chiarire quali condizioni debbano essere considerate nella valutazione e quali informazioni vadano approfondite. Se l’azienda sceglie di iniziare da un solo utilizzo, il perimetro deve dirlo. Una possibile estensione futura non dovrebbe essere descritta come attività già compresa nell’intervento iniziale."
+    },
+    {
+      "type": "p",
+      "text": "La scheda finale dell’esempio separa quindi uso attuale, ipotesi futura e verifiche aperte. Accanto a ogni risposta conserva il riferimento al documento che la contiene. Se manca un’informazione, indica come verrà raccolta e chi deve esaminarla; non completare il campo con una supposizione per rendere il foglio apparentemente completo. Il vantaggio organizzativo è poter ricostruire perché una proposta è stata formulata in quel modo e quali domande impediscano ancora di confrontarla con un’alternativa."
+    },
+    {
+      "type": "h2",
+      "id": "domande-consegna-ricarica",
+      "text": "Preparare le domande per la consegna e l’assistenza"
+    },
+    {
+      "type": "p",
+      "text": "Prima di chiudere il confronto, chiedi come verrà presentato il funzionamento della soluzione e quali documenti saranno consegnati secondo il perimetro concordato. Una lista di domande è utile anche al referente dell’immobile: chi dovrà usare il servizio potrebbe non aver partecipato alla scelta. Distingui perciò le informazioni necessarie per l’utilizzo quotidiano da quelle che richiedono l’intervento dei soggetti tecnici competenti."
+    },
+    {
+      "type": "p",
+      "text": "Annota quali contatti usare per chiedere chiarimenti, quali riferimenti permettano di identificare la configurazione installata e dove sarà conservata la documentazione ricevuta. Non occorre stabilire in questa guida quali attività un utilizzatore possa eseguire sul dispositivo: la documentazione pertinente e le indicazioni dei professionisti incaricati devono guidare quel passaggio. La scheda organizzativa serve a sapere dove trovare le informazioni, non a sostituirle."
+    },
+    {
+      "type": "p",
+      "text": "Se la proposta comprende un servizio di assistenza, confronta ciò che è scritto con ciò di cui hai bisogno: modalità di contatto, informazioni da fornire e attività descritte. Chiedi il significato delle condizioni che non riesci a ricostruire, invece di dedurre una copertura dalla sola parola “assistenza”. Per una modifica successiva dell’uso del parcheggio, conserva i riferimenti del progetto discusso e descrivi il cambiamento al referente. In questo modo la valutazione riparte dalle condizioni reali e dalla documentazione disponibile, senza presumere che una scelta precedente copra automaticamente ogni nuovo scenario."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Posso scegliere una colonnina dal solo valore di potenza?",
+      "a": "Quel valore non descrive da solo il progetto dell'immobile. Condividi esigenze e condizioni disponibili e chiedi le verifiche pertinenti alla configurazione e all'impianto."
+    },
+    {
+      "q": "Come descrivo un parcheggio condiviso?",
+      "a": "Indica come viene utilizzato e quali informazioni o documenti possiedi. Mantieni visibili le questioni organizzative o autorizzative ancora da verificare con i soggetti pertinenti."
+    },
+    {
+      "q": "La ricarica richiede sempre un'app?",
+      "a": "Dipende dalla soluzione proposta. Chiedi quali comandi e modalità di accesso siano compresi e come verranno spiegati e consegnati agli utilizzatori autorizzati."
+    },
+    {
+      "q": "La scheda di confronto sostituisce il progetto della ricarica?",
+      "a": "No. Organizza il confronto tra richieste e proposte, ma non stabilisce posizione tecnica, potenza o dimensionamento. Le scelte sull’impianto restano ai professionisti incaricati."
+    }
+  ],
+  "tags": [
+    "Prodotti & Materiali"
+  ],
+  "related": [
+    "fotovoltaico-edilizia-2026-incentivi",
+    "efficienza-energetica-condomini-2026"
+  ],
+  "sponsor": "Green Energy Group"
+}
 ];
