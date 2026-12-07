@@ -15,15 +15,15 @@ export default function Footer() {
           <Link href="/" aria-label="Corriere Edile — homepage">
             <img
               src="/logo.png"
-              alt="Corriere Edile — il portale delle costruzioni"
+              alt="Corriere Edile — imprese e appalti"
               className="h-12 w-auto rounded bg-white p-1"
               width={180}
               height={60}
             />
           </Link>
           <p className="text-sm leading-relaxed text-navy-200">
-            La testata tecnica di chi il cantiere lo vive: norme spiegate come si applicano,
-            adempimenti, posa a regola d'arte e prezzi reali dei materiali.
+            La testata sulle imprese di costruzione e sugli appalti: gare, subappalti, codice dei
+            contratti pubblici e andamento del mercato, spiegati per chi lavora nelle imprese.
           </p>
           {/* Nessuna icona social finche' i profili non esistono: erano quattro
               link morti ripetuti su ogni pagina del sito. */}

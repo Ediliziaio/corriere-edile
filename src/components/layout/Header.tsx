@@ -76,7 +76,7 @@ export default function Header({ buildDate }: { buildDate: string }) {
           <Link href="/" aria-label="Corriere Edile — Torna alla homepage" className="shrink-0">
             <img
               src="/logo.png"
-              alt="Corriere Edile — il portale delle costruzioni"
+              alt="Corriere Edile — imprese e appalti"
               className="h-12 w-auto sm:h-16"
               width={240}
               height={80}

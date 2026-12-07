@@ -32,7 +32,7 @@ const sourceSans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Corriere Edile | Normativa, permessi e adempimenti in edilizia",
+    default: "Corriere Edile — Imprese, appalti e codice dei contratti",
     template: "%s | Corriere Edile",
   },
   description: SITE.description,
@@ -46,16 +46,15 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE.name,
     locale: "it_IT",
-    title: "Corriere Edile | Normativa, permessi e adempimenti in edilizia",
-    description:
-      "Normativa applicata all'edilizia: permessi CILA e SCIA, marcatura CE dei materiali, norme di sicurezza, gare d'appalto e posa a regola d'arte.",
+    title: "Corriere Edile — Imprese, appalti e codice dei contratti",
+    description: SITE.description,
     url: SITE.url,
-    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630, alt: "Corriere Edile — il portale delle costruzioni" }],
+    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630, alt: "Corriere Edile — imprese e appalti" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Corriere Edile | Normativa e adempimenti in edilizia",
-    description: "Permessi, marcatura CE, norme di sicurezza e adempimenti per imprese edili, serramentisti e progettisti.",
+    title: "Corriere Edile — Imprese, appalti e codice dei contratti",
+    description: SITE.description,
     images: ["/images/og-default.jpg"],
   },
   icons: {

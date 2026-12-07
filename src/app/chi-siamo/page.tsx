@@ -7,7 +7,7 @@ import { SITE, jsonLd, absUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Chi siamo",
   description:
-    "Corriere Edile: la redazione, la mission e la linea editoriale del portale di informazione per imprese edili, artigiani, serramentisti e professionisti delle costruzioni.",
+    "Corriere Edile scrive di imprese di costruzione e appalti: gare, subappalti, codice dei contratti e mercato. Di cosa ci occupiamo, per chi e con quale metodo.",
   alternates: { canonical: "/chi-siamo" },
 };
 
@@ -34,15 +34,14 @@ export default function ChiSiamo() {
       <LegalPage title="Chi siamo">
         <LegalSection id="mission" title="La nostra mission">
           <p>
-            <strong>Corriere Edile</strong> è il portale di informazione tecnica dedicato al mondo
-            delle costruzioni: notizie, normativa, bonus, mercato e prodotti spiegati con linguaggio
-            chiaro e verificabile, pensato per chi il cantiere lo vive ogni giorno.
+            <strong>Corriere Edile</strong> è la testata online sulle imprese di costruzione e sugli
+            appalti: gare pubbliche e private, subappalti, codice dei contratti pubblici,
+            qualificazione SOA, revisione prezzi e andamento del mercato delle costruzioni.
           </p>
           <p>
-            Ci rivolgiamo a <strong>imprese edili, artigiani, serramentisti, progettisti e
-            professionisti della filiera</strong>: il nostro obiettivo è trasformare decreti, norme
-            UNI e andamenti di mercato in informazione operativa, utile a decidere e a lavorare in
-            regola.
+            Scriviamo per <strong>titolari e uffici gare delle imprese edili, subappaltatori e
+            tecnici</strong> che preparano offerte o seguono i lavori: spieghiamo cosa chiede la norma,
+            quali documenti servono e quali scadenze rispettare, con i riferimenti alle fonti.
           </p>
         </LegalSection>
 
@@ -58,8 +57,8 @@ export default function ChiSiamo() {
         <LegalSection id="linea-editoriale" title="Linea editoriale">
           <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
             <li>
-              <strong>Verifica prima della pubblicazione:</strong> ogni articolo di normativa e fisco
-              cita le fonti ufficiali (Agenzia delle Entrate, ENEA, GSE, norme UNI) e viene aggiornato
+              <strong>Fonti indicate:</strong> ogni articolo su norme e gare cita le fonti ufficiali
+              (Gazzetta Ufficiale, ANAC, Ministero delle Infrastrutture, dati ISTAT e ANCE) e viene aggiornato
               quando la norma cambia — la data di revisione è sempre visibile.
             </li>
             <li>
@@ -67,9 +66,8 @@ export default function ChiSiamo() {
               operativa e chiudono con risposte alle domande più frequenti dei lettori.
             </li>
             <li>
-              <strong>Indipendenza:</strong> prove e confronti di prodotto sono realizzati dalla
-              redazione senza condizionamenti dei produttori; eventuali contenuti sponsorizzati sono
-              sempre contrassegnati.
+              <strong>Contenuti sponsorizzati:</strong> quando ci sono, sono sempre contrassegnati e
+              separati dagli articoli della redazione.
             </li>
             <li>
               <strong>Trasparenza pubblicitaria:</strong> gli spazi dedicati agli annunci sono sempre

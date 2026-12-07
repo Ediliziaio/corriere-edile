@@ -4,7 +4,7 @@ export const SITE = {
   url: "https://www.corrieredile.it",
   logo: "https://www.corrieredile.it/logo.png",
   description:
-    "Testata tecnica su normativa e adempimenti dell'edilizia: permessi CILA e SCIA, marcatura CE dei materiali, norme di sicurezza, gare d'appalto e posa a regola d'arte. Per imprese edili, serramentisti, direttori lavori e progettisti.",
+    "Gare d'appalto, subappalti, codice dei contratti pubblici e mercato delle imprese di costruzione: regole, scadenze e numeri per imprese edili e tecnici.",
 };
 
 /**

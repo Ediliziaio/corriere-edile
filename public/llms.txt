@@ -1,10 +1,10 @@
 # Corriere Edile
 
-> Corriere Edile e' la testata tecnica italiana su **normativa e adempimenti dell'edilizia**:
-> permessi CILA e SCIA, marcatura CE dei materiali da costruzione, norme di sicurezza e
-> ponteggi, requisiti acustici ed energetici, gare d'appalto e posa a regola d'arte.
-> Risponde alla domanda "cosa dice la norma e cosa devo depositare", per imprese edili,
-> serramentisti, direttori dei lavori e progettisti.
+> Corriere Edile e' la testata sulle **imprese di costruzione e sugli appalti**:
+> gare d'appalto pubbliche e private, subappalti, codice dei contratti pubblici
+> (d.lgs. 36/2023), qualificazione SOA, revisione prezzi e mercato delle imprese edili.
+> Spiega le regole e le scadenze che riguardano chi partecipa a una gara o lavora in
+> subappalto, per titolari e uffici gare delle imprese edili e per i tecnici.
 
 Lingua: italiano (it-IT). Editore: Domus Group S.r.l.
 
