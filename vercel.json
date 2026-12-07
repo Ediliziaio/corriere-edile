@@ -168,7 +168,22 @@
       "permanent": true
     },
     {
-      "source": "/autore/:slug*",
+      "source": "/autore",
+      "destination": "/chi-siamo/",
+      "permanent": true
+    },
+    {
+      "source": "/autore/",
+      "destination": "/chi-siamo/",
+      "permanent": true
+    },
+    {
+      "source": "/autore/:slug",
+      "destination": "/chi-siamo/",
+      "permanent": true
+    },
+    {
+      "source": "/autore/:slug/",
       "destination": "/chi-siamo/",
       "permanent": true
     }
