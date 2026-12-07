@@ -201,7 +201,7 @@ export default function TitoloEdilizioTool() {
               Rifai il test
             </button>
             <Link
-              href="/articolo/cila-scia-permessi-2026-guida-pratiche/"
+              href="https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/"
               className="text-sm font-semibold text-navy-900 underline hover:text-gold-600"
             >
               Leggi la guida completa ai titoli edilizi

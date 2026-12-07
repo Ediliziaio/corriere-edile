@@ -268,7 +268,7 @@ export const condono2027: FullArticle[] = [
       },
       {
         "type": "p",
-        "text": "Per approfondire il tema delle pratiche puoi leggere la guida a [CILA, SCIA e permessi edilizi](/articolo/cila-scia-permessi-2026-guida-pratiche/) e quella sul [Salva Casa e le irregolarità edilizie](/articolo/salva-casa-sanatoria-irregolarita-edilizie/). Il confronto con queste procedure serve a formulare domande migliori al professionista incaricato. Le condizioni di una specifica casa richiedono comunque l’esame dei suoi documenti, dello stato dei luoghi e delle discipline di settore eventualmente coinvolte."
+        "text": "Per approfondire il tema delle pratiche puoi leggere la guida a [CILA, SCIA e permessi edilizi](https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/) e quella sul [Salva Casa e le irregolarità edilizie](/articolo/salva-casa-sanatoria-irregolarita-edilizie/). Il confronto con queste procedure serve a formulare domande migliori al professionista incaricato. Le condizioni di una specifica casa richiedono comunque l’esame dei suoi documenti, dello stato dei luoghi e delle discipline di settore eventualmente coinvolte."
       },
       {
         "type": "h2",
@@ -339,7 +339,6 @@ export const condono2027: FullArticle[] = [
       "imprese edili"
     ],
     "related": [
-      "cila-scia-permessi-2026-guida-pratiche",
       "salva-casa-sanatoria-irregolarita-edilizie"
     ]
   }

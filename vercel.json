@@ -136,6 +136,16 @@
       "source": "/speciali-aziende",
       "destination": "/categoria/cantieri/",
       "permanent": true
+    },
+    {
+      "source": "/articolo/cila-scia-permessi-2026-guida-pratiche",
+      "destination": "https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/",
+      "permanent": true
+    },
+    {
+      "source": "/articolo/cila-scia-permessi-2026-guida-pratiche/",
+      "destination": "https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/",
+      "permanent": true
     }
   ]
 }

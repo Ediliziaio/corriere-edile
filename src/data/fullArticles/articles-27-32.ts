@@ -275,7 +275,7 @@ export const ARTICLES_27_32: FullArticle[] = [
       { q: "Quanto costa regolarizzare una difformità minore nel 2026?", a: "Per una difformità minore interna (tramezzi spostati, distribuzione diversa) si spendono indicativamente 800-1.800 euro di spese tecniche per rilievo e asseverazione, più un'oblazione comunale ridotta, spesso tra 250 e 1.500 euro a seconda del regolamento comunale. Scostamenti entro il 2% non richiedono alcuna sanatoria perché non costituiscono abuso." }
     ],
     tags: ["salva casa", "normativa", "sanatoria", "abusivismo", "stato legittimo"],
-    related: ["cila-scia-permessi-2026-guida-pratiche", "bonus-edilizi-2026-guida-completa", "ristrutturare-casa-2026-costi-guida"]
+    related: ["bonus-edilizi-2026-guida-completa", "ristrutturare-casa-2026-costi-guida"]
   },
   {
     slug: "mercato-immobiliare-2026-compravendite",
@@ -345,73 +345,4 @@ export const ARTICLES_27_32: FullArticle[] = [
     tags: ["mercato immobiliare", "compravendite", "prezzi", "mutui", "ristrutturazioni"],
     related: ["mercato-costruzioni-2026-previsioni", "ristrutturare-casa-2026-costi-guida", "migliori-imprese-costruzioni-italia-2026"]
   },
-  {
-    slug: "cila-scia-permessi-2026-guida-pratiche",
-    category: "Progetti",
-    title: "CILA, SCIA e permesso di costruire nel 2026: la guida alle pratiche edilizie",
-    metaTitle: "CILA, SCIA e permesso di costruire: guida 2026",
-    metaDescription: "CILA, SCIA o permesso di costruire? La guida 2026 ai titoli abilitativi: quando servono, costi, tempi, sanzioni ed errori da evitare per imprese e privati.",
-    keywords: ["CILA SCIA differenza", "permesso di costruire 2026", "pratiche edilizie guida", "titoli abilitativi edilizia", "CILA ristrutturazione quando serve"],
-    subtitle: "Edilizia libera, CILA, SCIA e permesso di costruire: la gerarchia dei titoli abilitativi dopo il Testo Unico e il Salva Casa, con costi, tempi e le sanzioni per chi sbaglia pratica.",
-    excerpt: "Quando basta la CILA, quando serve la SCIA e quando il permesso di costruire: la guida operativa 2026 ai titoli abilitativi con tabelle, costi e tempi reali.",
-    published: "2026-07-21T08:30:00+02:00",
-    updated: "2026-07-21T16:00:00+02:00",
-    readingTime: 12,
-    author: {
-      name: "Sara Colombo",
-      role: "Redattrice Cantieri & Progetti",
-      bio: "Ingegnere edile, segue da oltre dieci anni cantieri residenziali e pratiche urbanistiche. Per Corriere Edile cura le guide operative su ristrutturazioni, direzione lavori e gestione del cantiere."
-    },
-    image: "/images/articoli/cila-scia-permessi-2026-guida-pratiche.jpg",
-    imageAlt: "Progettista deposita la pratica edilizia CILA allo sportello unico edilizia di un Comune italiano",
-    imageCaption: "Scegliere il titolo abilitativo corretto è la prima decisione di ogni cantiere: sbagliarlo costa mesi e migliaia di euro.",
-    summary: [
-      "La gerarchia dei titoli abilitativi: edilizia libera (nessun titolo), CILA per manutenzioni straordinarie leggere, SCIA per interventi strutturali e nuovi volumi, permesso di costruire per nuove costruzioni e ristrutturazioni urbanistiche.",
-      "La CILA è immediata — i lavori possono partire alla presentazione — ma richiede l'asseverazione del tecnico e l'indicazione dei costi per le detrazioni fiscali.",
-      "La SCIA permette l'avvio immediato con responsabilità dell'ente di verificare entro 30 giorni; il permesso di costruire richiede invece un provvedimento espresso con tempi di 60-90 giorni e oltre.",
-      "Costi: CILA 800-1.800 euro di spese tecniche, SCIA 1.500-4.000 euro, permesso di costruire da 3.000 euro a salire più oneri di urbanizzazione e costo di costruzione.",
-      "Lavorare senza titolo o in difformità espone a sanzioni pecuniarie, ordine di ripristino e — dopo il Salva Casa — all'impossibilità di usare le procedure semplificate per le irregolarità gravi."
-    ],
-    body: [
-      { type: "h2", id: "gerarchia", text: "Quali sono i titoli abilitativi nel 2026? La gerarchia" },
-      { type: "p", text: "Il Testo Unico dell'edilizia (DPR 380/2001), aggiornato dalle semplificazioni degli ultimi anni e dal decreto Salva Casa, organizza gli interventi edilizi in quattro fasce crescenti di complessità amministrativa. Al primo livello l'attività edilizia libera: manutenzione ordinaria, piccole opere interne, tinteggiature, sostituzione di pavimenti e sanitari a parità di impianti — nessun titolo, nessun costo, solo il rispetto dei regolamenti e l'eventuale comunicazione al condominio. Al secondo la CILA, comunicazione asseverata per le manutenzioni straordinarie che non toccano parti strutturali né prospetti né superfici. Al terzo la SCIA, segnalazione certificata di inizio attività, per gli interventi che incidono su strutture, prospetti, sagoma o volumi entro i limiti della ristrutturazione edilizia. Al quarto il permesso di costruire, provvedimento amministrativo espresso, obbligatorio per nuove costruzioni e ristrutturazioni urbanistiche con modifiche sostanziali di destinazione, volumi o parametri. La scheda di riferimento per cittadini e imprese è pubblicata sul portale del [Governo](https://www.governo.it) e sui siti degli sportelli unici comunali." },
-      { type: "h2", id: "quando-cila", text: "Quando serve la CILA?" },
-      { type: "p", text: "La CILA — Comunicazione di Inizio Lavori Asseverata — copre il perimetro più frequentato del cantiere residenziale: spostamento di tramezzi, rifacimento di bagni e impianti, apertura o chiusura di porte interne, frazionamento o accorpamento di unità senza opere strutturali, realizzazione di opere interne come soppalchi leggeri non strutturali. La caratteristica che la rende strategica è la doppia funzione: titolo abilitativo e chiave di accesso alle detrazioni. Senza CILA — o, per i lavori più leggeri, senza la documentazione equipollente — Bonus ristrutturazioni, Ecobonus e Bonus mobili sono a rischio, perché l'[Agenzia delle Entrate](https://www.agenziaentrate.gov.it) richiede la dimostrazione della regolarità dell'intervento. La CILA va presentata prima dell'inizio dei lavori, è efficace immediatamente e deve riportare i dati dell'impresa esecutrice, il cronoprogramma e l'asseverazione del tecnico, che dopo il Salva Casa include la verifica dello stato legittimo dell'immobile." },
-      { type: "h2", id: "quando-scia", text: "Quando serve la SCIA?" },
-      { type: "p", text: "La SCIA interviene quando l'opera tocca gli elementi qualificanti dell'edificio: modifiche di prospetto (nuove aperture, ampliamento di finestre esistenti), interventi su parti strutturali (apertura di varchi in muri portanti, consolidamenti, sostituzione di solai), cambi di destinazione d'uso con opere, manufatti leggeri come tettoie e pensiline di dimensioni rilevanti, e le ristrutturazioni edilizie che mantengono sagoma e volumi. Il meccanismo è quello della segnalazione certificata: i lavori possono iniziare subito (o dopo il termine breve previsto in alcune fattispecie regionali), e l'ente ha 30 giorni per verifiche ed eventuale motivato provvedimento di divieto. La responsabilità si concentra sul tecnico asseveratore: una SCIA presentata per un intervento che richiedeva il permesso espone a sanzioni, ripristino e rischio penale. Per questo la classificazione dell'intervento va decisa in fase di progetto, magari con un pre-incontro allo sportello unico: la giurisprudenza sulla linea di confine tra SCIA e permesso è ampia e non sempre uniforme tra le regioni." },
-      { type: "h2", id: "quando-permesso", text: "Quando serve il permesso di costruire?" },
-      { type: "p", text: "Il permesso di costruire resta obbligatorio per le nuove costruzioni, per gli ampliamenti volumetrici, per le ristrutturazioni urbanistiche — quelle che cambiano volto all'organismo edilizio: sagoma diversa, aumento di unità, cambio di destinazione d'uso tra categorie funzionali rilevanti — e per gli interventi che modificano i parametri urbanistici. A differenza di CILA e SCIA non è una comunicazione ma un provvedimento: il Comune deve rilasciarlo espressamente, con istruttoria che coinvolge le commissioni per i vincoli e i pareri degli enti terzi (Soprintendenze, ASL, vigili del fuoco dove richiesti). I tempi normativi di 60-90 giorni sono raramente rispettati: nella pratica 2026 un permesso complesso richiede dai 4 ai 9 mesi, e nei Comuni con vincoli paesaggistici anche di più. Il permesso obbliga inoltre al pagamento degli oneri di urbanizzazione e del contributo sul costo di costruzione, calcolati secondo i regolamenti comunali." },
-      { type: "h2", id: "costi-tempi", text: "Quanto costano e quanto durano le pratiche nel 2026?" },
-      { type: "table", caption: "Titoli abilitativi a confronto nel 2026 (fonte: elaborazione Corriere Edile su tariffari professionali e regolamenti comunali; valori indicativi)", head: ["Titolo", "Interventi tipici", "Avvio lavori", "Spese tecniche", "Oneri comunali"], rows: [
-        ["Edilizia libera", "Manutenzione ordinaria, tinteggi, pavimenti", "Immediato", "—", "—"],
-        ["CILA", "Tramezzi, bagni, impianti, opere interne", "Immediato", "800-1.800 €", "Diritti 100-300 €"],
-        ["SCIA", "Strutture, prospetti, cambi d'uso con opere", "Immediato (verifiche 30 gg)", "1.500-4.000 €", "Diritti e oneri variabili"],
-        ["SCIA alternativa al PdC (superbonus e casi previsti)", "Ristrutturazioni rilevanti ammesse", "Immediato", "2.500-5.000 €", "Oneri ridotti o dovuti"],
-        ["Permesso di costruire", "Nuove costruzioni, ampliamenti, ristrutturazioni urbanistiche", "Dopo rilascio (4-9 mesi reali)", "da 3.000 € a salire", "Oneri urbanizzazione + costo di costruzione"],
-        ["CILA tardiva / regolarizzazione", "Opere già eseguite senza titolo", "—", "600-1.500 €", "Sanzione ridotta"]
-      ] },
-      { type: "quote", text: "Il 90% dei problemi che vedo in cantiere nasce da una pratica sbagliata o assente: imprese che partono 'tanto è una ristrutturazione', committenti che scoprono le sanzioni al rogito, tecnici chiamati a sanare l'insanabile. Il titolo giusto costa mille euro; quello sbagliato costa il cantiere.", author: "arch. Davide Ferri, direttore lavori e consulente di sportello unico edilizia" },
-      { type: "h2", id: "errori-sanzioni", text: "Errori da evitare e sanzioni: cosa rischia chi sbaglia pratica" },
-      { type: "list", items: [
-        "Partire senza titolo: lavori in assenza di CILA o SCIA espongono a sanzioni pecuniarie, sospensione e difficoltà di accesso alle detrazioni",
-        "Sbagliare la fascia: una CILA per un intervento da SCIA o una SCIA per un intervento da permesso rende l'opera abusiva, con ripristino o sanatoria onerosa",
-        "Difformità in corso d'opera: eseguire diverso dal progetto depositato, oltre le tolleranze del 2%, richiede variante prima del collaudo e dell'agibilità",
-        "Dimenticare la fine lavori: la comunicazione di fine lavori e l'aggiornamento catastale (DOCFA) chiudono la pratica; la loro assenza inquina lo stato legittimo",
-        "Trascurare i vincoli: paesaggistico, idrogeologico, sismico e culturale richiedono autorizzazioni aggiuntive indipendenti dal titolo edilizio",
-        "Non coinvolgere il condominio: nei lavori su parti comuni serve la delibera e la comunicazione all'amministratore, pena contestazioni e sospensioni",
-        "Sottovalutare l'agibilità: senza segnalazione certificata di agibilità l'immobile nuovo o ristrutturato non è utilizzabile né commerciabile a pieno titolo"
-      ] },
-      { type: "p", text: "Sul fronte sanzionatorio il quadro post-Salva Casa è più chiaro ma non più morbido: le irregolarità minori si regolarizzano con procedure semplificate e oblazioni ridotte, ma gli interventi eseguiti senza titolo quando il titolo era dovuto restano illeciti con sanzioni pecuniarie commisurate al profitto dell'opera e, nei casi gravi, profili penali. Per le imprese c'è un rischio aggiuntivo: la responsabilità solidale con il committente sulle comunicazioni obbligatorie e l'esposizione reputazionale nei controlli. La regola pratica resta quella di sempre: il tecnico si nomina prima di aprire il cantiere, non dopo il controllo." },
-      { type: "h2", id: "conclusioni", text: "Conclusioni: il titolo giusto è la prima lavorazione del cantiere" },
-      { type: "p", text: "CILA, SCIA e permesso di costruire non sono burocrazia accessoria: sono la cornice giuridica che rende l'intervento commerciabile, detraibile e difendibile. Nel 2026, con lo stato legittimo diventato perno delle pratiche e le procedure semplificate del Salva Casa che premiano la regolarità, la scelta del titolo corretto è una decisione tecnica ed economica: fatta bene costa poche migliaia di euro e qualche settimana; fatta male — o non fatta — può costare il valore dell'intera operazione immobiliare. La mappa è semplice: libera per l'ordinario, CILA per lo straordinario interno, SCIA per strutture e prospetti, permesso per volumi e trasformazioni. Quando il confine è incerto, lo sportello unico va interrogato prima, non dopo: la risposta scritta di un tecnico comunale è la migliore assicurazione del cantiere." }
-    ],
-    faqs: [
-      { q: "Qual è la differenza tra CILA e SCIA?", a: "La CILA copre le manutenzioni straordinarie che non toccano parti strutturali, prospetti e volumi (tramezzi, bagni, impianti). La SCIA serve per interventi su strutture, prospetti, sagoma o per cambi di destinazione d'uso con opere. Entrambe consentono l'avvio immediato, ma la SCIA prevede verifiche dell'ente entro 30 giorni e richiede elaborati strutturali dove pertinente." },
-      { q: "Quanto costa una CILA nel 2026?", a: "Tra 800 e 1.800 euro di spese tecniche (relazione asseverata, elaborati grafici, pratica allo sportello unico), più diritti comunali di segreteria tra 100 e 300 euro. La CILA è anche il titolo che apre l'accesso alle detrazioni fiscali, quindi il suo costo si ripaga con gli incentivi." },
-      { q: "Quanto tempo ci vuole per ottenere il permesso di costruire?", a: "I termini normativi sono 60-90 giorni, ma nella pratica del 2026 un permesso richiede da 4 a 9 mesi, di più nei Comuni con vincoli paesaggistici o istruttorie complesse. I lavori possono iniziare solo dopo il rilascio espresso, a differenza di CILA e SCIA." },
-      { q: "Cosa rischio se faccio lavori senza titolo abilitativo?", a: "Sanzioni pecuniarie commisurate all'intervento, ordine di ripristino o demolizione nei casi gravi, impossibilità di accedere alle detrazioni fiscali e problemi in caso di vendita (lo stato legittimo risulterebbe non conforme). Le irregolarità minori si possono regolarizzare con le procedure semplificate del Salva Casa, ma solo se rientrano nel perimetro delle difformità sanabili." }
-    ],
-    tags: ["pratiche edilizie", "CILA", "SCIA", "permesso di costruire", "progettazione"],
-    related: ["salva-casa-sanatoria-irregolarita-edilizie", "ristrutturare-casa-2026-costi-guida", "sicurezza-cantieri-2026-nuove-regole"]
-  }
 ];

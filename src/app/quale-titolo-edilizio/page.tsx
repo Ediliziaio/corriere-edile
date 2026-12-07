@@ -229,7 +229,7 @@ export default function QualeTitoloEdilizio() {
           <li>
             <Link
               className="underline hover:text-gold-600"
-              href="/articolo/cila-scia-permessi-2026-guida-pratiche/"
+              href="https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/"
             >
               CILA, SCIA e permesso di costruire nel 2026: la guida alle pratiche edilizie
             </Link>

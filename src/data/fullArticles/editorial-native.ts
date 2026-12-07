@@ -2366,7 +2366,7 @@ export const editorialNative: FullArticle[] = [
         "type": "list",
         "items": [
           "[Ristrutturare casa nel 2026: costi al metro quadro, tempi e errori da evitare](/articolo/ristrutturare-casa-2026-costi-guida/)",
-          "[CILA, SCIA e permesso di costruire nel 2026: la guida alle pratiche edilizie](/articolo/cila-scia-permessi-2026-guida-pratiche/)"
+          "[CILA, SCIA e permesso di costruire nel 2026: la guida alle pratiche edilizie](https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/)"
         ]
       }
     ],
@@ -2397,7 +2397,6 @@ export const editorialNative: FullArticle[] = [
     ],
     "related": [
       "ristrutturare-casa-2026-costi-guida",
-      "cila-scia-permessi-2026-guida-pratiche"
     ],
     "sponsor": null
   },

@@ -954,7 +954,6 @@ export const ARTICLES_33_40: FullArticle[] = [
       "riserve"
     ],
     related: [
-      "cila-scia-permessi-2026-guida-pratiche",
       "salva-casa-sanatoria-irregolarita-edilizie",
       "posa-in-opera-serramenti-uni-11673"
     ]
