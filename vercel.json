@@ -166,6 +166,11 @@
       "source": "/articolo/direttiva-case-green-2026-cosa-cambia/",
       "destination": "https://www.mediaedile.it/sostenibilita/direttiva-case-green-italia",
       "permanent": true
+    },
+    {
+      "source": "/autore/:slug*",
+      "destination": "/chi-siamo/",
+      "permanent": true
     }
   ]
 }

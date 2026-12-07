@@ -29,59 +29,9 @@ export interface AuthorProfile {
   sameAs?: string[];
 }
 
-export const AUTHORS: AuthorProfile[] = [
-  {
-    slug: "alberto-rinaldi",
-    name: "Alberto Rinaldi",
-    role: "Caporedattore Normativa & Fisco",
-    bio: "Giornalista edile con oltre quindici anni di esperienza, segue fisco agevolato e normativa tecnica per le principali testate di settore. Ha curato guide operative su detrazioni, adempimenti e Testo Unico dell'edilizia, con particolare attenzione all'applicazione pratica delle norme in cantiere.",
-    expertise: [
-      "Bonus edilizi e detrazioni fiscali",
-      "Testo Unico dell'edilizia",
-      "Pratiche edilizie (CILA, SCIA, permesso di costruire)",
-      "Adempimenti fiscali per imprese di costruzione",
-    ],
-    credentials: ["Giornalista pubblicista"],
-  },
-  {
-    slug: "chiara-bonomi",
-    name: "Chiara Bonomi",
-    role: "Redattrice Mercato & Imprese",
-    bio: "Si occupa di analisi di mercato, congiuntura delle costruzioni e dinamiche delle imprese edili. Collabora con centri studi e associazioni di categoria per la lettura dei dati su investimenti, compravendite e prezzi dei materiali.",
-    expertise: [
-      "Congiuntura del mercato delle costruzioni",
-      "Prezzi dei materiali da costruzione",
-      "Mercato immobiliare e compravendite",
-      "Analisi economica delle imprese edili",
-    ],
-  },
-  {
-    slug: "federico-salvetti",
-    name: "Federico Salvetti",
-    role: "Redattore Prodotti & Materiali tecnici",
-    bio: "Ingegnere dei materiali, scrive di serramenti, involucro edilizio e tecnologie per l'efficienza energetica. Ha lavorato in laboratori di prova e uffici tecnici, e valuta i prodotti sulla base di prestazioni dichiarate, certificazioni e comportamento reale in opera.",
-    expertise: [
-      "Serramenti e posa in opera (UNI 11673)",
-      "Materiali isolanti e involucro edilizio",
-      "Efficienza energetica degli edifici",
-      "Certificazioni e marcatura CE dei prodotti da costruzione",
-    ],
-    credentials: ["Ingegneria dei materiali"],
-  },
-  {
-    slug: "sara-colombo",
-    name: "Sara Colombo",
-    role: "Redattrice Cantieri & Progetti",
-    bio: "Architetto, segue cantieri, sicurezza e processi digitali di progettazione. Ha esperienza in direzione lavori e coordinamento della sicurezza in fase di progettazione ed esecuzione, e segue l'adozione del BIM nelle imprese e negli appalti pubblici.",
-    expertise: [
-      "Sicurezza nei cantieri (D.Lgs. 81/2008)",
-      "Direzione lavori e coordinamento sicurezza",
-      "BIM e digitalizzazione del cantiere",
-      "Rigenerazione urbana e riqualificazione",
-    ],
-    credentials: ["Architetto"],
-  },
-];
+// Gli articoli sono firmati dalla redazione: nessun profilo personale
+// finché non ci sono persone reali e verificabili da presentare.
+export const AUTHORS: AuthorProfile[] = [];
 
 /** URL canonico della pagina autore (sempre con trailing slash). */
 export function authorUrl(slug: string): string {

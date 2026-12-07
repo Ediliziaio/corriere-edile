@@ -14,9 +14,9 @@ export const ARTICLES_21_26: FullArticle[] = [
     updated: "2026-07-08T08:30:00+02:00",
     readingTime: 12,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/edilizia-2026-carenza-manodopera-cantieri.jpg",
     imageAlt: "Operai edili al lavoro su un cantiere italiano con ponteggio e gru a torre",
@@ -42,7 +42,7 @@ export const ARTICLES_21_26: FullArticle[] = [
       ] },
       { type: "h2", id: "cause-fenomeno", text: "Perché mancano gli operai: le cause del fenomeno" },
       { type: "p", text: "Le radici sono note ma si sono accumulate. La forza lavoro edile invecchia: l'età media degli operai italiani supera i 45 anni e nei prossimi cinque anni usciranno dal mercato più lavoratori di quanti ne entreranno. I giovani percepiscono il cantiere come faticoso, rischioso e poco attrattivo rispetto a logistica e servizi; gli istituti tecnici per geometri formano circa 20.000 diplomati l'anno, ma solo una parte entra stabilmente nel settore. Si aggiunge la strozzatura dei canali di ingresso regolare dall'estero: i lavoratori extracomunitari rappresentano già circa un quarto degli addetti, ma i tempi dei decreti flussi e le difficoltà di riconoscimento delle qualifiche rallentano le assunzioni, come segnalato anche nelle audizioni al [Ministero del Lavoro](https://www.lavoro.gov.it)." },
-      { type: "quote", text: "La carenza di manodopera non è più un problema di numeri ma di competenze: il cantiere del 2026 chiede operai che leggano un modello BIM, posino a regola d'arte nodi complessi e rispettino protocolli di sicurezza stringenti. Chi non investe in formazione oggi non aprirà cantieri domani.", author: "dott. Enrico Pogliani, esperto di mercato del lavoro nelle costruzioni e consulente di associazioni di categoria" },
+      { type: "quote", text: "La carenza di manodopera non è più un problema di numeri ma di competenze: il cantiere del 2026 chiede operai che leggano un modello BIM, posino a regola d'arte nodi complessi e rispettino protocolli di sicurezza stringenti. Chi non investe in formazione oggi non aprirà cantieri domani." },
       { type: "h2", id: "impatto-cantieri", text: "Qual è l'impatto su costi, tempi e sicurezza" },
       { type: "p", text: "Gli effetti si misurano in cantiere. I tempi di consegna delle opere residenziali si sono allungati in media del 10-15% rispetto al 2022, le retribuzioni contrattuali ed effettive crescono del 4-6% annuo e la competizione tra imprese per accaparrarsi le squadre migliori spinge i prezzi dei subappalti. Le stime di settore indicano un incremento del costo della manodopera del 18-25% in tre anni, superiore all'andamento dei materiali, che nel 2026 sono sostanzialmente stabili. C'è poi il capitolo sicurezza: cantieri a organico ridotto e ricorso a personale poco formato aumentano il rischio infortuni, su cui l'[INAIL](https://www.inail.it) mantiene alta l'attenzione con campagne di vigilanza mirate proprio al comparto costruzioni." },
       { type: "h2", id: "soluzioni-imprese", text: "Cosa possono fare le imprese: le soluzioni concrete" },
@@ -80,9 +80,9 @@ export const ARTICLES_21_26: FullArticle[] = [
     updated: "2026-07-11T08:00:00+02:00",
     readingTime: 11,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Ingegnere dei materiali, scrive di serramenti, involucro edilizio e tecnologie per l'efficienza energetica. Ha lavorato in laboratori di prova e uffici tecnici di produttori di sistemi per l'involucro."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/economia-circolare-cantiere-materiali-riciclati.jpg",
     imageAlt: "Impianto di riciclaggio di rifiuti da costruzione e demolizione con cumuli di aggregati riciclati",
@@ -109,7 +109,7 @@ export const ARTICLES_21_26: FullArticle[] = [
       ] },
       { type: "h2", id: "norme-cam", text: "Norme, CAM edilizia e tracciabilità: cosa sapere" },
       { type: "p", text: "L'impiego dei riciclati non è improvvisazione: serve la conformità al decreto End of Waste per gli aggregati, la marcatura CE2+ per gli usi previsti e le dichiarazioni ambientali di prodotto per dimostrare il contenuto di riciclato richiesto dai CAM. In cantiere la tracciabilità è diventata digitale: formulari elettronici, registri di carico e scarico e piattaforme che certificano la filiera del recupero. Le stazioni appaltanti, soprattutto nel pubblico, verificano in contabilità le quantità di materiale recuperato dichiarate in offerta: chi non documenta rischia contestazioni e trattenute. Fiere e convegni di settore, da [Ecomondo](https://www.ecomondo.com) in poi, hanno fatto da acceleratore culturale di questa transizione." },
-      { type: "quote", text: "Il riciclato in cantiere ha smesso di essere una scelta ideologica: oggi è un materiale con prezzo, certificazione e prestazione dichiarati. Il problema semmai è la filiera: gli impianti di recupero di qualità non sono ancora distribuiti in modo omogeneo sul territorio nazionale.", author: "ing. Laura Bennici, esperta di economia circolare applicata alle costruzioni" },
+      { type: "quote", text: "Il riciclato in cantiere ha smesso di essere una scelta ideologica: oggi è un materiale con prezzo, certificazione e prestazione dichiarati. Il problema semmai è la filiera: gli impianti di recupero di qualità non sono ancora distribuiti in modo omogeneo sul territorio nazionale." },
       { type: "h2", id: "vantaggi-imprese", text: "Vantaggi economici e ambientali per le imprese" },
       { type: "p", text: "I numeri spiegano il successo: usando aggregati riciclati nei riempimenti un'impresa risparmia in media il 15-30% sul costo degli inerti e il 20-40% sui conferimenti in discarica, oltre a guadagnare punteggi premiali nelle gare con criteri CAM. Sul fronte ambientale, ogni tonnellata di aggregato riciclato evita circa 40-50 kg di CO₂ rispetto al vergine e riduce la pressione sulle cave. Le stime di [ANCE](https://www.ance.it) e [CRESME](https://www.cresme.it) indicano che entro il 2030 la quota di materiali da recupero nelle costruzioni italiane potrebbe raddoppiare, trainata dagli appalti pubblici e dagli obiettivi climatici della filiera." },
       { type: "list", items: [
@@ -149,11 +149,11 @@ export const ARTICLES_21_26: FullArticle[] = [
   "published": "2026-07-15T09:00:00+02:00",
   "updated": "2026-11-09T09:00:00+01:00",
   "readingTime": 12,
-  "author": {
-    "name": "Sara Colombo",
-    "role": "Redattrice Cantieri & Progetti",
-    "bio": "Architetto, segue cantieri, sicurezza e processi digitali di progettazione. Ha esperienza in direzione lavori e coordinamento della sicurezza in fase di esecuzione."
-  },
+  author: {
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
+    },
   "image": "/images/articoli/cantiere-digitale-droni-sensori-monitoraggio.jpg",
   "imageAlt": "Drone in volo sopra un cantiere edile per rilievo fotogrammetrico con operai e gru sullo sfondo",
   "imageCaption": "Immagine illustrativa: un rilievo deve essere collegato a scopo, riferimenti e verifiche.",
@@ -400,9 +400,9 @@ export const ARTICLES_21_26: FullArticle[] = [
     updated: "2026-07-17T08:00:00+02:00",
     readingTime: 10,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Ingegnere dei materiali, scrive di serramenti, involucro edilizio e tecnologie per l'efficienza energetica. Ha lavorato in laboratori di prova e uffici tecnici di produttori di sistemi per l'involucro."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/klimahouse-2026-bolzano-anteprima.jpg",
     imageAlt: "Padiglione della fiera Klimahouse a Bolzano con visitatori tra gli stand di edilizia sostenibile",
@@ -427,7 +427,7 @@ export const ARTICLES_21_26: FullArticle[] = [
         ["Digitalizzazione e smart building", "BIM, BACS, gestione energetica degli edifici", "Progettisti, facility manager"],
         ["Costruire in legno", "X-lam, telai, prefabbricazione", "Costruttori, carpenterie"]
       ] },
-      { type: "quote", text: "Klimahouse è diventata il barometro della transizione edilizia italiana: ciò che si vede a Bolzano a gennaio, nei cantieri arriva nell'arco di due o tre anni. Per un'impresa vale come un corso di aggiornamento sul mercato che verrà.", author: "dott. Andrea Kuenzer, analista dell'edilizia sostenibile e osservatore delle fiere di settore" },
+      { type: "quote", text: "Klimahouse è diventata il barometro della transizione edilizia italiana: ciò che si vede a Bolzano a gennaio, nei cantieri arriva nell'arco di due o tre anni. Per un'impresa vale come un corso di aggiornamento sul mercato che verrà." },
       { type: "h2", id: "perche-andare", text: "Perché conviene a imprese e artigiani" },
       { type: "p", text: "Per un'impresa edile o un artigiano il valore di Klimahouse sta nella densità: in due giorni si incontrano i produttori che contano nella riqualificazione, si confrontano i sistemi costruttivi, si raccolgono listini e condizioni riservate alla fiera. Il programma culturale — oltre 150 appuntamenti tra convegni, workshop e visite guidate ai cantieri virtuosi dell'Alto Adige — offre crediti formativi per i professionisti e casi concreti replicabili. Le rassegne collaterali come Klimahouse Trends e i tour tecnici permettono di vedere le soluzioni montate in opera, non solo in catalogo." },
       { type: "list", items: [
@@ -464,9 +464,9 @@ export const ARTICLES_21_26: FullArticle[] = [
     updated: "2026-07-21T08:30:00+02:00",
     readingTime: 10,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/made-expo-2027-milano-anteprima.jpg",
     imageAlt: "Vista esterna del quartiere Fiera Milano Rho durante una manifestazione dedicata all'edilizia",
@@ -491,7 +491,7 @@ export const ARTICLES_21_26: FullArticle[] = [
         ["Cantiere e tecnologie", "Ponteggi, macchine, sicurezza, IoT", "Imprese, coordinatori della sicurezza"],
         ["Software e BIM", "Progettazione, gestione commesse, digital twin", "Progettisti, imprese strutturate"]
       ] },
-      { type: "quote", text: "MADE Expo torna in un anno spartiacque: nel 2027 la traiettoria Case Green sarà entrata nei decreti attuativi e il mercato chiederà risposte industriali, non promesse. La fiera sarà il luogo dove misurare chi è pronto davvero.", author: "dott. Federico Lanari, analista del mercato delle costruzioni e osservatore fieristico" },
+      { type: "quote", text: "MADE Expo torna in un anno spartiacque: nel 2027 la traiettoria Case Green sarà entrata nei decreti attuativi e il mercato chiederà risposte industriali, non promesse. La fiera sarà il luogo dove misurare chi è pronto davvero." },
       { type: "h2", id: "temi-2027", text: "Quali temi domineranno l'edizione 2027?" },
       { type: "p", text: "Tre questioni faranno da sfondo a ogni padiglione. La prima è la decarbonizzazione del patrimonio: con la direttiva Case Green recepita e gli obiettivi al 2030 che si avvicinano, la domanda di sistemi per la riqualificazione profonda — involucro, serramenti, pompe di calore, rinnovabili — sarà il baricentro dell'offerta. La seconda è l'industrializzazione: prefabbricazione, costruzione a secco e legno come risposta alla carenza di manodopera e ai tempi di cantiere. La terza è il digitale: BIM obbligatorio per fasce crescenti di appalti pubblici e cantieri monitorati con sensori e piattaforme cloud. Le stime di [CRESME](https://www.cresme.it) collocano nel triennio 2026-2028 un mercato italiano delle costruzioni sopra i 200 miliardi di euro annui, con la riqualificazione a fare da traino." },
       { type: "h2", id: "perche-partecipare", text: "Perché imprese e progettisti dovrebbero esserci" },

@@ -4,7 +4,7 @@ import { ChevronRight, Archive } from "lucide-react";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
 import { ALL_ARTICLES } from "@/data/fullArticles";
 import { CATEGORY_LIST, categoryUrl } from "@/lib/categories";
-import { AUTHORS, authorUrl, getAuthorByName } from "@/lib/authors";
+import { authorUrl, getAuthorByName } from "@/lib/authors";
 
 /**
  * Archivio completo — pagina di crawl.
@@ -177,24 +177,6 @@ export default function Archivio() {
           );
         })}
 
-        {/* Redazione */}
-        <section aria-labelledby="firme" className="mt-12">
-          <h2 id="firme" className="mb-3 border-b-2 border-navy pb-2 font-serif text-xl font-bold text-navy-800">
-            Le firme della redazione
-          </h2>
-          <ul className="flex flex-wrap gap-2">
-            {AUTHORS.map((a) => (
-              <li key={a.slug}>
-                <Link
-                  href={authorUrl(a.slug)}
-                  className="inline-block rounded-full border border-navy-200 bg-white px-4 py-1.5 text-sm font-semibold text-navy-700 hover:border-gold-500 hover:text-gold-600"
-                >
-                  {a.name} — {a.role}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
       </div>
     </>
   );

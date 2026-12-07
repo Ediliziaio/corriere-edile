@@ -25,9 +25,9 @@ export const ARTICLES_33_40: FullArticle[] = [
     updated: "2026-11-18T21:00:00+01:00",
     readingTime: 12,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Ingegnere dei materiali, scrive di serramenti, involucro edilizio e tecnologie per l'efficienza energetica. Ha lavorato in laboratori di prova e uffici tecnici, e valuta i prodotti sulla base di prestazioni dichiarate, certificazioni e comportamento reale in opera.",
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/marcatura-ce-prodotti-costruzione-dop.jpg",
     imageAlt:
@@ -244,9 +244,9 @@ export const ARTICLES_33_40: FullArticle[] = [
     updated: "2026-09-01T07:30:00+02:00",
     readingTime: 11,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Ingegnere dei materiali, scrive di serramenti, involucro edilizio e tecnologie per l'efficienza energetica. Ha lavorato in laboratori di prova e uffici tecnici, e valuta i prodotti sulla base di prestazioni dichiarate, certificazioni e comportamento reale in opera.",
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/pietra-naturale-cantiere-marcatura-ce-spessori.jpg",
     imageAlt:

@@ -304,9 +304,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-11-16",
     readingTime: 12,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/migliori-imprese-costruzioni-italia-2026.jpg",
     imageAlt: "Gru a torre sullo skyline di un grande cantiere infrastrutturale italiano gestito dalle principali imprese di costruzioni",
@@ -337,7 +337,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "La lettura della classifica conferma la polarizzazione del settore: da un lato Webuild, che da sola pesa quanto le successive cinque imprese messe insieme e opera ormai come player globale con commesse in Australia, Arabia Saudita e Stati Uniti; dall'altro un tessuto di imprese tra i 500 milioni e i 3 miliardi che presidiano il mercato domestico e le nicchie specialistiche. Tra queste, il modello cooperativo di CMB merita una nota: la cooperativa carpigiana ha chiuso il 2025 con un fatturato in crescita a doppia cifra, sostenuto dall'edilizia residenziale di qualità e dalla riqualificazione urbana, dimostrando che la scala media può restare competitiva con disciplina finanziaria e presidio territoriale." },
       { type: "h2", id: "quanto-vale-settore", text: "Quanto vale il settore delle costruzioni nel 2026?" },
       { type: "p", text: "Secondo le previsioni CRESME presentate al convegno di primavera, gli investimenti in costruzioni in Italia nel 2026 si attestano tra 230 e 240 miliardi di euro, con una flessione fisiologica del 2-4% rispetto al picco del 2024 dovuta alla fine degli incentivi straordinari sul residenziale. La composizione cambia però radicalmente: cala il residenziale privato incentivato, crescono le opere pubbliche (+8-10% annuo grazie al PNRR e al Fondo Complementare), le infrastrutture ferroviarie e gli interventi legati alla transizione energetica. ANCE stima che nel 2026 i cantieri di opere pubbliche attivi superino per la prima volta il valore di quelli privati, ribaltando la gerarchia storica del mercato." },
-      { type: "quote", text: "Il mercato italiano delle costruzioni è tornato a essere un mercato di commessa e non di incentivo. Chi ha investito in organizzazione, ingegneria e capacità finanziaria oggi raccoglie; chi viveva di bonus sta cercando di reinventarsi, non sempre con successo.", author: "dott. Emanuele Ricci, analista di un primario istituto di ricerca sulle costruzioni" },
+      { type: "quote", text: "Il mercato italiano delle costruzioni è tornato a essere un mercato di commessa e non di incentivo. Chi ha investito in organizzazione, ingegneria e capacità finanziaria oggi raccoglie; chi viveva di bonus sta cercando di reinventarsi, non sempre con successo." },
       { type: "h2", id: "bilanci-margini", text: "Cosa dicono i bilanci: margini, commesse e patrimonio" },
       { type: "p", text: "L'analisi dei margini racconta un settore risanato: l'EBITDA margin medio dei primi dieci gruppi è tornato nell'area del 7-9%, contro il 4-5% del decennio scorso. Tre fattori spiegano il miglioramento: la selezione delle commesse (si rinuncia a gare al ribasso), la revisione dei prezzi negli appalti pubblici introdotta dal Codice dei contratti, e il peso crescente di contratti EPC e project financing dove l'impresa controlla progettazione e rischi. Sul fronte patrimoniale resta però la fragilità delle imprese medio-piccole, che rappresentano il 95% del tessuto produttivo: per loro il 2026 porta il caro-crediti verso le stazioni appaltanti e la stretta sulle fideiussioni, tema su cui ANCE ha chiesto al Governo interventi urgenti." },
       { type: "h2", id: "estero", text: "Internazionalizzazione e grandi opere: dove guardano i gruppi" },
@@ -373,9 +373,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-06T15:30:00+02:00",
     readingTime: 10,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Tecnico dei materiali da costruzione, ha maturato esperienza pluriennale in laboratori di prova su serramenti e involucro edilizio. Scrive di norme di prodotto, posa in opera e prestazioni dei componenti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/posa-in-opera-serramenti-uni-11673.jpg",
     imageAlt: "Posa in opera qualificata di una finestra secondo la norma UNI 11673 con nastro autoespandente sul giunto di installazione",
@@ -406,7 +406,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "Il mercato dei sistemi di posa è maturato: accanto alle schiume poliuretaniche tradizionali — che restano ammesse ma da sole non garantiscono la tenuta all'aria — si sono affermati i sistemi a tenuta certificata: nastri autoespandenti precompressi conformi alla EN 12207, membrane acriliche e butiliche, rasanti impermeabili per le spallette e controtelai isolanti in materiale composito che eliminano il ponte termico perimetrale. Un punto spesso trascurato è la compatibilità: il sistema di posa va dichiarato dal produttore come compatibile con il materiale del telaio (PVC, alluminio, legno) e con i carichi previsti. Per i serramenti di grandi dimensioni — scorrevoli e vetrate, sempre più diffusi — la UNI 11673 richiede attenzione particolare alle dilatazioni: un profilo in PVC da 6 metri può dilatarsi di 10-12 mm tra estate e inverno, e un giunto progettato senza questo margine si deforma in pochi anni." },
       { type: "h2", id: "chi-puo-posare", text: "Chi può posare: qualifica e responsabilità in cantiere" },
       { type: "p", text: "La norma non introduce patentini obbligatori, ma il mercato sta andando in quella direzione: il sistema di qualifica dei posatori secondo lo schema EQF (European Qualification Framework), promosso da UNI con le associazioni di categoria, certifica competenze su tre livelli. Sempre più capitolati di committenti professionali — GDO, sanità, scuole, grandi condomini — richiedono posatori qualificati e dichiarazione di corretta posa a fine lavoro. Per il serramentista la qualifica è diventata un vantaggio competitivo concreto: consente di accedere a gare altrimenti precluse e di difendersi in caso di contestazioni, perché la documentazione di posa sposta l'onere della prova. Anche l'Ecobonus guarda in questa direzione: l'asseverazione [ENEA](https://www.enea.it) richiede valori di trasmittanza in opera che presuppongono una posa corretta, e i tecnici asseveratori chiedono sempre più spesso evidenze del giunto." },
-      { type: "quote", text: "Il 70% delle non conformità che riscontriamo in collaudo non riguarda la finestra ma il giunto: schiuma scoperta che si degrada in due estati, spallette senza rasatura, tasselli nel vuoto. La UNI 11673 esiste da anni: il problema è che in troppi capitolati la posa vale ancora una riga.", author: "ing. Marta Villa, consulente termotecnico e verificatore di involucri edilizi" },
+      { type: "quote", text: "Il 70% delle non conformità che riscontriamo in collaudo non riguarda la finestra ma il giunto: schiuma scoperta che si degrada in due estati, spallette senza rasatura, tasselli nel vuoto. La UNI 11673 esiste da anni: il problema è che in troppi capitolati la posa vale ancora una riga." },
       { type: "h2", id: "costi", text: "Quanto costa la posa in opera qualificata nel 2026?" },
       { type: "table", caption: "Costi indicativi della posa in opera qualificata (fonte: elaborazione Corriere Edile su listini e preventivi 2026)", head: ["Tipologia di posa", "Costo indicativo", "Cosa comprende"], rows: [
         ["Posa standard su controtelaio esistente", "40-70 €/ml di giunto", "Rimozione vecchio serramento, fissaggio, schiuma, sigillanti"],
@@ -443,9 +443,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-08T16:00:00+02:00",
     readingTime: 10,
     author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista tecnico con vent'anni di esperienza su normativa edilizia e contenzioso tecnico-legale. Coordina per Corriere Edile l'analisi di decreti, circolari e giurisprudenza che incidono su imprese e progettisti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/isolamento-acustico-edifici-normativa.jpg",
     imageAlt: "Verifica fonometrica in un edificio residenziale con fonometro per il controllo dei requisiti acustici passivi di legge",
@@ -471,7 +471,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "Va sottolineato un dettaglio che genera molti errori: i valori si riferiscono alle prestazioni in opera, non di laboratorio. Una parete certificata a 54 dB in laboratorio può scendere sotto i 50 dB in cantiere per le trasmissioni laterali attraverso solai, facciate e impianti. È il motivo per cui la progettazione acustica seria lavora sui nodi costruttivi e non solo sulla scheda del prodotto: i flanking, le trasmissioni laterali, sono responsabili della maggior parte dei fallimenti in collaudo." },
       { type: "h2", id: "collaudo", text: "Come funziona il collaudo acustico in opera" },
       { type: "p", text: "La verifica si esegue secondo la serie [UNI](https://www.uni.com) EN ISO 16283, con sorgenti di rumore normalizzate (dodecaedro omnidirezionale per l'aereo, macchina battente per il calpestio) e fonometri di classe 1 tarati. Per un edificio residenziale tipo, la campagna di misura su due-tre alloggi campione costa tra 1.500 e 4.000 euro e richiede una giornata di cantiere. La scelta dei campioni è strategica: la giurisprudenza ammette l'estensione del risultato alle unità omogenee, quindi conviene misurare le configurazioni peggiori — alloggi attigui ai vani scala, sotto gli impianti, al primo piano sulla strada. Un collaudo negativo non è la fine del mondo: esistono quasi sempre interventi correttivi mirati, ma costano in opera finita da 3 a 10 volte la prevenzione in fase di costruzione." },
-      { type: "quote", text: "Nelle verifiche che eseguiamo per conto dei tribunali, il 60% degli edifici costruiti tra il 1990 e il 2010 non rispetta almeno un requisito. Il dato confortante è che gli edifici progettati con cura acustica negli ultimi anni passano il collaudo al primo colpo: la tecnologia c'è, manca spesso la progettazione del nodo.", author: "ing. Roberto Azzali, tecnico competente in acustica e consulente in procedimenti giudiziari" },
+      { type: "quote", text: "Nelle verifiche che eseguiamo per conto dei tribunali, il 60% degli edifici costruiti tra il 1990 e il 2010 non rispetta almeno un requisito. Il dato confortante è che gli edifici progettati con cura acustica negli ultimi anni passano il collaudo al primo colpo: la tecnologia c'è, manca spesso la progettazione del nodo." },
       { type: "h2", id: "soluzioni", text: "Quali soluzioni tecniche funzionano davvero?" },
       { type: "list", items: [
         "Massetto flottante: materassino resiliente (lana di roccia, gomma, sughero da 5-25 mm) sotto il massetto, con banda perimetrale — riduce il calpestio di 15-25 dB",
@@ -511,9 +511,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-10T14:10:00+02:00",
     readingTime: 9,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/saie-2026-bologna-anteprima.jpg",
     imageAlt: "Visitatori ai padiglioni della fiera SAIE di Bologna dedicata alle costruzioni e al cantiere digitale",
@@ -548,7 +548,7 @@ export const ARTICLES_11_20: FullArticle[] = [
         ["Convegni e workshop", "Oltre 90", "Più di 100 appuntamenti"],
         ["Paesi rappresentati", "Oltre 25", "Focus su buyer internazionali"]
       ] },
-      { type: "quote", text: "SAIE è tornata a essere il luogo dove il settore decide cosa comprerà l'anno dopo. Non è una fiera di vetrina: le imprese vengono con il capo cantiere e il direttore tecnico, provano la macchina, testano il software e chiudono l'ordine in fiera. Chi vende innovazione in edilizia non può mancare.", author: "dott.ssa Chiara Venturi, responsabile di un'associazione di produttori di tecnologie per il cantiere" },
+      { type: "quote", text: "SAIE è tornata a essere il luogo dove il settore decide cosa comprerà l'anno dopo. Non è una fiera di vetrina: le imprese vengono con il capo cantiere e il direttore tecnico, provano la macchina, testano il software e chiudono l'ordine in fiera. Chi vende innovazione in edilizia non può mancare." },
       { type: "h2", id: "come-organizzarsi", text: "Come organizzare la visita: consigli pratici" },
       { type: "list", items: [
         "Registrarsi online in anticipo: l'ingresso per operatori è scontato e si evita la coda alle casse",
@@ -583,9 +583,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-13T09:40:00+02:00",
     readingTime: 11,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Tecnico dei materiali da costruzione, ha maturato esperienza pluriennale in laboratori di prova su serramenti e involucro edilizio. Scrive di norme di prodotto, posa in opera e prestazioni dei componenti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/case-prefabbricate-legno-2026.jpg",
     imageAlt: "Casa prefabbricata in legno a due piani con pannelli X-Lam in fase di montaggio in cantiere",
@@ -622,7 +622,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       ] },
       { type: "h2", id: "iter-pratiche", text: "Tempi, pratiche e fondazioni: come funziona l'iter" },
       { type: "p", text: "Dal punto di vista amministrativo una casa in legno è identica a una in muratura: serve il Permesso di Costruire (o la SCIA dove ammessa), il deposito strutturale al Genio Civile, la direzione lavori e il collaudo statico. Ciò che cambia è la sequenza produttiva: mentre la platea e le opere di fondazione vengono realizzate in cantiere (4-6 settimane), la struttura viene prodotta in fabbrica in parallelo, eliminando i tempi morti. Il montaggio avviene con gru in 2-4 settimane per una unifamiliare di 150 mq, seguito da copertura, serramenti, impianti e finiture. Un cronoprogramma realistico dal deposito del permesso: 2-3 mesi di progettazione esecutiva e produzione, 5-8 mesi totali fino alla consegna. La voce fondazioni merita attenzione: la leggerezza del legno consente platee meno impegnative, ma in terreni difficili i costi convergono verso quelli tradizionali." },
-      { type: "quote", text: "Il cliente che sceglie il legno nel 2026 non è più il sognatore ecologista: è il committente razionale che ha capito che il tempo è denaro e che una parete da 0,18 di trasmittanza gli taglia la bolletta per trent'anni. Il nostro problema oggi non è vendere il legno, è consegnare in tempo.", author: "ing. Andreas Hofer, direttore tecnico di un costruttore altoatesino di case in X-Lam" },
+      { type: "quote", text: "Il cliente che sceglie il legno nel 2026 non è più il sognatore ecologista: è il committente razionale che ha capito che il tempo è denaro e che una parete da 0,18 di trasmittanza gli taglia la bolletta per trent'anni. Il nostro problema oggi non è vendere il legno, è consegnare in tempo." },
       { type: "h2", id: "scegliere-costruttore", text: "Come scegliere il costruttore senza sbagliare" },
       { type: "p", text: "Il mercato conta oltre un centinaio di operatori, dalle grandi aziende mitteleuropee con stabilimenti in Italia — come [Rubner](https://www.rubner.com), [Wolf Haus](https://www.wolfhaus.it) e [Lignius](https://www.lignius.it) — ai piccoli produttori regionali. I criteri di selezione che contano: la solidità finanziaria (una casa in legno si paga in gran parte prima del montaggio: verificare fideiussioni sulle anticipazioni), la certificazione di prodotto (marcatura CE strutturale secondo ETA o EN 14080/14081, catena di custodia PEFC/FSC), le referenze visitabili e la copertura assicurativa postuma. Diffidare di due segnali: prezzi chiavi in mano sotto i 1.200 €/mq, che nascondono quasi sempre esclusioni, e l'assenza di un capitolato stratigrafico dettagliato delle pareti, perché è lì che si gioca la prestazione reale. Ultimo punto, spesso decisivo: chi progetta? Le aziende migliori hanno uffici tecnici interni che dialogano con il vostro progettista; le peggiori impongono il loro catalogo." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: il legno è maturo, la scelta va fatta con metodo" },
@@ -650,9 +650,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-14T18:20:00+02:00",
     readingTime: 12,
     author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista tecnico con vent'anni di esperienza su normativa edilizia e contenzioso tecnico-legale. Coordina per Corriere Edile l'analisi di decreti, circolari e giurisprudenza che incidono su imprese e progettisti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/superbonus-ultimi-cantieri-chiusura.jpg",
     imageAlt: "Cantiere Superbonus in fase di chiusura con ponteggi e cappotto termico su condominio italiano",
@@ -681,7 +681,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       ] },
       { type: "h2", id: "errori-decadenza", text: "Quali errori fanno decadere il beneficio" },
       { type: "p", text: "L'analisi dei primi atti di recupero dell'Agenzia delle Entrate e della giurisprudenza formatasi sui ricorsi disegna una mappa chiara dei punti critici. Al primo posto la difformità edilizia: opere realizzate diverse dal titolo presentato (ampliamenti non dichiarati, sagome modificate, destinazioni cambiate) invalidano la pratica a monte, perché la legge subordina l'agevolazione alla conformità urbanistica. Al secondo la congruità dei prezzi: asseverazioni con prezzi superiori ai massimali ENEA o ai prezziari di riferimento senza giustificazione tecnica documentata. Al terzo gli errori formali sui pagamenti: bonifici non parlanti, beneficiari incoerenti con le fatture, compensazioni spurie. Seguono i problemi di tempistica — comunicazioni ENEA oltre i 90 giorni, SAL maturati dopo le scadenze di legge — e, nei condomini, le delibere assembleari viziate o i riparti non conformi alle tabelle millesimali." },
-      { type: "quote", text: "Nelle pratiche che ci arrivano per il contenzioso, il 70% dei problemi nasce da un peccato originale: la CILA-S presentata frettolosamente nel 2021-2022, quando si correva a bloccare l'aliquota. Chi ha sanato in corso d'opera dorme tranquillo; chi ha rimandato scopre oggi che la sanatoria costa più del beneficio che salva.", author: "dott. Alessandro Ferrante, revisore legale e consulente fiscale specializzato in agevolazioni edilizie" },
+      { type: "quote", text: "Nelle pratiche che ci arrivano per il contenzioso, il 70% dei problemi nasce da un peccato originale: la CILA-S presentata frettolosamente nel 2021-2022, quando si correva a bloccare l'aliquota. Chi ha sanato in corso d'opera dorme tranquillo; chi ha rimandato scopre oggi che la sanatoria costa più del beneficio che salva." },
       { type: "h2", id: "cifre", text: "Quanto vale ancora il Superbonus: aliquote e massimali" },
       { type: "table", caption: "Schema riepilogativo delle aliquote Superbonus per anno di riferimento (fonte: elaborazione Corriere Edile su normativa vigente)", head: ["Anno di maturazione dei requisiti", "Aliquota", "Note operative"], rows: [
         ["Fino al 2022", "110%", "Pratiche concluse o in chiusura; controlli dell'Agenzia concentrati qui"],
@@ -717,9 +717,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-16T16:30:00+02:00",
     readingTime: 10,
     author: {
-      name: "Sara Colombo",
-      role: "Redattrice Cantieri & Progetti",
-      bio: "Ingegnere edile, segue da oltre dieci anni cantieri residenziali e pratiche urbanistiche. Per Corriere Edile cura le guide operative su ristrutturazioni, direzione lavori e gestione del cantiere."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/intelligenza-artificiale-cantieri-2026.jpg",
     imageAlt: "Ingegnere in cantiere con tablet e casco usa un software di intelligenza artificiale per il controllo dei lavori",
@@ -755,7 +755,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "I numeri di ritorno più credibili vengono dai processi amministrativi: un ufficio tecnico di tre persone che produce trenta preventivi l'anno può recuperare 600-900 ore annue, equivalenti a mezza unità di personale, reinvestibili in attività a valore. In cantiere i ritorni sono più difficili da isolare ma altrettanto reali: la video analisi riduce le sospensioni per violazioni ripetute e il contenzioso con i coordinatori; il controllo avanzamento automatico rende i SAL più rapidi e meno contestabili, accelerando i pagamenti. Il punto critico, ribadito da tutti gli operatori intervistati, è che l'AI non sostituisce la professionalità: sostituisce la trascrizione. Chi valida deve sapere il mestiere, altrimenti l'errore del modello diventa errore d'impresa." },
       { type: "h2", id: "ai-bim", text: "AI e BIM: la combinazione che cambia la progettazione" },
       { type: "p", text: "L'integrazione più strategica è quella tra modelli informativi e intelligenza artificiale. Con l'obbligo BIM esteso agli appalti sopra i 2 milioni di euro, i modelli IFC stanno diventando la base dati su cui gli algoritmi lavorano: clash detection assistita, verifica automatica della conformità a norme e capitolati, generazione di varianti con stima immediata di costi e impatti energetici. Le piattaforme più avanzate consentono già di interrogare il modello in linguaggio naturale — «quanti metri di tramezzature mancano al completamento del terzo piano?» — ricevendo risposte agganciate agli oggetti del modello. Per le imprese che partecipano a gare BIM, questa capacità si traduce in offerte più rapide e più accurate: un vantaggio competitivo concreto in un mercato dove il ribasso fine a se stesso non paga più." },
-      { type: "quote", text: "Il primo anno abbiamo sbagliato tutto: abbiamo comprato gli strumenti prima di riordinare i dati. Poi abbiamo capito la regola: prima il gestionale pulito, poi il BIM, poi l'AI. Oggi il computo di un condominio lo prepariamo in due giorni invece di due settimane, e il capo commessa lo passa a verificare, non a contare mattoni sulle tavole.", author: "ing. Davide Sorrentino, direttore tecnico di un'impresa di costruzioni del Centro Italia con 85 dipendenti" },
+      { type: "quote", text: "Il primo anno abbiamo sbagliato tutto: abbiamo comprato gli strumenti prima di riordinare i dati. Poi abbiamo capito la regola: prima il gestionale pulito, poi il BIM, poi l'AI. Oggi il computo di un condominio lo prepariamo in due giorni invece di due settimane, e il capo commessa lo passa a verificare, non a contare mattoni sulle tavole." },
       { type: "h2", id: "competenze", text: "Competenze e formazione: il vero collo di bottiglia" },
       { type: "p", text: "Chiedete a dieci direttori tecnici cosa frena l'adozione e nove risponderanno: le persone. Non nel senso della resistenza — quella si supera quando gli strumenti tolgono lavoro noioso invece di aggiungerne — ma della carenza di figure ibride, capaci di parlare sia la lingua del cantiere sia quella dei dati. Le risposte del mercato sono tre: formazione interna mirata (i corsi brevi di software house e associazioni, spesso finanziabili con i fondi interprofessionali), assunzione di profili junior da far crescere affiancati ai senior, e accordi con le università su tirocini in cantiere digitale. [ANCE](https://www.ance.it) ha inserito le competenze digitali tra le priorità della formazione di categoria, e i primi corsi di «AI per il cantiere» rivolti a geometri e capi commessa registrano il tutto esaurito. Il messaggio è chiaro: la tecnologia è pronta e costa poco; il vantaggio competitivo lo costruisce chi forma le persone prima dei concorrenti." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: l'AI premia chi ha già fatto i compiti" },
@@ -783,9 +783,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-19T11:00:00+02:00",
     readingTime: 11,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/rigenerazione-urbana-2026-progetti.jpg",
     imageAlt: "Cantiere di rigenerazione urbana in una ex area ferroviaria italiana con gru e nuovi edifici in costruzione",
@@ -813,7 +813,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "Accanto ai maxi-progetti metropolitani, il dato più interessante del 2026 è la diffusione della rigenerazione nei comuni medi: i programmi PINQuA (Programma Innovativo Nazionale per la Qualità dell'Abitare) del [Ministero delle Infrastrutture e dei Trasporti](https://www.mit.gov.it) hanno attivato cantieri in oltre cento periferie italiane, secondo i dati [ANCI](https://www.anci.it), e le leggi regionali sulla rigenerazione — dalla Lombardia all'Emilia-Romagna, dal Veneto alla Toscana — stanno producendo una seconda generazione di interventi: demolizione e ricostruzione di edifici obsoleti con premi volumetrici, riconversione di direzionali svuotati dallo smart working in residenze, recupero di ex caserme e complessi religiosi. È un mercato meno mediatico dei grattacieli milanesi ma molto più vicino alla dimensione delle imprese medie italiane." },
       { type: "h2", id: "suolo-zero", text: "Consumo di suolo zero: l'obiettivo che cambia le regole" },
       { type: "p", text: "L'Italia consuma ancora decine di ettari di suolo al giorno secondo i rapporti ISPRA-SNPA, ma la direzione europea è fissata: entro il 2050 il saldo tra suolo consumato e suolo restituito dovrà essere zero. Tradotto in pratica urbanistica: le nuove espansioni residenziali su aree agricole diventeranno eccezioni da motivare, mentre il riuso del costruito godrà di corsie preferenziali. Le leggi regionali già applicano premi volumetrici del 10-30% per demolizione e ricostruzione, scomputo delle superfici destinate a standard e procedure accelerate. Per gli operatori la conseguenza è strategica: chi sa gestire bonifiche, demolizioni selettive, frazionamenti immobiliari complessi e interlocuzione con i vincoli avrà lavoro; chi costruisce solo su lotto vergine dovrà riconvertirsi." },
-      { type: "quote", text: "La rigenerazione è la nuova normalità dello sviluppo immobiliare italiano. Non esiste più un mercato della nuova costruzione separato dalla riqualificazione: nei nostri portafogli il 70% dei progetti è trasformazione di esistente. Il problema non è trovare capitali, è trovare imprese capaci di lavorare in città consolidata, tra vincoli, bonifiche e fasi logistiche complesse.", author: "dott. Vittorio Sala, amministratore delegato di un fondo immobiliare di sviluppo urbano" },
+      { type: "quote", text: "La rigenerazione è la nuova normalità dello sviluppo immobiliare italiano. Non esiste più un mercato della nuova costruzione separato dalla riqualificazione: nei nostri portafogli il 70% dei progetti è trasformazione di esistente. Il problema non è trovare capitali, è trovare imprese capaci di lavorare in città consolidata, tra vincoli, bonifiche e fasi logistiche complesse." },
       { type: "h2", id: "opportunita-imprese", text: "Cosa cambia per imprese e progettisti" },
       { type: "list", items: [
         "Commesse più lunghe e strutturate: i programmi urbani durano 5-15 anni e premiano chi sa gestire rapporti pluriennali con committenti istituzionali",
@@ -850,9 +850,9 @@ export const ARTICLES_11_20: FullArticle[] = [
     updated: "2026-07-21T15:45:00+02:00",
     readingTime: 11,
     author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista tecnico con vent'anni di esperienza su normativa edilizia e contenzioso tecnico-legale. Coordina per Corriere Edile l'analisi di decreti, circolari e giurisprudenza che incidono su imprese e progettisti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/efficienza-energetica-condomini-2026.jpg",
     imageAlt: "Condominio italiano in riqualificazione energetica con cappotto termico in posa sui ponteggi",
@@ -890,7 +890,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { type: "p", text: "Per un condominio tipo di 24 appartamenti con 2.000 mq di facciate, una riqualificazione completa (cappotto, centrale termica, fotovoltaico) muove un investimento tra 400.000 e 700.000 euro: cifre importanti che rendono decisivi il mix di incentivi e la struttura finanziaria. Le soluzioni che il mercato offre nel 2026: finanziamenti condominiali dedicati (con il credito agganciato al risparmio energetico), contratti EPC con ESCo che anticipano l'investimento a fronte di una quota del risparmio per 8-12 anni, e la combinazione delle detrazioni ordinarie con il Conto Termico 3.0 del GSE, che per le pompe di calore e gli interventi sull'involucro eroga incentivi diretti in tempi relativamente brevi." },
       { type: "h2", id: "delibere", text: "Come si delibera in assemblea: maggioranze e iter" },
       { type: "p", text: "La fase assembleare è dove si gioca la partita. Gli interventi su parti comuni richiedono le maggioranze dell'art. 1136 c.c.: per le innovazioni gravose serve la maggioranza dei partecipanti che rappresenti almeno la metà del valore dell'edificio in seconda convocazione, mentre le agevolazioni fiscali sugli interventi deliberati seguono la delibera principale. La prassi che funziona, consolidatasi negli anni del Superbonus, prevede: diagnosi energetica preliminare commissionata con mandato assembleare, presentazione tecnica in assemblea con il progettista che risponde alle domande, almeno due preventivi d'impresa confrontabili, e delibera dettagliata che nomina il committente (il condominio), autorizza il finanziamento e individua il riparto millesimale. Errori classici da evitare: delibere generiche («si approva la riqualificazione») che non reggono la pratica fiscale, e la mancata gestione dei condomini dissenzienti, che restano obbligati alla ripartizione per legge ma possono impugnare delibere viziate entro 30 giorni." },
-      { type: "quote", text: "L'assemblea che approva un progetto da mezzo milione di euro non si convince con l'entusiasmo, si convince con i numeri: diagnosi seria, bollette simulate, valore immobiliare stimato prima e dopo. Quando i condomini capiscono che l'immobile svalutato costa più del cappotto, la maggioranza si trova.", author: "dott. Laura Benedetti, amministratrice di condominio con oltre quaranta stabili gestiti tra Milano e hinterland" },
+      { type: "quote", text: "L'assemblea che approva un progetto da mezzo milione di euro non si convince con l'entusiasmo, si convince con i numeri: diagnosi seria, bollette simulate, valore immobiliare stimato prima e dopo. Quando i condomini capiscono che l'immobile svalutato costa più del cappotto, la maggioranza si trova." },
       { type: "h2", id: "incentivi", text: "Quali incentivi restano nel 2026?" },
       { type: "p", text: "Finita l'era delle aliquote a tre cifre, il 2026 offre un portafoglio di strumenti ordinari ma cumulabili. L'Ecobonus detrae il 50% (abitazione principale) o il 36% degli interventi su involucro e impianti, in dieci anni, con i massimali per tipologia; il Bonus ristrutturazioni copre al 50% le opere edili connesse; il Conto Termico 3.0 eroga incentivi diretti su pompe di calore, solare termico e involucro, particolarmente interessante per i condomini perché liquido e compatibile con la scala degli interventi centralizzati. Sul fotovoltaico condominiale operano le regole sull'autoconsumo collettivo e la possibilità di costituire CER con soggetti terzi, con tariffa incentivante sulla quota di energia condivisa. Alcune regioni e comuni aggiungono contributi a fondo perduto per diagnosi e riqualificazioni profonde. La regola aurea resta la stessa: prima la diagnosi, poi il progetto, poi gli incentivi — mai il contrario, perché gli incentivi cambiano e la fisica dell'edificio no." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: il condominio efficiente vale di più, quello fermo svaluta" },

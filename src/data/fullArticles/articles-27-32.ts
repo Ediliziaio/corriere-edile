@@ -14,9 +14,9 @@ export const ARTICLES_27_32: FullArticle[] = [
     updated: "2026-07-08T16:30:00+02:00",
     readingTime: 9,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/marmomac-2026-verona-pietra-naturale.jpg",
     imageAlt: "Padiglione di Marmomac a Verona con grandi lastre di marmo esposte e visitatori tra gli stand della pietra naturale",
@@ -54,7 +54,7 @@ export const ARTICLES_27_32: FullArticle[] = [
         "Networking con il progetto: la presenza di studi di architettura internazionali apre contatti su commesse dove la pietra è specificata fin dal concept",
         "Formazione: crediti formativi per architetti e ingegneri nei seminari organizzati in fiera"
       ] },
-      { type: "quote", text: "La pietra naturale è tornata nei capitolati perché ha saputo raccontare la propria sostenibilità: vita utile centenaria, riparabilità, fine vita come graniglia. Il problema non è convincere i progettisti, è formare imprese e posatori capaci di metterla in opera come richiede il grande formato.", author: "dott. Andrea Poli, consulente di filiera lapidea e docente a contratto" },
+      { type: "quote", text: "La pietra naturale è tornata nei capitolati perché ha saputo raccontare la propria sostenibilità: vita utile centenaria, riparabilità, fine vita come graniglia. Il problema non è convincere i progettisti, è formare imprese e posatori capaci di metterla in opera come richiede il grande formato." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: Verona come osservatorio del cantiere di pregio" },
       { type: "p", text: "Marmomac 2026 conferma Verona come capitale mondiale della pietra naturale, ma il valore per chi lavora in edilizia sta altrove: nella possibilità di toccare con mano come un materiale antico si sta industrializzando — formati grandi e sottili, sistemi di fissaggio certificati, logistica tracciata — e di portare in cantiere una filiera più corta e più qualificata. Per imprese, marmisti e progettisti l'appuntamento è dal 22 al 25 settembre: chi ci va con una commessa in testa torna a casa con fornitori, prezzi e soluzioni; chi ci va per curiosità torna comunque con un vantaggio competitivo." }
     ],
@@ -80,9 +80,9 @@ export const ARTICLES_27_32: FullArticle[] = [
     updated: "2026-07-11T10:15:00+02:00",
     readingTime: 11,
     author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista tecnico con vent'anni di esperienza su normativa edilizia e contenzioso tecnico-legale. Coordina per Corriere Edile l'analisi di decreti, circolari e giurisprudenza che incidono su imprese e progettisti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/conto-termico-3-0-guida-incentivi.jpg",
     imageAlt: "Pompa di calore installata sul balcone di un condominio italiano incentivata con il Conto Termico 3.0 del GSE",
@@ -123,7 +123,7 @@ export const ARTICLES_27_32: FullArticle[] = [
       ] },
       { type: "h2", id: "domanda", text: "Come si presenta la domanda al GSE?" },
       { type: "p", text: "La domanda si presenta esclusivamente online attraverso il portale del GSE, entro 90 giorni dalla fine dei lavori, intesi come data dell'ultimo pagamento. Il fascicolo richiede: documentazione tecnica dell'intervento (schede tecniche, rapporto di prova per le pompe di calore, documentazione fotografica prima/dopo), fatture e ricevute di pagamento tracciabili, asseverazione del tecnico abilitato per gli interventi che la richiedono, e per gli edifici soggetti la verifica dello stato legittimo. Per i soggetti privati è possibile farsi assistere da una ESCo o da un tecnico con delega; per le PA esiste il canale dedicato con supporto semplificato. Attenzione ai tempi: la finestra dei 90 giorni è perentoria, e la conservazione documentale va mantenuta per i successivi controlli, che il GSE effettua a campione anche con sopralluoghi." },
-      { type: "quote", text: "Il Conto Termico 3.0 è il primo incentivo energetico pensato davvero anche per chi non ha capienza fiscale: condomini di edilizia economica, scuole di piccoli Comuni, enti del terzo settore. Il punto debole resta la macchina amministrativa: una pratica ben fatta si liquida in due mesi, una pratica approssimativa si arena in istruttoria per un anno.", author: "ing. Laura Bianchi, energy manager e consulente ESCo" },
+      { type: "quote", text: "Il Conto Termico 3.0 è il primo incentivo energetico pensato davvero anche per chi non ha capienza fiscale: condomini di edilizia economica, scuole di piccoli Comuni, enti del terzo settore. Il punto debole resta la macchina amministrativa: una pratica ben fatta si liquida in due mesi, una pratica approssimativa si arena in istruttoria per un anno." },
       { type: "h2", id: "confronto-detrazioni", text: "Conto Termico o detrazioni fiscali: cosa conviene nel 2026?" },
       { type: "p", text: "La scelta tra Conto Termico e detrazioni (Ecobonus 36-50%) non è neutra e non è cumulabile sullo stesso intervento: la regola generale vieta di sommare incentivo GSE e detrazione sulla medesima spesa. Come regola pratica, conviene il Conto Termico quando il beneficiario ha poca capienza IRPEF/IRES, quando serve liquidità rapida invece di un recupero in dieci anni, e quando l'intervento è su generatori a rinnovabili — pompe di calore e solare termico — dove l'aliquota del 65% supera quella delle detrazioni. Convengono le detrazioni quando il contribuente ha capienza fiscale ampia e l'intervento rientra nei massimali agevolabili con documentazione più semplice, gestibile tramite l'asseverazione [ENEA](https://www.enea.it). Per i condomini la valutazione va fatta delibera per delibera, perché la capienza fiscale dei singoli condòmini determina l'esito; per le PA, in assenza di capienza fiscale, il Conto Termico è quasi sempre la via maestra. Il coordinamento con il quadro complessivo dei bonus edilizi — monitorato dall'[Agenzia delle Entrate](https://www.agenziaentrate.gov.it) — resta compito del commercialista o del consulente fiscale di cantiere." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: un incentivo per chi la detrazione non la può usare" },
@@ -151,9 +151,9 @@ export const ARTICLES_27_32: FullArticle[] = [
     updated: "2026-07-13T17:00:00+02:00",
     readingTime: 10,
     author: {
-      name: "Federico Salvetti",
-      role: "Redattore Prodotti & Materiali tecnici",
-      bio: "Tecnico dei materiali da costruzione, ha maturato esperienza pluriennale in laboratori di prova su serramenti e involucro edilizio. Scrive di norme di prodotto, posa in opera e prestazioni dei componenti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/migliori-materiali-isolanti-2026.jpg",
     imageAlt: "Campioni di materiali isolanti a confronto: pannelli in EPS, lana di roccia, sughero e fibra di legno su banco di laboratorio",
@@ -194,7 +194,7 @@ export const ARTICLES_27_32: FullArticle[] = [
         "Spessori ridotti per vincoli (sottofinestre, terrazzi): PIR/poliuretano o aerogel nei nodi critici",
         "Bioedilizia e committenti sensibili al fine vita: sughero e fibra di legno, con collanti e finiture minerali compatibili"
       ] },
-      { type: "quote", text: "Il dibattito sul miglior isolante è mal posto: in laboratorio vincono i lambda bassi, in cantiere vincono i sistemi completi — colla, tasselli, rasatura, profili — progettati insieme al materiale. Un EPS posato bene batte un sughero posato male su tutta la linea, fuoco e sfasamento compresi.", author: "ing. Federico Salvi, termotecnico e certificatore energetico" },
+      { type: "quote", text: "Il dibattito sul miglior isolante è mal posto: in laboratorio vincono i lambda bassi, in cantiere vincono i sistemi completi — colla, tasselli, rasatura, profili — progettati insieme al materiale. Un EPS posato bene batte un sughero posato male su tutta la linea, fuoco e sfasamento compresi." },
       { type: "h2", id: "spessori-norma", text: "Spessori e trasmittanze: cosa chiede la norma nel 2026" },
       { type: "p", text: "Con le trasmittanze limite del decreto requisiti minimi e i requisiti per Ecobonus e Conto Termico, nella maggior parte delle zone climatiche italiane servono spessori tra 10 e 16 cm in parete e 14-20 cm in copertura. La verifica va fatta in progetto con calcolo della trasmittanza della parete completa, non del solo pannello: muratura esistente, intonaci e ponti termici spostano il risultato. Per l'accesso agli incentivi, la trasmittanza in opera va asseverata e trasmessa a [ENEA](https://www.enea.it) entro 90 giorni dalla fine lavori, con valori coerenti con la posa reale: un motivo in più per scegliere sistemi con giunto di posa e nodo di davanzale progettati, non improvvisati." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: lo spessore conta più del materiale" },
@@ -222,9 +222,9 @@ export const ARTICLES_27_32: FullArticle[] = [
     updated: "2026-07-16T09:20:00+02:00",
     readingTime: 12,
     author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista tecnico con vent'anni di esperienza su normativa edilizia e contenzioso tecnico-legale. Coordina per Corriere Edile l'analisi di decreti, circolari e giurisprudenza che incidono su imprese e progettisti."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/salva-casa-sanatoria-irregolarita-edilizie.jpg",
     imageAlt: "Tecnico comunale e geometra verificano la conformità edilizia di un appartamento durante un sopralluogo per pratica Salva Casa",
@@ -262,7 +262,7 @@ export const ARTICLES_27_32: FullArticle[] = [
         ["Ricostruzione stato legittimo storico", "Prova per relationem", "—", "1.500-3.000 € e oltre"],
         ["Abusi volumetrici o su vincoli", "Non sanabili con la procedura semplificata", "—", "Valutazione legale dedicata"]
       ] },
-      { type: "quote", text: "Il Salva Casa ha risolto il problema vero del mercato: la tramezza fantasma che bloccava il rogito. Ma va detto con onestà ai proprietari: non è il condono tombale, e un'asseverazione fatta male espone il tecnico a responsabilità personale e il cliente alla decadenza. La relazione sullo stato legittimo è un atto serio, non un modulo.", author: "avv. Cristina Lodi, civilista specializzata in diritto edilizio" },
+      { type: "quote", text: "Il Salva Casa ha risolto il problema vero del mercato: la tramezza fantasma che bloccava il rogito. Ma va detto con onestà ai proprietari: non è il condono tombale, e un'asseverazione fatta male espone il tecnico a responsabilità personale e il cliente alla decadenza. La relazione sullo stato legittimo è un atto serio, non un modulo." },
       { type: "h2", id: "effetti-mercato", text: "Cosa cambia per rogiti, incentivi e pratiche edilizie" },
       { type: "p", text: "Gli effetti pratici si vedono su tre tavoli. Nei rogiti: la dichiarazione di conformità urbanistica allegata all'atto, con riferimento allo stato legittimo, ha ridotto i casi di compravendite bloccate per difformità pretestuose, anche se i notai restano prudenti e chiedono relazioni complete. Negli incentivi: l'[Agenzia delle Entrate](https://www.agenziaentrate.gov.it) richiede la regolarità edilizia per le detrazioni, e lo stato legittimo asseverato è oggi la via per sbloccare pratiche di Ecobonus e Bonus ristrutturazioni su immobili con difformità minori pregresse. Nei Comuni: gli uffici tecnici hanno dovuto riorganizzare istruttorie e modulistica, con tempi che nel 2026 variano ancora molto tra città — da poche settimane nei Comuni più digitalizzati a mesi dove il regolamento edilizio non è stato aggiornato. Per le imprese il consiglio operativo è uno: prima di aprire il cantiere su immobile con difformità pregresse, far chiudere il cerchio sullo stato legittimo, perché la CILA asseverata su uno stato non legittimo espone tutta la filiera." },
       { type: "h2", id: "conclusioni", text: "Conclusioni: uno strumento utile, non un condono" },
@@ -290,9 +290,9 @@ export const ARTICLES_27_32: FullArticle[] = [
     updated: "2026-07-19T11:30:00+02:00",
     readingTime: 11,
     author: {
-      name: "Chiara Bonomi",
-      role: "Redattrice Mercato & Imprese",
-      bio: "Giornalista economica, da otto anni analizza bilanci, commesse e dinamiche competitive del settore costruzioni. Per Corriere Edile cura classifiche, report di mercato e interviste ai vertici delle imprese."
+      name: "Redazione Corriere Edile",
+      role: "Redazione",
+      bio: "La redazione di Corriere Edile segue mercato, forniture e organizzazione del lavoro nelle costruzioni."
     },
     image: "/images/articoli/mercato-immobiliare-2026-compravendite.jpg",
     imageAlt: "Cartello vendesi su un edificio residenziale italiano ristrutturato nel mercato immobiliare del 2026",
@@ -323,7 +323,7 @@ export const ARTICLES_27_32: FullArticle[] = [
       { type: "p", text: "Per il lettore di Corriere Edile il numero chiave è questo: il mercato degli interventi sull'esistente — manutenzione straordinaria, ristrutturazioni, efficientamento — vale nel 2026 tra 60 e 65 miliardi di euro, in calo del 5-8% rispetto al 2025 ma su livelli strutturalmente superiori all'era pre-bonus. La composizione è cambiata: finiti gli interventi trainati dalla cessione del credito, il mercato è tornato a essere di commessa, con committenti che investono su prima casa, patrimoni familiari e asset da mettere a reddito. Per le imprese questo significa margini più sani ma pipeline più corta: chi lavorava sul volume incentivato ha dovuto ridimensionarsi, chi presidia la qualità — ristrutturazioni complete, efficientamento di condomini, recupero del patrimonio storico — mantiene portafogli pieni. I dati [ISTAT](https://www.istat.it) sulla produzione nelle costruzioni confermano la tenuta del comparto della riqualificazione, compensata dal boom delle opere pubbliche." },
       { type: "h2", id: "mutui", text: "Mutui e tassi: cosa cambia per chi compra nel 2026" },
       { type: "p", text: "Il ciclo di normalizzazione monetaria ha restituito ossigeno alla domanda: i tassi fissi sui mutui ventennali si sono attestati in forchetta del 3-4%, con spread competitivi per i profili migliori e per gli immobili in classe energetica alta, che alcune banche premiano con condizioni dedicate. L'erogato residenziale cresce dell'8-12% annuo e la quota di acquisti finanziati con mutuo ha superato il 55%, livelli che non si vedevano dal 2021. Due effetti collaterali da monitorare: la durata media delle trattative si è accorciata nelle città calde, dove l'offerta di prodotto efficiente resta scarsa; e il mercato degli affitti, compresso dalla domanda non soddisfatta, spinge i rendimenti lordi tra il 4,5 e il 6% nelle città universitarie, riaccendendo l'interesse degli investitori privati per il mattone da reddito." },
-      { type: "quote", text: "Il 2026 segna la normalizzazione: volumi buoni, prezzi ordinati, nessuna bolla ma nemmeno occasioni. La partita si è spostata sulla qualità dell'asset: due appartamenti identici nello stesso stabile fanno prezzi diversi del 15% se uno è ristrutturato energeticamente e l'altro no. Per gli operatori è la fine del mercato indistinto.", author: "dott. Silvia Greco, responsabile studi di un gruppo immobiliare nazionale" },
+      { type: "quote", text: "Il 2026 segna la normalizzazione: volumi buoni, prezzi ordinati, nessuna bolla ma nemmeno occasioni. La partita si è spostata sulla qualità dell'asset: due appartamenti identici nello stesso stabile fanno prezzi diversi del 15% se uno è ristrutturato energeticamente e l'altro no. Per gli operatori è la fine del mercato indistinto." },
       { type: "h2", id: "previsioni", text: "Previsioni per il secondo semestre 2026" },
       { type: "list", items: [
         "Volumi residenziali stabili o in lieve crescita: il secondo semestre tradizionalmente concentra il 55% delle transazioni annue",

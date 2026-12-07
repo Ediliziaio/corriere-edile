@@ -3,8 +3,6 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 import LegalPage, { LegalSection, PlaceholderNote } from "@/components/legal/LegalPage";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
-import { AUTHORS, authorUrl } from "@/lib/authors";
-import { ALL_ARTICLES, type ArticleAuthor } from "@/data/fullArticles";
 
 export const metadata: Metadata = {
   title: "Chi siamo",
@@ -12,19 +10,6 @@ export const metadata: Metadata = {
     "Corriere Edile: la redazione, la mission e la linea editoriale del portale di informazione per imprese edili, artigiani, serramentisti e professionisti delle costruzioni.",
   alternates: { canonical: "/chi-siamo" },
 };
-
-/* Redazione: autori reali ricavati dagli articoli pubblicati (deduplicati per nome) */
-function getAuthors(): ArticleAuthor[] {
-  const seen = new Map<string, ArticleAuthor>();
-  for (const a of ALL_ARTICLES) {
-    if (!seen.has(a.author.name)) seen.set(a.author.name, a.author);
-  }
-  return [...seen.values()];
-}
-
-function initials(name: string) {
-  return name.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
-}
 
 // AboutPage: presenta la testata come entità verificabile (E-E-A-T/GEO)
 const ABOUT_JSONLD = {
@@ -43,7 +28,6 @@ const ABOUT_JSONLD = {
 };
 
 export default function ChiSiamo() {
-  const authors = getAuthors();
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(ABOUT_JSONLD) }} />
@@ -63,35 +47,12 @@ export default function ChiSiamo() {
         </LegalSection>
 
         <LegalSection id="redazione" title="La redazione">
-          <div className="grid gap-4 sm:grid-cols-2">
-            {AUTHORS.map((a) => (
-              <article key={a.name} className="flex gap-4 rounded-lg border border-border bg-white p-5">
-                <div
-                  aria-hidden="true"
-                  className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-navy font-serif text-xl font-bold text-white"
-                >
-                  {initials(a.name)}
-                </div>
-                <div>
-                  <h3 className="font-serif text-base font-bold text-navy-800">
-                    <Link href={authorUrl(a.slug)} className="hover:text-gold-600 hover:underline">
-                      {a.name}
-                    </Link>
-                  </h3>
-                  <p className="text-sm font-semibold text-gold-600">{a.role}</p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{a.bio}</p>
-                  <p className="mt-2 text-sm">
-                    <Link
-                      href={authorUrl(a.slug)}
-                      className="font-semibold text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600"
-                    >
-                      Profilo e articoli →
-                    </Link>
-                  </p>
-                </div>
-              </article>
-            ))}
-          </div>
+          <p>
+            Gli articoli sono firmati dalla Redazione di Corriere Edile. Ogni testo rimanda alle fonti
+            ufficiali (Gazzetta Ufficiale, Agenzia delle Entrate, norme UNI, dati ISTAT e ANCE), che
+            il lettore può controllare dai link nell&apos;articolo; quando una norma cambia aggiorniamo il
+            pezzo e ne indichiamo la data.
+          </p>
         </LegalSection>
 
         <LegalSection id="linea-editoriale" title="Linea editoriale">
