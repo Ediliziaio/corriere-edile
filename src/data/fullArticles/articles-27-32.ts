@@ -207,7 +207,7 @@ export const ARTICLES_27_32: FullArticle[] = [
       { q: "Gli isolanti naturali valgono il costo maggiore?", a: "In tre casi sì: coperture e pareti ovest dove lo sfasamento estivo della fibra di legno o del sughero migliora sensibilmente il comfort senza climatizzazione; appalti pubblici dove i CAM premiano i materiali naturali; committenti privati che valorizzano fine vita e assenza di additivi. In un cappotto standard di edificio residenziale il sovrapprezzo del 40-80% difficilmente si ripaga in prestazione." }
     ],
     tags: ["isolanti", "materiali", "cappotto termico", "efficienza energetica", "bioedilizia"],
-    related: ["cappotto-termico-2026-costi-materiali", "prezzi-materiali-costruzione-2026", "direttiva-case-green-2026-cosa-cambia"]
+    related: ["cappotto-termico-2026-costi-materiali", "prezzi-materiali-costruzione-2026"]
   },
   {
     slug: "salva-casa-sanatoria-irregolarita-edilizie",

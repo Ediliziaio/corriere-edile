@@ -140,73 +140,6 @@ export const ARTICLES_01_10: FullArticle[] = [
     related: ["posa-in-opera-serramenti-uni-11673", "cappotto-termico-2026-costi-materiali", "efficienza-energetica-condomini-2026"]
   },
   {
-    slug: "direttiva-case-green-2026-cosa-cambia",
-    category: "Normativa",
-    title: "Direttiva Case Green: cosa cambia dal 2026 per edifici, imprese e proprietari",
-    metaTitle: "Direttiva Case Green: obblighi 2026 per imprese e tecnici",
-    metaDescription: "Direttiva Case Green: recepimento 2026, edifici a emissioni zero, riqualificazione del patrimonio e obbligo solare. Cosa cambia per imprese e proprietari.",
-    keywords: ["direttiva case green 2026", "direttiva UE 2024/1275", "edifici a emissioni zero", "riqualificazione energetica edifici", "recepimento EPBD Italia"],
-    subtitle: "Dal recepimento nazionale alla traiettoria di riqualificazione del patrimonio: le scadenze, gli obblighi e le opportunità per la filiera delle costruzioni",
-    excerpt: "Il recepimento della direttiva Case Green nel 2026 introduce edifici a emissioni zero, una traiettoria vincolante di riqualificazione del patrimonio residenziale e l'obbligo solare progressivo. Ecco cosa cambia davvero.",
-    published: "2026-07-06T08:00:00+02:00",
-    updated: "2026-07-06T08:00:00+02:00",
-    readingTime: 12,
-    author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista edile con oltre quindici anni di esperienza, segue fisco agevolato e normativa tecnica per le principali testate di settore. Ha curato guide operative su Superbonus, contabilizzazione e appalti pubblici."
-    },
-    image: "/images/articoli/direttiva-case-green-2026-cosa-cambia.jpg",
-    imageAlt: "Edificio residenziale riqualificato energeticamente con pannelli solari secondo la direttiva Case Green",
-    imageCaption: "La direttiva Case Green fissa la rotta: edifici a emissioni zero per le nuove costruzioni e riqualificazione progressiva dell'esistente.",
-    summary: [
-      "La direttiva Case Green (UE 2024/1275) va recepita dagli Stati membri entro maggio 2026: l'Italia adeguerà il D.Lgs 192/2005 con nuovi requisiti per edifici nuovi ed esistenti.",
-      "Dal 2030 tutti gli edifici di nuova costruzione dovranno essere a emissioni zero (NZEB), con anticipo al 2028 per gli edifici pubblici.",
-      "Traiettoria nazionale vincolante: riduzione del consumo energetico del parco residenziale del 16% entro il 2030 e del 20-22% entro il 2035, partendo dal 16% degli edifici con prestazioni peggiori.",
-      "Obbligo progressivo di installazione solare su edifici nuovi e su quelli sottoposti a ristrutturazioni rilevanti, con scadenze scaglionate al 2030.",
-      "Stop graduale agli incentivi per le caldaie a combustibile fossile e revisione del sistema di certificazione energetica APE."
-    ],
-    body: [
-      { type: "p", text: "La direttiva europea 2024/1275, nota come direttiva Case Green o EPBD recast, è la norma che ridisegnerà il mercato italiano delle costruzioni per i prossimi vent'anni. Il termine per il recepimento da parte degli Stati membri è fissato a maggio 2026: l'Italia interverrà sul decreto legislativo 192/2005 e sui decreti requisiti minimi, con effetti diretti su progettazione, cantieri di riqualificazione e certificazione energetica. Per imprese edili, progettisti e proprietari è il momento di capire cosa cambia concretamente, al di là delle semplificazioni." },
-      { type: "h2", id: "cosa-prevede", text: "Cosa prevede la direttiva Case Green" },
-      { type: "p", text: "Il cuore della direttiva è la decarbonizzazione del parco immobiliare europeo entro il 2050. I pilastri operativi sono tre: l'obbligo di edifici a emissioni zero per le nuove costruzioni, una traiettoria nazionale vincolante di riqualificazione del patrimonio esistente e un piano di abbandono progressivo degli impianti a combustibili fossili. A differenza del Superbonus, che era una leva fiscale, la Case Green è una norma di prodotto e di processo: stabilisce requisiti minimi di prestazione energetica che gli Stati devono tradurre in regole edilizie cogenti. Il parco edilizio italiano, tra i più vecchi d'Europa con oltre il 60% degli edifici in classi energetiche E, F e G secondo i dati [ENEA](https://www.enea.it), è direttamente interessato." },
-      { type: "h2", id: "scadenze-2026", text: "Quali sono le scadenze dal 2026 in poi?" },
-      { type: "p", text: "Il calendario è scaglionato ma stringente. Dopo il recepimento del maggio 2026, i nuovi requisiti si applicheranno gradualmente: edifici pubblici nuovi a emissioni zero dal 2028, tutti gli edifici nuovi dal 2030. Per l'esistente, ogni Stato deve ridurre il consumo energetico medio del parco residenziale del 16% entro il 2030 e del 20-22% entro il 2035, intervenendo prioritariamente sul 43% degli edifici non residenziali e sul 16% di quelli residenziali con le prestazioni peggiori. Per il non residenziale valgono soglie progressive di ristrutturazione legate alle classi energetiche." },
-      { type: "table", caption: "Le principali scadenze della direttiva Case Green", head: ["Scadenza", "Obbligo", "Soggetti interessati"], rows: [
-        ["Maggio 2026", "Recepimento nazionale della direttiva", "Stati membri"],
-        ["2028", "Nuovi edifici pubblici a emissioni zero", "Pubblica amministrazione"],
-        ["2030", "Tutti i nuovi edifici a emissioni zero; obbligo solare su nuovi edifici", "Costruttori, progettisti"],
-        ["2030", "Riduzione consumi residenziali -16%", "Patrimonio esistente"],
-        ["2033-2035", "Riduzione consumi residenziali -20/22%; obbligo solare esteso", "Patrimonio esistente"],
-        ["2040", "Stop progressivo caldaie a combustibile fossile", "Impiantisti, proprietari"]
-      ] },
-      { type: "quote", text: "La Case Green non è un nuovo bonus ma un regolamento di prodotto edilizio: chi costruisce o ristruttura dovrà dimostrare la prestazione, non solo dichiararla. Le imprese che si attrezzano ora su diagnosi e involucro avranno vent'anni di lavoro garantito.", author: "ing. Francesca Roldi, esperta di politiche energetiche europee e consulente di associazioni di categoria" },
-      { type: "h2", id: "edifici-esistenti", text: "Cosa cambia per gli edifici esistenti" },
-      { type: "p", text: "Per il patrimonio esistente la direttiva non impone singoli obblighi di ristrutturazione per legge a ogni proprietario, ma vincola lo Stato a raggiungere gli obiettivi aggregati: gli strumenti saranno una combinazione di requisiti minimi al momento della ristrutturazione, incentivi fiscali mirati e, in alcuni Paesi, obblighi al cambio di destinazione o alla vendita. In Italia lo scenario più probabile, secondo le audizioni parlamentari del 2025-2026, è il rafforzamento dell'ecobonus e del Conto termico per le classi peggiori, con requisiti minimi vincolanti quando si eseguono ristrutturazioni rilevanti. Le cosiddette esenzioni restano previste per edifici storici tutelati, luoghi di culto, seconde case usate meno di quattro mesi l'anno e piccoli edifici indipendenti sotto i 50 mq." },
-      { type: "h2", id: "obbligo-solare", text: "Come funziona l'obbligo solare progressivo" },
-      { type: "p", text: "Un capitolo operativo rilevante riguarda l'obbligo di installazione di sistemi solari termici e fotovoltaici: dal 2027 sui nuovi edifici pubblici e non residenziali, dal 2029 sui nuovi residenziali, dal 2030 sugli edifici esistenti sottoposti a ristrutturazioni rilevanti o radicali, dove tecnicamente ed economicamente fattibile. Per le imprese significa integrare stabilmente nelle offerte progettazione solare, accumuli e pompe di calore: il cantiere di riqualificazione tipo del 2028-2030 sarà un cantiere integrato involucro-impianti-fonti rinnovabili." },
-      { type: "list", items: [
-        "Nuovi edifici: progettazione NZEB obbligatoria dal 2030, con copertura dei consumi da fonti rinnovabili in loco o vicine.",
-        "Ristrutturazioni rilevanti: adeguamento ai requisiti minimi e, dove fattibile, installazione solare.",
-        "Certificazione energetica: revisione delle classi APE con scala armonizzata europea e introduzione dell'indicatore di emissioni.",
-        "Passaporto di ristrutturazione: documento che pianifica gli interventi graduali dell'edificio nel tempo.",
-        "Sistemi di automazione e controllo obbligatori per gli edifici non residenziali oltre i 290 kW di potenza impiantistica."
-      ] },
-      { type: "h2", id: "impatto-imprese", text: "Qual è l'impatto per imprese e professionisti?" },
-      { type: "p", text: "Le stime elaborate da [ANCE](https://www.ance.it) e [CRESME](https://www.cresme.it) indicano un potenziale di 40-60 miliardi di euro di lavori di riqualificazione nel decennio 2026-2035, concentrati su involucro, serramenti, impianti e rinnovabili. Le competenze richieste cambiano: serviranno diagnosi energetiche accurate, conoscenza dei sistemi ibridi, capacità di gestire pratiche [GSE](https://www.gse.it) e certificazioni. I progettisti dovranno aggiornarsi sui nuovi metodi di calcolo, mentre le imprese dovranno strutturarsi per cantieri multidisciplinari. Il rischio, segnalato dalle associazioni, è la carenza di manodopera qualificata: il settore cerca ancora decine di migliaia di posatori, termoidraulici e tecnici dell'involucro." },
-      { type: "h2", id: "conclusioni", text: "Conclusioni: prepararsi al recepimento" },
-      { type: "p", text: "Il 2026 è l'anno del recepimento, ma gli effetti concreti si dispiegheranno tra il 2027 e il 2030. Il consiglio per imprese e professionisti è triplice: monitorare i decreti attuativi italiani attesi tra fine 2026 e inizio 2027, investire in formazione su diagnosi e riqualificazione integrata, e costruire reti di competenze (termotecnici, certificatori, installatori FER) capaci di offrire al cliente un servizio completo. La Case Green non è un vincolo da subire: è il piano industriale del settore per i prossimi vent'anni." }
-    ],
-    faqs: [
-      { q: "La direttiva Case Green obbliga a ristrutturare casa?", a: "No, non esiste un obbligo individuale automatico per i proprietari. La direttiva vincola gli Stati a obiettivi aggregati di riduzione dei consumi, che saranno raggiunti con incentivi, requisiti minimi nelle ristrutturazioni rilevanti e strumenti nazionali. Alcune categorie, come edifici storici e seconde case poco usate, sono esentate." },
-      { q: "Dal 2026 saranno vietate le caldaie a gas?", a: "No. La direttiva prevede lo stop progressivo agli incentivi per le caldaie a combustibile fossile e l'uscita graduale dal mercato entro il 2040, ma non vieta l'uso delle caldaie esistenti. Le nuove installazioni restano possibili, salvo scelte nazionali più restrittive." },
-      { q: "Cosa significa edificio a emissioni zero (NZEB)?", a: "È un edificio con fabbisogno energetico molto basso, coperto interamente da fonti rinnovabili prodotte in loco o nelle vicinanze, senza emissioni di carbonio da combustibili fossili in sito. Dal 2030 sarà lo standard obbligatorio per tutte le nuove costruzioni." },
-      { q: "Quando saranno noti i decreti attuativi italiani?", a: "Il recepimento è previsto entro maggio 2026, ma i decreti attuativi di dettaglio (requisiti minimi, metodi di calcolo, revisione APE) arriveranno tra fine 2026 e il 2027. Le imprese dovrebbero seguire i lavori del MIT e del MASE per anticipare gli adeguamenti." }
-    ],
-    tags: ["direttiva case green", "efficienza energetica", "normativa edilizia", "riqualificazione", "nzeb"],
-    related: ["bonus-edilizi-2026-guida-completa", "efficienza-energetica-condomini-2026", "fotovoltaico-edilizia-2026-incentivi"]
-  },
-  {
     slug: "mercato-costruzioni-2026-previsioni",
     category: "Mercato",
     title: "Mercato delle costruzioni 2026: previsioni, numeri e scenari per le imprese edili",
@@ -748,7 +681,7 @@ export const ARTICLES_01_10: FullArticle[] = [
       { q: "Conviene costituire una comunità energetica in condominio?", a: "Nella maggior parte dei casi sì: l'incentivo ventennale sull'energia condivisa, sommato al risparmio in bolletta, porta i tempi di rientro a 5-8 anni. Servono però consumi diurni significativi e una gestione amministrativa dell'ente, spesso affidata a soggetti terzi." }
     ],
     tags: ["fotovoltaico", "incentivi", "comunità energetiche", "case green", "rinnovabili"],
-    related: ["bonus-edilizi-2026-guida-completa", "direttiva-case-green-2026-cosa-cambia", "pompe-calore-2026-migliori-modelli"]
+    related: ["bonus-edilizi-2026-guida-completa", "pompe-calore-2026-migliori-modelli"]
   },
   {
     slug: "bim-obbligatorio-2026-appalti",

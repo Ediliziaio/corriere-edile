@@ -129,73 +129,7 @@ export const ARTICLES_21_26: FullArticle[] = [
       { q: "Come si dimostra il contenuto di riciclato in gara?", a: "Con dichiarazioni ambientali di prodotto (EPD), certificazioni di contenuto riciclato rilasciate da organismi terzi e schede tecniche del produttore. In fase di esecuzione servono documenti di trasporto e registri di carico e scarico coerenti con le quantità dichiarate." }
     ],
     tags: ["economia circolare", "materiali riciclati", "CAM", "sostenibilità"],
-    related: ["prezzi-materiali-costruzione-2026", "direttiva-case-green-2026-cosa-cambia", "rigenerazione-urbana-2026-progetti"]
-  },
-  {
-    slug: "ponteggi-sicurezza-montaggio-norme",
-    category: "Cantieri",
-    title: "Ponteggi in sicurezza: montaggio, verifiche e adempimenti per le imprese",
-    metaTitle: "Ponteggi in sicurezza: montaggio, verifiche e norme 2026",
-    metaDescription: "Ponteggi sicuri: montaggio, PiMUS, verifiche obbligatorie, abilitazione montatori e sanzioni. La guida 2026 agli adempimenti per le imprese edili.",
-    keywords: ["ponteggi sicurezza", "PiMUS ponteggi", "montaggio ponteggi norme", "abilitazione ponteggi 28 ore", "verifiche ponteggio"],
-    subtitle: "Dal PiMUS alle verifiche periodiche, dall'abilitazione dei montatori ai costi 2026: la guida operativa per lavorare in regola con le opere provvisionali",
-    excerpt: "Montaggio, PiMUS, verifiche e formazione: cosa prescrive la norma sui ponteggi e quali errori costano cari alle imprese. La guida operativa aggiornata al 2026.",
-    published: "2026-07-13T08:30:00+02:00",
-    updated: "2026-07-13T08:30:00+02:00",
-    readingTime: 12,
-    author: {
-      name: "Alberto Rinaldi",
-      role: "Caporedattore Normativa & Fisco",
-      bio: "Giornalista edile con oltre quindici anni di esperienza, segue fisco agevolato e normativa tecnica per le principali testate di settore. Ha curato guide operative su Superbonus, contabilizzazione e appalti pubblici."
-    },
-    image: "/images/articoli/ponteggi-sicurezza-montaggio-norme.jpg",
-    imageAlt: "Ponteggio metallico a telai prefabbricati montato su facciata di edificio in ristrutturazione",
-    imageCaption: "Autorizzazione ministeriale, PiMUS e verifiche documentate: il ponteggio sicuro è un processo che inizia prima del montaggio.",
-    summary: [
-      "Le cadute dall'alto restano la prima causa di infortuni mortali nelle costruzioni: i dati INAIL confermano la centralità di ponteggi e lavori in quota.",
-      "Ponteggi solo con autorizzazione ministeriale del Ministero del Lavoro e conformità dello schema tipo alle norme UNI EN 12810 e 12811.",
-      "Obblighi dell'impresa: PiMUS prima del montaggio, addetti abilitati (28 ore più aggiornamento quadriennale), verifica di primo impianto e verifiche successive documentate.",
-      "Costi 2026: 12-18 €/mq montato per cantieri standard, più 0,60-1,00 €/mq al mese di noleggio; fino a 20-25 €/mq per configurazioni complesse.",
-      "Le violazioni su montaggio e verifiche sono sanzionate penalmente, fino all'arresto per datore di lavoro e preposto, con possibile sospensione del cantiere."
-    ],
-    body: [
-      { type: "p", text: "Cadute dall'alto, cedimenti, montaggi improvvisati: i ponteggi restano uno dei punti più critici della sicurezza nei cantieri italiani. I dati [INAIL](https://www.inail.it) confermano che le cadute dall'alto sono la prima causa di infortuni gravi e mortali nelle costruzioni, e una quota rilevante di questi eventi è collegata a strutture montate, verificate o usate in modo non conforme. Per le imprese il quadro del 2026 è chiaro: il ponteggio non è un accessorio del cantiere ma un'opera provvisionale regolata da norme stringenti, con adempimenti precisi e responsabilità penali." },
-      { type: "h2", id: "norme-quadro", text: "Quali norme regolano i ponteggi nel 2026?" },
-      { type: "p", text: "Il riferimento è il Titolo IV del D.Lgs 81/2008 sui cantieri temporanei o mobili, in particolare gli articoli da 130 a 141. I ponteggi metallici fissi e i sistemi di ponteggio devono disporre di autorizzazione ministeriale rilasciata dal [Ministero del Lavoro](https://www.lavoro.gov.it), che attesta la conformità dello schema tipo alle norme europee della serie UNI EN 12810 e 12811. Il montaggio, lo smontaggio e la trasformazione vanno eseguiti sotto la diretta sorveglianza di un preposto e da lavoratori appositamente formati: l'abilitazione specifica, disciplinata dagli Accordi Stato-Regioni, prevede 28 ore di formazione teorico-pratica con aggiornamento quadriennale di 4 ore." },
-      { type: "h2", id: "pimus-verifiche", text: "PiMUS e verifiche: gli adempimenti obbligatori" },
-      { type: "p", text: "Il documento cardine è il PiMUS — Piano di Montaggio, Uso e Smontaggio — redatto dal datore di lavoro dell'impresa che impiega il ponteggio, sulla base dell'autorizzazione ministeriale e delle condizioni specifiche del cantiere. Le verifiche obbligatorie si articolano su due livelli: la verifica di primo impianto, da eseguire prima della messa in esercizio, e le verifiche successive dopo ogni montaggio, trasformazione, evento meteorologico eccezionale o prolungata sospensione dell'uso. Tutte le verifiche vanno documentate e conservate in cantiere. In caso di scostamenti dallo schema tipo autorizzato — configurazioni speciali, altezze oltre i 20 metri, sbalzi — serve un progetto con calcolo a firma di professionista abilitato." },
-      { type: "table", caption: "Ponteggi: adempimenti, responsabili e tempistiche", head: ["Adempimento", "Responsabile", "Quando", "Riferimento"], rows: [
-        ["Autorizzazione ministeriale dello schema tipo", "Fabbricante / fornitore", "Prima della commercializzazione", "Art. 131 D.Lgs 81/08"],
-        ["PiMUS", "Datore di lavoro utilizzatore", "Prima del montaggio", "Art. 136 D.Lgs 81/08"],
-        ["Abilitazione montatori (28 ore + aggiornamento)", "Datore di lavoro", "Prima dell'impiego; aggiornamento ogni 4 anni", "Accordi Stato-Regioni"],
-        ["Verifica di primo impianto", "Persona competente incaricata", "Prima della messa in esercizio", "Art. 137 D.Lgs 81/08"],
-        ["Verifiche successive e periodiche", "Datore di lavoro", "Dopo ogni montaggio, evento eccezionale, fermo prolungato", "Art. 137 D.Lgs 81/08"],
-        ["Progetto con calcolo (scostamenti dal tipo)", "Professionista abilitato", "Oltre 20 m di altezza o configurazioni speciali", "Art. 133 D.Lgs 81/08"]
-      ] },
-      { type: "quote", text: "Il PiMUS non è un adempimento di carta: è lo strumento con cui l'impresa dimostra di aver valutato ancoraggi, fondazioni e condizioni del sito. Nei controlli ispettivi la prima richiesta è sempre quella, e la sua assenza ferma il cantiere.", author: "ing. Davide Scaltriti, RSPP e consulente per la sicurezza nei cantieri edili" },
-      { type: "h2", id: "montaggio-sicuro", text: "Come si monta un ponteggio in sicurezza" },
-      { type: "p", text: "La sequenza corretta parte dal terreno: basi appoggiate su suolo portante o su ripartitori adeguati, poi telai, diagonali, correnti e impalcati completi di parapetti e fermapiede. L'ancoraggio alla costruzione segue lo schema ministeriale — in genere un ancoraggio ogni 20-22 mq di facciata, con maglia raddoppiata in prossimità dei vertici — e ogni elemento mancante va compensato secondo il manuale d'uso. Durante il montaggio i lavoratori operano con sistemi di protezione anticaduta, in genere linee vita provvisionali o sistemi di trattenuta, e l'accesso alla struttura avviene solo da scale interne o torri di servizio." },
-      { type: "list", items: [
-        "Ancoraggi ridotti, mal distribuiti o rimossi senza compensazione durante le lavorazioni.",
-        "Impalcati incompleti: assenza di fermapiede, tavole non bloccate, vuoti tra ponteggio ed edificio oltre i 20 cm.",
-        "Montaggio da parte di personale senza abilitazione specifica o con aggiornamento scaduto.",
-        "Carichi concentrati non previsti dal PiMUS, come depositi di materiale sui piani di lavoro.",
-        "Mancata verifica dopo eventi meteorologici eccezionali, in particolare vento forte.",
-        "Telai e componenti di marche e schemi diversi assemblati senza autorizzazione specifica."
-      ] },
-      { type: "h2", id: "costi-responsabilita", text: "Costi, sanzioni e responsabilità per le imprese" },
-      { type: "p", text: "Sul piano economico, nel 2026 il ponteggio a telaio prefabbricato montato costa in media 12-18 euro al metro quadro di facciata per cantieri standard, con punte di 20-25 euro per configurazioni complesse, grandi altezze o contesti urbani vincolati; il noleggio aggiunge 0,60-1,00 euro al metro quadro al mese. Sul piano delle responsabilità, la violazione delle norme su montaggio e verifiche è sanzionata penalmente: per il datore di lavoro e il preposto sono previste sanzioni che possono arrivare all'arresto, oltre alla sospensione dell'attività in caso di pericolo grave e imminente. Le verifiche documentate sono la prima difesa dell'impresa in sede ispettiva e giudiziaria, come ricordano le guide operative di [ANCE](https://www.ance.it) sulla sicurezza in cantiere." },
-      { type: "h2", id: "conclusioni", text: "Conclusioni: il ponteggio sicuro è un processo, non un prodotto" },
-      { type: "p", text: "La sicurezza del ponteggio si costruisce con un processo continuo: scelta di schemi autorizzati, PiMUS aderente alla realtà del cantiere, personale abilitato, verifiche documentate e manutenzione durante tutto l'uso. Per l'impresa il costo della conformità è marginale rispetto al rischio — umano, penale ed economico — di un infortunio o di un fermo cantiere. Nel 2026, con i controlli sulle costruzioni in aumento, lavorare in regola sui ponteggi è anche un argomento di affidabilità verso committenti e stazioni appaltanti." }
-    ],
-    faqs: [
-      { q: "Chi deve firmare il PiMUS?", a: "Il PiMUS è redatto e firmato dal datore di lavoro dell'impresa che monta e utilizza il ponteggio, eventualmente avvalendosi di un professionista o dell'RSPP. Va predisposto prima del montaggio e aggiornato a ogni variante significativa." },
-      { q: "Serve una formazione specifica per montare i ponteggi?", a: "Sì: montaggio, smontaggio e trasformazione richiedono lavoratori con abilitazione specifica di 28 ore tra teoria e pratica, secondo gli Accordi Stato-Regioni, con aggiornamento quadriennale di 4 ore. I lavori avvengono sotto la diretta sorveglianza di un preposto." },
-      { q: "Ogni quanto vanno verificati i ponteggi?", a: "Prima della messa in esercizio, con la verifica di primo impianto, e successivamente dopo ogni montaggio o trasformazione, dopo eventi meteorologici eccezionali e dopo fermi prolungati. Tutte le verifiche vanno documentate e conservate in cantiere." },
-      { q: "Quanto costa un ponteggio montato nel 2026?", a: "Per un ponteggio a telaio prefabbricato su facciata standard il costo montato è indicativamente di 12-18 €/mq, più noleggio di 0,60-1,00 €/mq al mese. Configurazioni speciali, grandi altezze o centri storici possono portare il prezzo a 20-25 €/mq." }
-    ],
-    tags: ["ponteggi", "sicurezza cantieri", "normativa", "INAIL"],
-    related: ["sicurezza-cantieri-2026-nuove-regole", "edilizia-2026-carenza-manodopera-cantieri", "mercato-costruzioni-2026-previsioni"]
+    related: ["prezzi-materiali-costruzione-2026", "rigenerazione-urbana-2026-progetti"]
   },
   {
   "slug": "cantiere-digitale-droni-sensori-monitoraggio",
@@ -515,7 +449,7 @@ export const ARTICLES_21_26: FullArticle[] = [
       { q: "Ci sono convegni con crediti formativi?", a: "Sì: il programma culturale prevede oltre 150 appuntamenti, molti accreditati per architetti, ingegneri e geometri, con focus su direttiva Case Green, Conto termico 3.0 e materiali circolari." }
     ],
     tags: ["Klimahouse", "fiere", "edilizia sostenibile", "efficienza energetica"],
-    related: ["direttiva-case-green-2026-cosa-cambia", "migliori-materiali-isolanti-2026", "saie-2026-bologna-anteprima"]
+    related: ["migliori-materiali-isolanti-2026", "saie-2026-bologna-anteprima"]
   },
   {
     slug: "made-expo-2027-milano-anteprima",

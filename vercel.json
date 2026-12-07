@@ -146,6 +146,26 @@
       "source": "/articolo/cila-scia-permessi-2026-guida-pratiche/",
       "destination": "https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/",
       "permanent": true
+    },
+    {
+      "source": "/articolo/ponteggi-sicurezza-montaggio-norme",
+      "destination": "https://www.ilgiornaleedile.it/articoli/ponteggi-norme-sicurezza.html",
+      "permanent": true
+    },
+    {
+      "source": "/articolo/ponteggi-sicurezza-montaggio-norme/",
+      "destination": "https://www.ilgiornaleedile.it/articoli/ponteggi-norme-sicurezza.html",
+      "permanent": true
+    },
+    {
+      "source": "/articolo/direttiva-case-green-2026-cosa-cambia",
+      "destination": "https://www.mediaedile.it/sostenibilita/direttiva-case-green-italia",
+      "permanent": true
+    },
+    {
+      "source": "/articolo/direttiva-case-green-2026-cosa-cambia/",
+      "destination": "https://www.mediaedile.it/sostenibilita/direttiva-case-green-italia",
+      "permanent": true
     }
   ]
 }

@@ -496,7 +496,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { q: "Gli interventi di isolamento acustico sono detraibili nel 2026?", a: "Sì, quando configurano manutenzione straordinaria rientrano nel Bonus ristrutturazioni con detrazione del 50% (36% per le seconde case) fino a 96.000 euro di spesa. Serve la CILA con indicazione dei lavori e il pagamento con bonifico parlante." }
     ],
     tags: ["acustica", "normativa", "dpcm 1997", "collaudo", "contenzioso"],
-    related: ["direttiva-case-green-2026-cosa-cambia", "ristrutturare-casa-2026-costi-guida", "efficienza-energetica-condomini-2026"]
+    related: ["ristrutturare-casa-2026-costi-guida", "efficienza-energetica-condomini-2026"]
   },
   {
     slug: "saie-2026-bologna-anteprima",
@@ -635,7 +635,7 @@ export const ARTICLES_11_20: FullArticle[] = [
       { q: "Si possono ottenere mutui e detrazioni per una casa prefabbricata in legno?", a: "Sì, senza differenze rispetto all'edilizia tradizionale: l'immobile accatastato come abitazione è mutuabile normalmente, e le nuove costruzioni accedono alle detrazioni previste per l'antisismica e l'efficientamento dove applicabili. Alcune banche offrono mutui green con spread ridotto per edifici in classe A con EPD dei materiali." }
     ],
     tags: ["legno", "prefabbricazione", "bioedilizia", "xlam", "progetti"],
-    related: ["direttiva-case-green-2026-cosa-cambia", "ristrutturare-casa-2026-costi-guida", "prezzi-materiali-costruzione-2026"]
+    related: ["ristrutturare-casa-2026-costi-guida", "prezzi-materiali-costruzione-2026"]
   },
   {
     slug: "superbonus-ultimi-cantieri-chiusura",
@@ -903,6 +903,6 @@ export const ARTICLES_11_20: FullArticle[] = [
       { q: "Il fotovoltaico sul tetto condominiale come si ripartisce?", a: "Con la configurazione di autoconsumo collettivo l'energia alimenta prima le utenze comuni (ascensore, luci scale, centrale termica) e poi, attraverso sistemi di riparto certificati, i singoli appartamenti che aderiscono. In alternativa il condominio può aderire o costituire una CER con soggetti esterni, ottenendo la tariffa incentivante sull'energia condivisa." }
     ],
     tags: ["efficienza energetica", "condominio", "riqualificazione", "cappotto", "incentivi"],
-    related: ["pompe-calore-2026-migliori-modelli", "fotovoltaico-edilizia-2026-incentivi", "direttiva-case-green-2026-cosa-cambia"]
+    related: ["pompe-calore-2026-migliori-modelli", "fotovoltaico-edilizia-2026-incentivi"]
   }
 ];
