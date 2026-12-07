@@ -70,10 +70,6 @@ export const ARTICLES_33_40: FullArticle[] = [
         ],
       },
       {
-        type: "quote",
-        text: "Due prodotti marcati CE possono avere prestazioni molto diverse. La marcatura garantisce che siano confrontabili, non che siano equivalenti.",
-      },
-      {
         type: "h2",
         text: "2. La Dichiarazione di Prestazione: il documento che conta",
         id: "dop",
@@ -326,10 +322,6 @@ export const ARTICLES_33_40: FullArticle[] = [
           "Resistenza allo scivolamento: per pavimenti e scale, soprattutto esterni e ambienti pubblici, va richiesta la classificazione ottenuta con il metodo dichiarato in DoP.",
           "Resistenza all'abrasione: rilevante nei pavimenti ad alto traffico, dove la finitura superficiale si consuma prima del materiale.",
         ],
-      },
-      {
-        type: "quote",
-        text: "Il valore che conta non è la media dichiarata nella scheda commerciale, ma il valore caratteristico usato nel calcolo: è quello che regge quando il vento spinge sulla lastra più esposta della facciata.",
       },
       {
         type: "h2",
