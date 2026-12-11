@@ -1,5 +1,6 @@
 import { applyEditorialRevisions } from "./revisions-20261127";
 import { condono2027 } from "./condono-2027";
+import { ecobonus2027Manovra } from "./ecobonus-2027-manovra";
 import { editorialNative } from "./editorial-native";
 /**
  * Indice dati articoli completi — Corriere Edile
@@ -17,6 +18,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...ecobonus2027Manovra,
   ...condono2027,
   ...editorialNative,
   ...ARTICLES_01_10,
