@@ -1,3 +1,4 @@
+import { baseAstaQuadro } from "./base-asta-quadro";
 import { fascicoloSubappalto } from "./fascicolo-subappalto";
 import { applyEditorialRevisions } from "./revisions-20261127";
 import { condono2027 } from "./condono-2027";
@@ -20,6 +21,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...baseAstaQuadro,
   ...fascicoloSubappalto,
   ...scadenzeBonus2026,
   ...ecobonus2027Manovra,
