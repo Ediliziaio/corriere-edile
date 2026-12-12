@@ -1,3 +1,4 @@
+import { fascicoloSubappalto } from "./fascicolo-subappalto";
 import { applyEditorialRevisions } from "./revisions-20261127";
 import { condono2027 } from "./condono-2027";
 import { ecobonus2027Manovra } from "./ecobonus-2027-manovra";
@@ -19,6 +20,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...fascicoloSubappalto,
   ...scadenzeBonus2026,
   ...ecobonus2027Manovra,
   ...condono2027,
