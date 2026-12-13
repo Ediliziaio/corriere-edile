@@ -1,3 +1,4 @@
+import { soccorsoChiarimenti } from "./soccorso-chiarimenti";
 import { baseAstaQuadro } from "./base-asta-quadro";
 import { fascicoloSubappalto } from "./fascicolo-subappalto";
 import { applyEditorialRevisions } from "./revisions-20261127";
@@ -21,6 +22,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...soccorsoChiarimenti,
   ...baseAstaQuadro,
   ...fascicoloSubappalto,
   ...scadenzeBonus2026,
