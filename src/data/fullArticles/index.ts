@@ -1,3 +1,4 @@
+import { consegnaParzialeLavori } from "./consegna-parziale-lavori";
 import { klimahouseVisita2027 } from "./klimahouse-2027-visita";
 import { soccorsoChiarimenti } from "./soccorso-chiarimenti";
 import { baseAstaQuadro } from "./base-asta-quadro";
@@ -23,6 +24,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...consegnaParzialeLavori,
   ...klimahouseVisita2027,
   ...soccorsoChiarimenti,
   ...baseAstaQuadro,
