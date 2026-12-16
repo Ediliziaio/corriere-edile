@@ -47,7 +47,7 @@ export default function ChiSiamo() {
 
         <LegalSection id="redazione" title="La redazione">
           <p>
-            Gli articoli sono firmati dalla Redazione di Corriere Edile. Ogni testo rimanda alle fonti
+            Gli articoli sono firmati dalla Redazione di Corriere Edile; quelli degli autori esterni riportano nome e qualifica. Ogni testo rimanda alle fonti
             ufficiali (Gazzetta Ufficiale, Agenzia delle Entrate, norme UNI, dati ISTAT e ANCE), che
             il lettore può controllare dai link nell&apos;articolo; quando una norma cambia aggiorniamo il
             pezzo e ne indichiamo la data.

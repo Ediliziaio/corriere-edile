@@ -59,6 +59,7 @@ export default function Header({ buildDate }: { buildDate: string }) {
           </p>
           <nav aria-label="Servizi utente" className="flex items-center gap-4">
             <Link href="/quale-titolo-edilizio" className="hover:text-gold-500">Quale pratica serve</Link>
+            <Link href="/diventa-autore" className="hidden hover:text-gold-500 sm:inline">Diventa autore</Link>
             <Link href="/contatti" className="hover:text-gold-500">Contatti</Link>
             <Link
               href="/archivio"

@@ -63,6 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "fiere-edilizia", priority: 0.7, last: siteNewest },
     { path: "archivio", priority: 0.6, last: siteNewest },
     { path: "chi-siamo", priority: 0.5, last: new Date(LEGAL_LAST_REVIEW) },
+    { path: "diventa-autore", priority: 0.5, last: new Date("2026-12-16") },
     { path: "contatti", priority: 0.5, last: new Date(LEGAL_LAST_REVIEW) },
   ].map((p) => ({
     url: `${SITE.url}/${p.path}/`,

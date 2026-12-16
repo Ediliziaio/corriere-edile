@@ -44,3 +44,4 @@ Lingua: italiano (it-IT). Editore: Domus Group S.r.l.
 - [Feed RSS](https://www.corrieredile.it/feed.xml)
 - [Chi siamo e redazione](https://www.corrieredile.it/chi-siamo/)
 - [Contatti](https://www.corrieredile.it/contatti/)
+- [Diventa autore](https://www.corrieredile.it/diventa-autore/): candidature per scrivere sulla testata

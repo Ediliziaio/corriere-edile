@@ -58,6 +58,7 @@ export default function Footer() {
             <li><Link href="/chi-siamo" className="hover:text-gold-500">Chi siamo</Link></li>
             <li><Link href="/chi-siamo" className="hover:text-gold-500">Redazione</Link></li>
             <li><Link href="/archivio" className="hover:text-gold-500">Archivio articoli</Link></li>
+            <li><Link href="/diventa-autore" className="hover:text-gold-500">Diventa autore</Link></li>
             <li><Link href="/contatti" className="hover:text-gold-500">Contatti</Link></li>
             <li><Link href="/contatti" className="hover:text-gold-500">Pubblicità</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-gold-500">Privacy Policy</Link></li>
