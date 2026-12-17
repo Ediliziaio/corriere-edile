@@ -1,3 +1,4 @@
+import { fideiussioneDigitale } from "./fideiussione-digitale";
 import { garaLavoriLotti } from "./gara-lavori-lotti";
 import { consegnaParzialeLavori } from "./consegna-parziale-lavori";
 import { klimahouseVisita2027 } from "./klimahouse-2027-visita";
@@ -25,6 +26,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...fideiussioneDigitale,
   ...garaLavoriLotti,
   ...consegnaParzialeLavori,
   ...klimahouseVisita2027,
