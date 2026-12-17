@@ -2782,18 +2782,18 @@ export const editorialNative: FullArticle[] = [
   "slug": "green-energy-group-progettare-la-ricarica-pensando-allimmobile",
   "category": "Prodotti & Materiali",
   "title": "Green Energy Group: colonnine di ricarica per casa e azienda",
-  "metaTitle": "Green Energy Group: colonnine di ricarica per veicoli",
-  "metaDescription": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
+  "metaTitle": "Colonnine di ricarica a casa e in azienda | Green Energy Group",
+  "metaDescription": "Quanti chilometri devi recuperare e quanto resta ferma la macchina? Due esempi per preparare una richiesta a Green Energy Group e confrontare le offerte.",
   "keywords": [
     "Green Energy Group",
     "colonnine di ricarica",
     "ricarica veicoli elettrici",
     "fotovoltaico e ricarica"
   ],
-  "subtitle": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
-  "excerpt": "Green Energy Group propone colonnine per veicoli elettrici. Parcheggio, impianto e orari di utilizzo aiutano a scegliere la ricarica per casa e azienda.",
+  "subtitle": "Quanti chilometri devi recuperare e quanto resta ferma la macchina? Due esempi per preparare una richiesta a Green Energy Group e confrontare le offerte.",
+  "excerpt": "Quanti chilometri devi recuperare e quanto resta ferma la macchina? Due esempi per preparare una richiesta a Green Energy Group e confrontare le offerte.",
   "published": "2026-10-22T07:18:01Z",
-  "updated": "2026-12-04",
+  "updated": "2026-12-17",
   "readingTime": 16,
   "author": {
     "name": "Redazione Corriere Edile",
@@ -2815,6 +2815,11 @@ export const editorialNative: FullArticle[] = [
       "type": "p",
       "text": "Un posto privato, un’autorimessa condivisa e l’area di un’attività hanno usi diversi. Per definire il progetto è utile descrivere chi utilizzerà la ricarica e quando il veicolo sarà presente. La verifica dell’impianto e delle condizioni del luogo permette poi di individuare una configurazione adatta, invece di scegliere soltanto una potenza di catalogo."
     },
+    {"type": "h2", "id": "esempio-soste", "text": "Due auto, gli stessi chilometri e tempi di sosta diversi"},
+    {"type": "p", "text": "Immagina due auto che percorrono 60 km al giorno. Sul display di entrambe leggi un consumo medio di 18 kWh ogni 100 km. Per il tragitto quotidiano ciascuna usa circa 10,8 kWh, calcolati moltiplicando 60 per 18 e dividendo per 100. È una stima dell’energia consumata in viaggio. Il prelievo alla presa comprende anche le perdite di ricarica."},
+    {"type": "p", "text": "La prima auto rientra alle 19 e riparte alle 7. La seconda torna in sede alle 12 e deve uscire di nuovo alle 14. Per recuperare 10,8 kWh in dodici ore la media teorica è 0,9 kW. In due ore diventa 5,4 kW. Queste medie servono a spiegare il bisogno al progettista. Per scegliere la colonnina occorrono anche i dati del veicolo e la verifica dell’impianto."},
+    {"type": "p", "text": "Prima di chiedere il preventivo, segna per una settimana ora di arrivo, prossima partenza, chilometri percorsi e disponibilità del posto. Evidenzia il giorno con la sosta più breve. Se in azienda due veicoli arrivano insieme, indica quale deve ripartire per primo."},
+    {"type": "p", "text": "Chiedi a Green Energy Group di separare nel preventivo dispositivo, percorso dei cavi, opere accessorie e configurazione. Se una proposta comprende la gestione dei carichi, fatti descrivere cosa succede durante quella sosta breve quando anche il resto dell’edificio richiede energia."},
     {
       "type": "h2",
       "id": "sezione-1",
