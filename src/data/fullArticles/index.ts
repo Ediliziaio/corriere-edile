@@ -1,3 +1,4 @@
+import { rettificaGaraLavori } from "./rettifica-gara-lavori";
 import { sopralluogoGaraLavori } from "./sopralluogo-gara-lavori";
 import { fideiussioneDigitale } from "./fideiussione-digitale";
 import { garaLavoriLotti } from "./gara-lavori-lotti";
@@ -27,6 +28,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...rettificaGaraLavori,
   ...sopralluogoGaraLavori,
   ...fideiussioneDigitale,
   ...garaLavoriLotti,
