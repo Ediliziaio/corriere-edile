@@ -11,6 +11,7 @@ import { applyEditorialRevisions } from "./revisions-20261127";
 import { condono2027 } from "./condono-2027";
 import { ecobonus2027Manovra } from "./ecobonus-2027-manovra";
 import { ecobonus2027PompeCalore } from "./ecobonus-2027-pompe-calore";
+import { contoTermicoPortaltermicoCorrettivo } from "./conto-termico-portaltermico-correttivo";
 import { scadenzeBonus2026 } from "./scadenze-bonus-2026";
 import { editorialNative } from "./editorial-native";
 /**
@@ -29,6 +30,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...contoTermicoPortaltermicoCorrettivo,
   ...rettificaGaraLavori,
   ...sopralluogoGaraLavori,
   ...fideiussioneDigitale,
