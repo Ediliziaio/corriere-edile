@@ -1,3 +1,4 @@
+import { manodoperaGaraOre } from "./manodopera-gara-ore";
 import { programmaGaraLombardia } from "./programma-gara-lombardia";
 import { rettificaGaraLavori } from "./rettifica-gara-lavori";
 import { sopralluogoGaraLavori } from "./sopralluogo-gara-lavori";
@@ -31,6 +32,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...manodoperaGaraOre,
   ...programmaGaraLombardia,
   ...contoTermicoPortaltermicoCorrettivo,
   ...rettificaGaraLavori,
