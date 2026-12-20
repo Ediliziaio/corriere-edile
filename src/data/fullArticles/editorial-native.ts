@@ -839,8 +839,8 @@ export const editorialNative: FullArticle[] = [
     "subtitle": "Una guida alla lettura per organizzare il confronto con il tecnico.",
     "excerpt": "Leggi piante, sezioni, dettagli e quote per preparare il sopralluogo. Domande al tecnico, riferimenti alle revisioni e una scheda CSV da compilare.",
     "published": "2026-11-17",
-    "updated": "2026-11-18",
-    "readingTime": 12,
+    "updated": "2026-12-20",
+    "readingTime": 13,
     "author": {
       "name": "Redazione Corriere Edile",
       "role": "Redazione",
@@ -1049,6 +1049,18 @@ export const editorialNative: FullArticle[] = [
         "text": "La [scheda di lettura delle tavole per il sopralluogo](https://www.corrieredile.it/downloads/tavole-progetto-revisioni-quote-sopralluogo.csv) comprende campi per ambiente, documento, revisione, tipo di rappresentazione, quota da chiarire, foto e domanda. È un modello organizzativo vuoto, non un elaborato tecnico. Usa riferimenti brevi che permettano di trovare gli allegati e lascia distinguibili osservazioni personali, documenti disponibili e risposte del professionista."
       },
       {
+        "type": "h3",
+        "text": "Due quote diverse sulla stessa porta. Quale annotare?"
+      },
+      {
+        "type": "p",
+        "text": "Esempio di sopralluogo. La pianta A03, revisione 2, riporta 90 cm per la porta della cucina. Il dettaglio D07, revisione 1, indica 96 cm. Prima di chiedere quale misura usare, guarda dove terminano le due linee di quota. Potrebbero descrivere il passaggio libero e il vano nella muratura, due distanze diverse."
+      },
+      {
+        "type": "p",
+        "text": "Nella scheda apri due righe con lo stesso codice porta, P04. Copia in ciascuna la sigla della tavola, la revisione e il valore con la sua unità. Nella colonna delle domande scrivi “Da quale superficie a quale superficie si misura? Quale elaborato vale per l’ordine?”. Lascia aperta la voce finché il tecnico non conferma il riferimento e registra la risposta con la data. Il numero di revisione vale per il singolo elaborato."
+      },
+      {
         "type": "table",
         "rows": [
           [
@@ -1116,8 +1128,8 @@ export const editorialNative: FullArticle[] = [
     "subtitle": "Organizza il portfolio lavori della tua impresa edile per il 2027: perimetro, fotografie, riscontri e scheda progetto compilabile.",
     "excerpt": "Organizza il portfolio lavori della tua impresa edile per il 2027: perimetro, fotografie, riscontri e scheda progetto compilabile.",
     "published": "2026-11-16",
-    "updated": "2026-11-18",
-    "readingTime": 13,
+    "updated": "2026-12-20",
+    "readingTime": 14,
     "author": {
       "name": "Redazione Corriere Edile",
       "role": "Redazione",
@@ -1391,6 +1403,18 @@ export const editorialNative: FullArticle[] = [
       {
         "type": "p",
         "text": "Puoi usare la [scheda progetto per il portfolio](/risorse/scheda-portfolio-lavori-impresa-edile.csv) come traccia di raccolta prima di scrivere la pagina. Il file CSV si apre in un foglio di calcolo e lascia vuoti i campi da compilare: non contiene esperienze attribuite a imprese reali, risultati precostituiti o testi da pubblicare senza verifica."
+      },
+      {
+        "type": "h3",
+        "text": "Come descrivere un lavoro quando hai foto di tutto il cantiere"
+      },
+      {
+        "type": "p",
+        "text": "Immagina che il cliente ti consegni venti foto di un appartamento finito. La tua squadra ha rifatto i sottofondi e posato il pavimento. Cucina, impianti e tinteggiatura erano affidati ad altri. Quale foto aprirà la scheda? Scegli il passaggio fra corridoio e soggiorno, dove si vede la continuità della posa. Usa il campo “Perimetro” per indicare i due ambienti e le lavorazioni eseguite."
+      },
+      {
+        "type": "p",
+        "text": "Ecco una possibile didascalia per questo esempio. “Il cliente voleva mantenere le porte esistenti. Prima di ordinare il pavimento abbiamo verificato con il posatore lo spazio disponibile sotto le ante. Nella prima foto si vede il controllo alla soglia, nella seconda il raccordo finito.” Se hai soltanto la seconda immagine, elimina il rimando alla prima e indica dove hai registrato la verifica."
       },
       {
         "type": "p",
