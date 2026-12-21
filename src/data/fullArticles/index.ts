@@ -1,3 +1,4 @@
+import { avvalimentoGaraLavori } from "./avvalimento-gara-lavori-verifica-risorse";
 import { conferimentoRifiutiDemolizioneGara } from "./conferimento-rifiuti-demolizione-gara";
 import { corpoMisuraOfferta } from "./corpo-misura-offerta";
 import { manodoperaGaraOre } from "./manodopera-gara-ore";
@@ -34,6 +35,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...avvalimentoGaraLavori,
   ...corpoMisuraOfferta,
   ...conferimentoRifiutiDemolizioneGara,
   ...manodoperaGaraOre,
