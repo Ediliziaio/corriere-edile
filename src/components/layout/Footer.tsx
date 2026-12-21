@@ -60,7 +60,7 @@ export default function Footer() {
             <li><Link href="/archivio" className="hover:text-gold-500">Archivio articoli</Link></li>
             <li><Link href="/diventa-autore" className="hover:text-gold-500">Diventa autore</Link></li>
             <li><Link href="/contatti" className="hover:text-gold-500">Contatti</Link></li>
-            <li><Link href="/contatti" className="hover:text-gold-500">Pubblicità</Link></li>
+            <li><Link href="/contatti/?motivo=pubblicita" className="hover:text-gold-500">Pubblicità</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-gold-500">Privacy Policy</Link></li>
             <li><Link href="/cookie-policy" className="hover:text-gold-500">Cookie Policy</Link></li>
             <li><Link href="/termini" className="hover:text-gold-500">Termini e condizioni</Link></li>

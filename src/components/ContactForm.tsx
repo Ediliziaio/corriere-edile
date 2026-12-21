@@ -1,152 +1,125 @@
 "use client";
+import {useEffect, useRef} from "react";
+import {inviaLead} from "../lib/eicLead";
 
-import { useState, type FormEvent } from "react";
-import Link from "next/link";
-import { Send, CheckCircle2 } from "lucide-react";
-import { inviaLead } from "@/lib/eicLead";
-import { EIC_FORM_ID } from "@/lib/site";
+const motivi = [
+  ["articolo", "Proporre un articolo", "Quale tema vuoi approfondire e perché interessa ai lettori?", "Redazione"],
+  ["autore", "Candidarmi come autore o giornalista", "", "Candidature"],
+  ["notizia", "Segnalare una notizia o inviare un comunicato", "Che cosa è successo, dove e quando?", "Redazione"],
+  ["rettifica", "Segnalare un errore", "Quale passaggio va corretto e perché?", "Redazione"],
+  ["pubblicita", "Pubblicità o articolo sponsorizzato", "Che cosa vuoi promuovere e in quale periodo?", "Commerciale"],
+  ["partnership", "Proporre una partnership", "Che iniziativa hai in mente e con quale organizzazione?", "Partnership"],
+  ["altro", "Altra richiesta", "Come possiamo aiutarti?", "Informazioni"]
+];
 
-/**
- * Form contatti.
- * Il sito e' un export statico: l'invio va al CRM di Edilizia in Cloud, che
- * crea il contatto con la campagna di provenienza (UTM, gclid, fbclid).
- * La conferma compare solo quando il CRM ha accettato; se l'invio fallisce il
- * form resta com'e', con i dati gia' scritti, e si puo' riprovare.
- */
-export default function ContactForm() {
-  const [sent, setSent] = useState(false);
-  const [privacy, setPrivacy] = useState(false);
-  const [invio, setInvio] = useState(false);
-  const [errore, setErrore] = useState(false);
-
-  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+function collega(form: HTMLFormElement) {
+  const motivo = form.elements.namedItem("motivo") as HTMLSelectElement;
+  const telefono = form.elements.namedItem("telefono") as HTMLInputElement;
+  const risposta = form.elements.namedItem("risposta") as HTMLSelectElement;
+  const pulsante = form.querySelector("button[type=submit]") as HTMLButtonElement;
+  const errore = form.querySelector<HTMLElement>("[role=alert]")!;
+  const campi = form.querySelector("fieldset")!;
+  const richiesta = new URLSearchParams(location.search).get("motivo");
+  if (motivi.some(m=>m[0]===richiesta)) motivo.value=richiesta!;
+  function aggiorna(){
+    const codice=motivo.value;
+    const attivo=!!codice && codice!=="autore";
+    campi.hidden=campi.disabled=!attivo;
+    form.querySelectorAll<HTMLElement>("[data-per]").forEach(el=>{
+      el.hidden=!el.dataset.per!.split(" ").includes(codice);
+      const input=el.querySelector("input");
+      if(input) input.disabled=el.hidden;
+    });
+    form.querySelector("[data-domanda]")!.textContent=motivi.find(m=>m[0]===codice)?.[2] || "";
+    telefono.required=risposta.value==="Telefono";
+    form.querySelector("[data-tel]")!.textContent=telefono.required?"Telefono *":"Telefono (facoltativo)";
+    errore.hidden=true;
+  }
+  function promuovi(){motivo.value="pubblicita"; aggiorna(); motivo.focus()}
+  const promo=form.querySelector("button[type=button]")!;
+  async function invia(e: Event){
     e.preventDefault();
-    if (invio) return;
-    const fd = new FormData(e.currentTarget);
-    const campo = (k: string) => String(fd.get(k) ?? "").trim();
-    setInvio(true);
-    setErrore(false);
-    try {
-      await inviaLead(EIC_FORM_ID, {
-        nome: campo("nome"),
-        email: campo("email"),
-        azienda: campo("azienda"),
-        messaggio: campo("messaggio"),
-        tipo: "contatto",
-      });
-      setSent(true);
-    } catch {
-      setErrore(true);
-    } finally {
-      setInvio(false);
+    if(campi.disabled || pulsante.disabled) return;
+    const dati: Record<string,string>={};
+    new FormData(form).forEach((v,k)=>{if(String(v).trim()) dati[k]=String(v).trim()});
+    const tipo=motivi.find(m=>m[0]===motivo.value);
+    if(!tipo || dati.sito_web) return;
+    errore.hidden=true;
+    if(!dati.nome || !dati.messaggio || (motivo.value==="rettifica" && !dati.articolo) ||
+       (dati.telefono && !/^[+() .0-9-]+$/.test(dati.telefono)) ||
+       (dati.telefono && dati.telefono.replace(/\D/g,"").length<6) ||
+       (dati.link && !/^https?:\/\//i.test(dati.link))){
+      errore.textContent="Controlla i campi obbligatori, il numero di telefono e gli eventuali link (http o https).";
+      errore.hidden=false;return;
+    }
+    pulsante.disabled=motivo.disabled=campi.disabled=true;
+    pulsante.textContent="Invio in corso…";
+    try{
+      await inviaLead("00dbef0b-c482-48c1-a26c-e90324de5bf7",{...dati,tipo:"contatto",testata:"Corriere Edile",reparto:tipo[3],pagina:location.origin+location.pathname});
+      form.hidden=true;
+      const ok=form.nextElementSibling as HTMLElement;
+      ok.hidden=false;ok.focus();
+    }catch{
+      pulsante.disabled=motivo.disabled=campi.disabled=false;
+      pulsante.textContent="Invia richiesta";
+      errore.textContent="Invio non riuscito. I dati sono rimasti nel modulo. Riprova tra poco.";
+      errore.hidden=false;
     }
   }
+  aggiorna();
+  form.addEventListener("change",aggiorna);
+  promo.addEventListener("click",promuovi);
+  form.addEventListener("submit",invia);
+  return ()=>{
+    form.removeEventListener("change",aggiorna);
+    promo.removeEventListener("click",promuovi);
+    form.removeEventListener("submit",invia);
+  };
+}
 
-  if (sent) {
-    return (
-      <div
-        role="status"
-        className="mt-4 flex items-start gap-3 rounded-lg border border-gold-500 bg-gold-50 p-5"
-      >
-        <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-gold-600" aria-hidden="true" />
-        <div>
-          <p className="font-serif text-lg font-bold text-navy-800">Messaggio inviato!</p>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Grazie per averci scritto. La redazione ti risponderà entro 2 giorni lavorativi.
-          </p>
-        </div>
-      </div>
-    );
-  }
-
-  return (
-    <form
-      className="mt-4 space-y-4"
-      aria-label="Modulo di contatto"
-      aria-busy={invio}
-      onSubmit={onSubmit}
-    >
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label htmlFor="ct-nome" className="mb-1 block text-sm font-semibold text-navy-800">
-            Nome e cognome *
-          </label>
-          <input
-            id="ct-nome"
-            name="nome"
-            type="text"
-            required
-            autoComplete="name"
-            className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-sm outline-none focus:border-navy focus:ring-1 focus:ring-navy"
-          />
-        </div>
-        <div>
-          <label htmlFor="ct-email" className="mb-1 block text-sm font-semibold text-navy-800">
-            Email *
-          </label>
-          <input
-            id="ct-email"
-            name="email"
-            type="email"
-            required
-            autoComplete="email"
-            className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-sm outline-none focus:border-navy focus:ring-1 focus:ring-navy"
-          />
-        </div>
-      </div>
-      <div>
-        <label htmlFor="ct-azienda" className="mb-1 block text-sm font-semibold text-navy-800">
-          Ragione sociale <span className="font-normal text-muted-foreground">(facoltativo)</span>
-        </label>
-        <input
-          id="ct-azienda"
-          name="azienda"
-          type="text"
-          autoComplete="organization"
-          className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-sm outline-none focus:border-navy focus:ring-1 focus:ring-navy"
-        />
-      </div>
-      <div>
-        <label htmlFor="ct-msg" className="mb-1 block text-sm font-semibold text-navy-800">
-          Messaggio *
-        </label>
-        <textarea
-          id="ct-msg"
-          name="messaggio"
-          required
-          rows={6}
-          className="w-full rounded-md border border-border bg-white px-3 py-2.5 text-sm outline-none focus:border-navy focus:ring-1 focus:ring-navy"
-        />
-      </div>
-      <div className="flex items-start gap-2">
-        <input
-          id="ct-privacy"
-          type="checkbox"
-          required
-          checked={privacy}
-          onChange={(e) => setPrivacy(e.target.checked)}
-          className="mt-1 h-4 w-4 rounded border-border accent-navy focus:ring-gold-500"
-        />
-        <label htmlFor="ct-privacy" className="text-sm leading-relaxed text-muted-foreground">
-          Ho letto la{" "}
-          <Link href="/privacy-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
-            Privacy Policy
-          </Link>{" "}
-          e acconsento al trattamento dei miei dati per la risposta alla richiesta. *
-        </label>
-      </div>
-      {errore && (
-        <p role="alert" className="text-sm font-semibold text-destructive">
-          Invio non riuscito. Riprova tra poco.
-        </p>
-      )}
-      <button
-        type="submit"
-        disabled={invio}
-        className="inline-flex items-center gap-2 rounded-md bg-gold-500 px-6 py-3 text-sm font-bold text-navy-900 hover:bg-gold-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-navy disabled:cursor-not-allowed disabled:opacity-60"
-      >
-        <Send className="h-4 w-4" aria-hidden="true" /> {invio ? "Invio in corso…" : "Invia messaggio"}
-      </button>
+export default function ContactForm(){
+  const ref=useRef<HTMLFormElement>(null);
+  useEffect(()=>{if(ref.current) return collega(ref.current)},[]);
+  return <div className="richiesta-testata">
+    <style>{`
+.richiesta-testata{max-width:680px;margin:20px auto;color:#17283a;font:16px/1.5 system-ui,sans-serif}
+.richiesta-testata form{display:grid;gap:16px;border:1px solid #d5dce2;border-top:4px solid #122f54;border-radius:8px;padding:clamp(14px,3vw,26px);background:white;min-width:0}
+.richiesta-testata fieldset{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;padding:0;border:0;margin:0}
+.richiesta-testata label{display:block;font:600 15px/1.45 system-ui,sans-serif;color:#17283a;min-width:0}
+.richiesta-testata :is(input:not([type=checkbox]),textarea,select){display:block;font:400 16px/1.45 system-ui,sans-serif;border:1px solid #8797a6;border-radius:5px;width:100%;min-width:0;max-width:100%;box-sizing:border-box;padding:10px;background:white;color:#17283a;margin-top:5px}
+.richiesta-testata :focus-visible{outline:3px solid #122f54;outline-offset:2px}
+.richiesta-testata button[type=submit],.richiesta-testata a.autore{background:#122f54;color:white;padding:13px 18px;font-weight:650;border-radius:5px;cursor:pointer;text-align:center;border:0}
+.richiesta-testata a,.richiesta-testata button[type=button]{color:#122f54;text-decoration:underline;cursor:pointer;font:inherit}
+.richiesta-testata button[type=button]{background:none;border:0;padding:0}
+.richiesta-testata small{display:block;font:400 14px/1.5 system-ui,sans-serif}
+.richiesta-testata [role=alert]{color:#a41616}
+.richiesta-testata [role=status]{background:#e8f6ec;padding:20px}
+.richiesta-testata [hidden]{display:none!important}
+`}</style>
+    <form ref={ref} method="post" aria-label="Scrivi alla testata">
+      <label>Perché ci scrivi? *
+        <select name="motivo" required defaultValue=""><option value="" disabled>Scegli il motivo</option>
+          {motivi.map(([id,nome])=><option key={id} value={id}>{nome}</option>)}
+        </select>
+      </label>
+      <a hidden data-per="autore" className="autore" href="/diventa-autore/">Vai a Diventa autore →</a>
+      <fieldset hidden disabled>
+        <small data-per="articolo" hidden>La redazione valuterà la proposta. La pubblicazione non è garantita. Vuoi promuovere un prodotto? <button type="button">Scegli pubblicità</button></small>
+        <label data-per="rettifica" hidden>Titolo o link dell’articolo *<input name="articolo" required maxLength={500}/></label>
+        <label>Messaggio *<small data-domanda=""></small><textarea name="messaggio" rows={5} required maxLength={5000}/></label>
+        <label data-per="notizia articolo rettifica pubblicita partnership" hidden>Link a materiali o sito (facoltativo)<input name="link" type="url" maxLength={1000} placeholder="https://…"/></label>
+        <label>Nome e cognome *<input name="nome" autoComplete="name" required maxLength={120}/></label>
+        <label data-per="pubblicita partnership notizia articolo rettifica altro" hidden>Azienda o ente (facoltativo)<input name="azienda" autoComplete="organization" maxLength={160}/></label>
+        <label>Email *<input name="email" type="email" autoComplete="email" required maxLength={200}/></label>
+        <label>Come preferisci ricevere risposta?<select name="risposta"><option>Email</option><option>Telefono</option></select></label>
+        <label><span data-tel="">Telefono (facoltativo)</span><input name="telefono" type="tel" autoComplete="tel" maxLength={30} pattern=".*[0-9].*"/></label>
+        <input hidden tabIndex={-1} autoComplete="off" name="sito_web" aria-hidden="true"/>
+        <label><input type="checkbox" name="privacy" value="si" required/> Ho letto l’<a href="/privacy-policy/" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per ricevere risposta. *</label>
+        <small>* Campi obbligatori</small>
+        <div role="alert" hidden></div>
+        <button type="submit">Invia richiesta</button>
+      </fieldset>
     </form>
-  );
+    <div role="status" hidden tabIndex={-1}>Grazie, Corriere Edile ha ricevuto la tua richiesta.</div>
+  </div>
 }
