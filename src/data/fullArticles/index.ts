@@ -1,3 +1,4 @@
+import { conferimentoRifiutiDemolizioneGara } from "./conferimento-rifiuti-demolizione-gara";
 import { corpoMisuraOfferta } from "./corpo-misura-offerta";
 import { manodoperaGaraOre } from "./manodopera-gara-ore";
 import { programmaGaraLombardia } from "./programma-gara-lombardia";
@@ -34,6 +35,7 @@ export * from "./types";
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
   ...corpoMisuraOfferta,
+  ...conferimentoRifiutiDemolizioneGara,
   ...manodoperaGaraOre,
   ...programmaGaraLombardia,
   ...contoTermicoPortaltermicoCorrettivo,
