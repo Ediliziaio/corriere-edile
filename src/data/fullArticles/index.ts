@@ -1,3 +1,4 @@
+import { costoSaggiCapitolatoGaraLavori } from "./costo-saggi-capitolato-gara-lavori";
 import { noloCaldoGaraLavori } from "./nolo-a-caldo-gara-lavori-verifica-prezzo";
 import { avvalimentoGaraLavori } from "./avvalimento-gara-lavori-verifica-risorse";
 import { conferimentoRifiutiDemolizioneGara } from "./conferimento-rifiuti-demolizione-gara";
@@ -36,6 +37,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...costoSaggiCapitolatoGaraLavori,
   ...noloCaldoGaraLavori,
   ...avvalimentoGaraLavori,
   ...corpoMisuraOfferta,
