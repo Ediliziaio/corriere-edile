@@ -16,11 +16,11 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       "tetto 96000 euro ecobonus",
     ],
     subtitle:
-      "Il Servizio Bilancio, il 18 dicembre 2026, legge la proposta del Governo: la sostituzione con pompe di calore ad alta efficienza e con geotermia a bassa entalpia entra nell'articolo 360-ter. Non è ancora legge.",
+      "Aggiornamento 23 dicembre 2026: il testo approvato dalla Camera in prima lettura comprende la modifica sulle pompe di calore e sulla geotermia. Non è ancora una nuova legge vigente.",
     excerpt:
       "L'emendamento 4.67, presentato il 15 dicembre, scrive in modo espresso pompe di calore e geotermia nell'ecobonus 2027. Aliquote, tetto di spesa e il parallelo sui beni vincolati.",
     published: "2026-12-18T18:20:00+01:00",
-    updated: "2026-12-18T18:20:00+01:00",
+    updated: "2026-12-23T07:00:00+01:00",
     readingTime: 24,
     author: {
       name: "Redazione Corriere Edile",
@@ -33,13 +33,17 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     imageCaption:
       "Grafica originale della testata. L'emendamento 4.67 è una proposta del Governo alla Camera, non una norma pubblicata in Gazzetta Ufficiale.",
     summary: [
-      "Il 15 dicembre 2026 il Governo ha presentato l'emendamento 4.67 all'A.C. 3174-bis. Il 18 dicembre il Servizio Bilancio lo ha esaminato nel dossier n. 567.",
+      "Il 15 dicembre 2026 il Governo ha presentato l'emendamento 4.67. Il 22 dicembre la Camera ha approvato il disegno di legge di bilancio in prima lettura; non è ancora una nuova legge vigente.",
       "La proposta antepone, nella lettera c) dell'articolo 360-ter, le spese per sostituire l'impianto di climatizzazione invernale con pompe di calore ad alta efficienza e con impianti geotermici a bassa entalpia.",
       "Le aliquote restano quelle del disegno di legge: 36%, oppure 50% se paga il proprietario o il titolare di un diritto reale sull'abitazione principale. Il tetto è di spesa, 96.000 euro per unità.",
       "A legislazione vigente, per il 2027, l'Agenzia indica ancora il 36% e il 30%. Il vademecum ENEA aggiornato al 23 settembre 2026 indica una detrazione massima di 30.000 euro.",
       "L'emendamento 4.047, nello stesso giorno di deposito, aggiunge l'articolo 4-bis: la detrazione del 19% sui beni vincolati uscirebbe dai tetti legati al reddito. Anche questa è una proposta.",
     ],
     body: [
+      {
+        type: "p",
+        text: "Aggiornamento del 23 dicembre 2026. La [seduta 766 della Camera del 22 dicembre](https://webtv.camera.it/evento/33281) ha concluso la prima lettura del disegno di legge di bilancio C. 3174-bis-A/R. Nel [dossier parlamentare ID0016d del 20 dicembre](https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm), la modifica derivata dall'emendamento 4.67 è riportata all'articolo 1, comma 19, lettera b): la futura lettera c) del comma 2 dell'articolo 360-ter include anche le sostituzioni con pompe di calore ad alta efficienza e con geotermia a bassa entalpia. L'approvazione della Camera non conclude l'iter parlamentare. Le aliquote e i limiti descritti per il nuovo regime restano condizionati all'approvazione definitiva, alla pubblicazione e alla decorrenza della legge. La ricostruzione che segue documenta la proposta originaria del 15 dicembre e il dossier del 18 dicembre.",
+      },
       {
         type: "p",
         text: "Il 18 dicembre 2026 il punto da leggere, per chi deve quotare una pompa di calore da pagare nel 2027, non è un articolo di Gazzetta. È il dossier n. 567 del Servizio Bilancio dello Stato, pubblicato quel giorno sulla proposta emendativa 4.67 del Governo al disegno di legge di bilancio. Il dossier dice che la proposta è stata presentata nella seduta del 15 dicembre. Il testo è nell'[allegato al bollettino della V Commissione del 16 dicembre](https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/html/2026/12/16/05/allegato.htm). Finché la legge non è pubblicata, un preventivo che scrive «detrazione certa» anticipa un voto.",
@@ -67,7 +71,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il 4.67 non è un emendamento di una riga. Nello stesso testo, come parte consequenziale, il Governo inserisce norme su ritenute e imposte sostitutive degli utili di alcune imprese dell'energia, sulla proroga del reverse charge, sull'imposta di bollo dei contratti di credito al consumo formati all'estero, su un fondo per i nuovi nati, sul Codice del terzo settore, sui frontalieri di Como e Varese che lavorano nei Grigioni e sull'adeguamento delle addizionali regionale e comunale. Chi legge solo la pagina sulle pompe di calore deve sapere che il voto, se ci sarà, è sull'intera proposta. Il dossier n. 567 esamina pezzo per pezzo. Qui interessa il pezzo sull'articolo 4.",
+        text: "Il 4.67 non è un emendamento di una riga. Nello stesso testo, come parte consequenziale, il Governo inserisce norme su ritenute e imposte sostitutive degli utili di alcune imprese dell'energia, sulla proroga del reverse charge, sull'imposta di bollo dei contratti di credito al consumo formati all'estero, su un fondo per i nuovi nati, sul Codice del terzo settore, sui frontalieri di Como e Varese che lavorano nei Grigioni e sull'adeguamento delle addizionali regionale e comunale. Chi legge solo la pagina sulle pompe di calore deve sapere che la proposta originaria comprendeva più disposizioni. Il dossier n. 567 esamina pezzo per pezzo. Qui interessa il pezzo sull'articolo 4.",
       },
       {
         type: "h2",
@@ -107,7 +111,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il [vademecum ENEA sulle pompe di calore](https://www.efficienzaenergetica.enea.it/images/detrazioni/VADEMECUM_2026/347_POMPE%20DI%20CALORE.pdf), aggiornato al 23 settembre 2026 e riferito al comma 347 della legge n. 296 del 2006, stampa la stessa sequenza di aliquote e aggiunge il limite: detrazione massima ammissibile di 30.000 euro per unità immobiliare. Fino al 31 dicembre 2024 l'aliquota indicata è il 65%. Nel 2025 e nel 2026 è il 50% sull'abitazione principale e il 36% negli altri casi. Nel 2027, nel vademecum, è il 36% sull'abitazione principale e il 30% negli altri casi. Per i redditi sopra 75.000 euro il foglio rinvia all'articolo 16-ter del D.P.R. 917/1986. Per la nozione di abitazione principale rinvia alla circolare dell'Agenzia n. 8/E del 19 giugno 2025. Quel foglio è anteriore all'emendamento e descrive il regime che l'ENEA sta applicando, non il testo che la Camera deve ancora votare.",
+        text: "Il [vademecum ENEA sulle pompe di calore](https://www.efficienzaenergetica.enea.it/images/detrazioni/VADEMECUM_2026/347_POMPE%20DI%20CALORE.pdf), aggiornato al 23 settembre 2026 e riferito al comma 347 della legge n. 296 del 2006, stampa la stessa sequenza di aliquote e aggiunge il limite: detrazione massima ammissibile di 30.000 euro per unità immobiliare. Fino al 31 dicembre 2024 l'aliquota indicata è il 65%. Nel 2025 e nel 2026 è il 50% sull'abitazione principale e il 36% negli altri casi. Nel 2027, nel vademecum, è il 36% sull'abitazione principale e il 30% negli altri casi. Per i redditi sopra 75.000 euro il foglio rinvia all'articolo 16-ter del D.P.R. 917/1986. Per la nozione di abitazione principale rinvia alla circolare dell'Agenzia n. 8/E del 19 giugno 2025. Quel foglio è anteriore all'emendamento e descrive il regime che l'ENEA sta applicando, non il testo di bilancio approvato in prima lettura.",
       },
       {
         type: "p",
@@ -205,7 +209,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il dossier ricorda che l'articolo 360-ter riproduce le disposizioni vigenti su ripartizione in dieci quote, asseverazioni, controlli dell'ENEA e decreti attuativi, ai commi da 6 a 11. L'emendamento 4.67 non sostituisce quei commi e non pubblica una nuova tabella di COP o di efficienza stagionale. Chi installa nel 2026, e chi progetta un lavoro 2027 in attesa del voto, ha come riferimento operativo il vademecum ENEA del 23 settembre 2026, da rileggere se un decreto successivo cambierà i requisiti. Il foglio riguarda gli interventi con data di inizio lavori dal 6 ottobre 2020.",
+        text: "Il dossier ricorda che l'articolo 360-ter riproduce le disposizioni vigenti su ripartizione in dieci quote, asseverazioni, controlli dell'ENEA e decreti attuativi, ai commi da 6 a 11. L'emendamento 4.67 non sostituisce quei commi e non pubblica una nuova tabella di COP o di efficienza stagionale. Chi installa nel 2026, e chi progetta un lavoro 2027 in attesa della legge definitiva, ha come riferimento operativo il vademecum ENEA del 23 settembre 2026, da rileggere se un decreto successivo cambierà i requisiti. Il foglio riguarda gli interventi con data di inizio lavori dal 6 ottobre 2020.",
       },
       {
         type: "p",
@@ -248,7 +252,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il bonus ristrutturazioni del disegno di legge, articolo 360-quater, ha per le spese del 2027 la stessa coppia di aliquote, 36% e 50% alle stesse condizioni di titolarità, entro 96.000 euro di spesa per unità. È un articolo diverso dall'ecobonus e, nel testo base, un tetto diverso quando il lavoro energetico è sulle parti comuni, dove l'ecobonus usa 40.000 euro per unità. La [guida sui bonus edilizi 2026](/articolo/bonus-edilizi-2026-guida-completa/) resta il punto di partenza per le spese di quest'anno, con i tetti di detrazione per tipologia che l'Agenzia pubblica oggi. Non va aggiornata, nel contratto, con aliquote del 2027 che la Camera non ha ancora votato. Il bonus mobili, nel testo base, è un'altra norma ancora: non finanzia la pompa di calore e non allunga il tetto energetico.",
+        text: "Il bonus ristrutturazioni del disegno di legge, articolo 360-quater, ha per le spese del 2027 la stessa coppia di aliquote, 36% e 50% alle stesse condizioni di titolarità, entro 96.000 euro di spesa per unità. È un articolo diverso dall'ecobonus e, nel testo base, un tetto diverso quando il lavoro energetico è sulle parti comuni, dove l'ecobonus usa 40.000 euro per unità. La [guida sui bonus edilizi 2026](/articolo/bonus-edilizi-2026-guida-completa/) resta il punto di partenza per le spese di quest'anno, con i tetti di detrazione per tipologia che l'Agenzia pubblica oggi. Non va aggiornata, nel contratto, con aliquote del 2027 che non sono ancora diventate legge. Il bonus mobili, nel testo base, è un'altra norma ancora: non finanzia la pompa di calore e non allunga il tetto energetico.",
       },
       {
         type: "p",
@@ -321,7 +325,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     faqs: [
       {
         q: "L'emendamento 4.67 sulle pompe di calore è già in vigore?",
-        a: "No. Il Servizio Bilancio dello Stato, nel dossier n. 567 del 18 dicembre 2026, scrive che il Governo lo ha presentato nella seduta del 15 dicembre, riferito al disegno di legge di bilancio A.C. 3174-bis. Il testo è nell'allegato della V Commissione del 16 dicembre. Non è una legge pubblicata in Gazzetta Ufficiale e può ancora cambiare.",
+        a: "No. Il Servizio Bilancio dello Stato, nel dossier n. 567 del 18 dicembre 2026, scrive che il Governo lo ha presentato nella seduta del 15 dicembre, riferito al disegno di legge di bilancio A.C. 3174-bis. Il testo è nell'allegato della V Commissione del 16 dicembre. La Camera ha approvato il disegno di legge in prima lettura il 22 dicembre 2026; non è una nuova legge vigente e il testo può ancora cambiare.",
       },
       {
         q: "Quale aliquota si applicherebbe a una pompa di calore pagata nel 2027?",
