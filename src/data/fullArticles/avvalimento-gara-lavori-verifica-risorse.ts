@@ -12,7 +12,7 @@ export const avvalimentoGaraLavori: FullArticle[] = [
       "contratto avvalimento risorse ausiliaria",
       "risorse avvalimento requisito partecipazione"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un esempio ipotetico distingue il certificato dal concreto impegno dell’ausiliaria.",
+    "subtitle": "Un esempio ipotetico distingue il certificato dal concreto impegno dell’ausiliaria.",
     "excerpt": "Come confrontare il requisito di gara, l’impegno dell’ausiliaria e il programma lavori prima di firmare.",
     "published": "2026-12-21T15:00:00+01:00",
     "updated": "2026-12-21T15:00:00+01:00",

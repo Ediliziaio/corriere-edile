@@ -6,14 +6,14 @@ export const programmaGaraLombardia: FullArticle[] = [
     "category": "Normativa",
     "title": "Programma triennale dei lavori pubblici: quando un intervento diventa una gara?",
     "metaTitle": "Programma triennale lavori pubblici: quando c’è gara?",
-    "metaDescription": "Testo generato con IA. Dal programma Lombardia 2027–2029 alla gara: come verificare atto, importi, CUI, CUP e procedura prima di valutare l’offerta.",
+    "metaDescription": "Dal programma Lombardia 2027–2029 alla gara: come verificare atto, importi, CUI, CUP e procedura prima di valutare l’offerta.",
     "keywords": [
       "programma triennale lavori pubblici Lombardia",
       "intervento programmato o gara",
       "CUI CUP CIG gare lavori"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. La delibera lombarda XII/7325 mostra perché una riga di programma non è ancora una gara da valutare.",
-    "excerpt": "Testo generato con IA. Come distinguere l’intervento programmato dal bando: versione degli atti, importi, codici e verifiche su fonti ufficiali.",
+    "subtitle": "La delibera lombarda XII/7325 mostra perché una riga di programma non è ancora una gara da valutare.",
+    "excerpt": "Come distinguere l’intervento programmato dal bando: versione degli atti, importi, codici e verifiche su fonti ufficiali.",
     "published": "2026-12-19T15:00:00+01:00",
     "updated": "2026-12-19T15:00:00+01:00",
     "readingTime": 11,

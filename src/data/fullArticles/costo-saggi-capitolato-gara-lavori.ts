@@ -12,7 +12,7 @@ export const costoSaggiCapitolatoGaraLavori: FullArticle[] = [
       "ripristino dopo saggi",
       "assistenza indagini appalto"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un calcolo per sei punti distingue indagini, assistenza e ripristino, anche quando serve una seconda visita.",
+    "subtitle": "Un calcolo per sei punti distingue indagini, assistenza e ripristino, anche quando serve una seconda visita.",
     "excerpt": "Saggi previsti dal capitolato: verifica apertura, indagine, assistenza e ripristino prima dell’offerta. Esempio di costo per sei punti.",
     "published": "2026-12-22T15:00:00+01:00",
     "updated": "2026-12-22T15:00:00+01:00",

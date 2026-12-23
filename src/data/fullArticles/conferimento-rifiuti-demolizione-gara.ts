@@ -12,7 +12,7 @@ export const conferimentoRifiutiDemolizioneGara: FullArticle[] = [
       "trasporto materiali di risulta costo gara",
       "unità conferimento demolizione computo"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un calcolo ipotetico confronta due e tre viaggi, senza scambiare il costo interno per il prezzo di gara.",
+    "subtitle": "Un calcolo ipotetico confronta due e tre viaggi, senza scambiare il costo interno per il prezzo di gara.",
     "excerpt": "Come distinguere demolizione, trasporto e conferimento nel prezzo di gara, convertire m³, tonnellate e 100 kg e stimare il salto di un viaggio.",
     "published": "2026-12-21T07:00:00+01:00",
     "updated": "2026-12-21T07:00:00+01:00",

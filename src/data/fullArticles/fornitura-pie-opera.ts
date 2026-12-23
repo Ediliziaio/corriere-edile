@@ -6,14 +6,14 @@ export const fornituraPieOpera: FullArticle[] = [
     "category": "Normativa",
     "title": "Fornitura a piè d’opera e fornitura con posa: come leggere il prezzario",
     "metaTitle": "Fornitura a piè d’opera e posa: come leggere il prezzario",
-    "metaDescription": "Testo generato con IA. Come distinguere il costo del materiale dal prezzo della lavorazione finita nel prezzario, con esempi FVG 2026 e un caso di gara.",
+    "metaDescription": "Come distinguere il costo del materiale dal prezzo della lavorazione finita nel prezzario, con esempi FVG 2026 e un caso di gara.",
     "keywords": [
       "fornitura a piè d’opera significato",
       "fornitura e posa prezzario",
       "costo elementare lavorazione compiuta"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Due schede FVG 2026 e un calcolo illustrativo aiutano l’ufficio gare a evitare costi duplicati.",
-    "excerpt": "Testo generato con IA. Come distinguere il costo del materiale dal prezzo della lavorazione finita nel prezzario, con esempi FVG 2026 e un caso di gara.",
+    "subtitle": "Due schede FVG 2026 e un calcolo illustrativo aiutano l’ufficio gare a evitare costi duplicati.",
+    "excerpt": "Come distinguere il costo del materiale dal prezzo della lavorazione finita nel prezzario, con esempi FVG 2026 e un caso di gara.",
     "published": "2026-12-23T15:00:00+01:00",
     "updated": "2026-12-23T15:00:00+01:00",
     "readingTime": 12,

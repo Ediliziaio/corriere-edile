@@ -6,14 +6,14 @@ export const corpoMisuraOfferta: FullArticle[] = [
     "category": "Normativa",
     "title": "Lavori a corpo e a misura nella stessa gara: come separare le voci prima dell’offerta",
     "metaTitle": "Gara a corpo e a misura: verifica prima dell’offerta",
-    "metaDescription": "Testo generato con IA. Come separare le voci a corpo e a misura prima dell’offerta, leggere gli atti e simulare il rischio di quantità diverse.",
+    "metaDescription": "Come separare le voci a corpo e a misura prima dell’offerta, leggere gli atti e simulare il rischio di quantità diverse.",
     "keywords": [
       "gara lavori a corpo e a misura",
       "lavori a corpo e a misura nella stessa gara",
       "verifica voci prima dell’offerta"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un esempio mostra perché quantità, costo interno e corrispettivo non coincidono sempre.",
-    "excerpt": "Testo generato con IA. Come separare le voci a corpo e a misura prima dell’offerta, leggere gli atti e simulare il rischio di quantità diverse.",
+    "subtitle": "Un esempio mostra perché quantità, costo interno e corrispettivo non coincidono sempre.",
+    "excerpt": "Come separare le voci a corpo e a misura prima dell’offerta, leggere gli atti e simulare il rischio di quantità diverse.",
     "published": "2026-12-20T15:00:00+01:00",
     "updated": "2026-12-20T15:00:00+01:00",
     "readingTime": 11,
