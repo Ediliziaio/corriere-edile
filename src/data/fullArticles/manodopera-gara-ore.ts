@@ -6,14 +6,14 @@ export const manodoperaGaraOre: FullArticle[] = [
     "category": "Normativa",
     "title": "Costo della manodopera in gara: come stimare e verificare le ore",
     "metaTitle": "Costo manodopera gara lavori: come verificare le ore",
-    "metaDescription": "Testo generato con IA. Dal computo alle ore per persona: come ricostruire il costo della manodopera e verificare i risparmi senza ridurre il costo orario.",
+    "metaDescription": "Dal computo alle ore per persona: come ricostruire il costo della manodopera e verificare i risparmi senza ridurre il costo orario.",
     "keywords": [
       "costo manodopera gara lavori",
       "stima ore manodopera appalti",
       "efficienza organizzativa gara lavori"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un calcolo da 180 a 164 ore mostra che cosa documentare prima di usare un risparmio nel preventivo.",
-    "excerpt": "Testo generato con IA. Dal computo alle ore per persona: come ricostruire il costo della manodopera e verificare i risparmi senza ridurre il costo orario.",
+    "subtitle": "Un calcolo da 180 a 164 ore mostra che cosa documentare prima di usare un risparmio nel preventivo.",
+    "excerpt": "Dal computo alle ore per persona: come ricostruire il costo della manodopera e verificare i risparmi senza ridurre il costo orario.",
     "published": "2026-12-20T07:00:00+01:00",
     "updated": "2026-12-20T07:00:00+01:00",
     "readingTime": 11,

@@ -6,14 +6,14 @@ export const rettificaGaraLavori: FullArticle[] = [
     "category": "Normativa",
     "title": "Chiarimento o rettifica in una gara di lavori? Come verificare allegati e termini",
     "metaTitle": "Chiarimenti e rettifiche nella gara di lavori",
-    "metaDescription": "Testo generato con IA. Come distinguere chiarimento e rettifica in una gara di lavori, verificare gli allegati e controllare il termine ufficiale.",
+    "metaDescription": "Come distinguere chiarimento e rettifica in una gara di lavori, verificare gli allegati e controllare il termine ufficiale.",
     "keywords": [
       "chiarimenti rettifiche gare lavori",
       "proroga termini gara lavori",
       "articolo 92 modifiche documenti gara"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Come distinguere una risposta che spiega gli atti da una modifica che incide sull’offerta.",
-    "excerpt": "Testo generato con IA. Una risposta può spiegare un allegato senza modificarlo. Controlla la versione vigente e verifica a parte il termine della procedura.",
+    "subtitle": "Come distinguere una risposta che spiega gli atti da una modifica che incide sull’offerta.",
+    "excerpt": "Una risposta può spiegare un allegato senza modificarlo. Controlla la versione vigente e verifica a parte il termine della procedura.",
     "published": "2026-12-18T15:00:00+01:00",
     "updated": "2026-12-18T15:00:00+01:00",
     "readingTime": 11,

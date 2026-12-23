@@ -6,14 +6,14 @@ export const revisionePrezziTol: FullArticle[] = [
     "category": "Normativa",
     "title": "Revisione prezzi negli appalti: quali indici leggere prima di una gara",
     "metaTitle": "Revisione prezzi appalti: indici TOL e indice sintetico",
-    "metaDescription": "Testo generato con IA. Indici TOL e indice sintetico revisionale: come leggere pesi, mese base e rischio di acquisto prima di partecipare a una gara.",
+    "metaDescription": "Indici TOL e indice sintetico revisionale: come leggere pesi, mese base e rischio di acquisto prima di partecipare a una gara.",
     "keywords": [
       "revisione prezzi appalti lavori",
       "indici TOL Istat",
       "indice sintetico revisionale"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un esempio con tre gruppi di lavorazioni distingue il movimento degli indici dai costi reali dell’impresa.",
-    "excerpt": "Testo generato con IA. Indici TOL e indice sintetico revisionale: come leggere pesi, mese base e rischio di acquisto prima di partecipare a una gara.",
+    "subtitle": "Un esempio con tre gruppi di lavorazioni distingue il movimento degli indici dai costi reali dell’impresa.",
+    "excerpt": "Indici TOL e indice sintetico revisionale: come leggere pesi, mese base e rischio di acquisto prima di partecipare a una gara.",
     "published": "2026-12-23T07:00:00+01:00",
     "updated": "2026-12-23T07:00:00+01:00",
     "readingTime": 12,

@@ -12,7 +12,7 @@ export const noloCaldoGaraLavori: FullArticle[] = [
       "operatore e oneri compresi nolo a caldo",
       "nolo a freddo prezzario regionale"
     ],
-    "subtitle": "Testo di questa guida generato con intelligenza artificiale. Un esempio riproducibile distingue forniture, tempi e risorse senza duplicare il costo.",
+    "subtitle": "Un esempio riproducibile distingue forniture, tempi e risorse senza duplicare il costo.",
     "excerpt": "Come distinguere costi compresi, ore produttive e fatturabili, trasporto e manodopera in una voce di nolo a caldo prima dell’offerta.",
     "published": "2026-12-22T07:00:00+01:00",
     "updated": "2026-12-22T07:00:00+01:00",
