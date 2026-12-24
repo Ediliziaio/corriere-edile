@@ -154,6 +154,7 @@ export default function Archivio() {
                         {a.title}
                       </Link>
                       <p className="dati mt-0.5">
+                        {a.sponsor && <strong className="font-semibold text-ink-2">Contenuto sponsorizzato · {a.sponsor}{" · "}</strong>}
                         <time dateTime={a.published}>{fmt(a.published)}</time>
                         {" · "}
                         {au ? (

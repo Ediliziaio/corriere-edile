@@ -523,7 +523,7 @@ export default function ArticleView({ article }: { article: FullArticle }) {
         <nav aria-label="Navigazione tra articoli" className="mt-10 grid gap-x-10 gap-y-4 border-t border-filo-2 pt-4 sm:grid-cols-2">
           {prevArticle ? (
             <div>
-              <p className="dati">Articolo precedente</p>
+              <p className="dati">Articolo precedente{prevArticle.sponsor && ` · Contenuto sponsorizzato · ${prevArticle.sponsor}`}</p>
               <p className="titolo text-[18px] leading-[23px]"><Link href={articleUrl(prevArticle.slug)}>{prevArticle.title}</Link></p>
             </div>
           ) : (
@@ -531,7 +531,7 @@ export default function ArticleView({ article }: { article: FullArticle }) {
           )}
           {nextArticle && (
             <div className="sm:text-right">
-              <p className="dati">Articolo successivo</p>
+              <p className="dati">Articolo successivo{nextArticle.sponsor && ` · Contenuto sponsorizzato · ${nextArticle.sponsor}`}</p>
               <p className="titolo text-[18px] leading-[23px]"><Link href={articleUrl(nextArticle.slug)}>{nextArticle.title}</Link></p>
             </div>
           )}
