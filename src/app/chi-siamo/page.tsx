@@ -55,7 +55,7 @@ export default function ChiSiamo() {
         </LegalSection>
 
         <LegalSection id="linea-editoriale" title="Linea editoriale">
-          <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
+          <ul className="list-disc space-y-1.5 pl-6 marker:text-ocra-testo">
             <li>
               <strong>Fonti indicate:</strong> ogni articolo su norme e gare cita le fonti ufficiali
               (Gazzetta Ufficiale, ANAC, Ministero delle Infrastrutture, dati ISTAT e ANCE) e viene aggiornato
@@ -79,11 +79,11 @@ export default function ChiSiamo() {
         <LegalSection id="contatti-redazione" title="Contatti della redazione">
           <p>
             Per segnalazioni, comunicati stampa e proposte di collaborazione:{" "}
-            <a href="mailto:redazione@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="mailto:redazione@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               redazione@corrieredile.it
             </a>
             . Per tutti gli altri contatti usa la{" "}
-            <Link href="/contatti" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <Link href="/contatti" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               pagina contatti
             </Link>
             .
@@ -93,7 +93,7 @@ export default function ChiSiamo() {
             reali prima della pubblicazione.
           </PlaceholderNote>
           <p className="flex items-center gap-2 text-sm text-muted-foreground">
-            <Mail className="h-4 w-4 text-gold-600" aria-hidden="true" />
+            <Mail className="h-4 w-4 text-ocra-testo" aria-hidden="true" />
             Domus Group S.r.l. — Via Aurelio Saffi 29, 20123 Milano
           </p>
         </LegalSection>

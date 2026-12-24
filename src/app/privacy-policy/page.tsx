@@ -25,18 +25,18 @@ export default function PrivacyPolicy() {
         <p>
           Il Titolare del trattamento dei dati personali è <strong>Domus Group S.r.l.</strong>,
           P.IVA 13132010961, con sede legale in Via Aurelio Saffi 29, 20123 Milano (MI), Italia. PEC:{" "}
-          <a href="mailto:domusgroupsrl@legalmail.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <a href="mailto:domusgroupsrl@legalmail.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             domusgroupsrl@legalmail.it
           </a>
           .
         </p>
         <p>
           Per qualsiasi richiesta relativa alla privacy è possibile scrivere a{" "}
-          <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             privacy@corrieredile.it
           </a>
           . Il Data Protection Officer (DPO), ove nominato, è raggiungibile all'indirizzo{" "}
-          <a href="mailto:dpo@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <a href="mailto:dpo@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             dpo@corrieredile.it
           </a>
           .
@@ -45,7 +45,7 @@ export default function PrivacyPolicy() {
 
       <LegalSection id="dati-raccolti" title="2. Dati personali raccolti">
         <p>Attraverso il sito possiamo raccogliere le seguenti categorie di dati:</p>
-        <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
+        <ul className="list-disc space-y-1.5 pl-6 marker:text-ocra-testo">
           <li>
             <strong>Dati di navigazione:</strong> indirizzi IP, tipo di browser, pagine visitate,
             tempi di permanenza e altri parametri tecnici trasmessi implicitamente nell'uso dei
@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong>Cookie e strumenti di tracciamento:</strong> vedere la{" "}
-            <Link href="/cookie-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <Link href="/cookie-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               Cookie Policy
             </Link>{" "}
             per il dettaglio.
@@ -70,7 +70,7 @@ export default function PrivacyPolicy() {
       </LegalSection>
 
       <LegalSection id="finalita" title="3. Finalità e basi giuridiche del trattamento">
-        <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
+        <ul className="list-disc space-y-1.5 pl-6 marker:text-ocra-testo">
           <li>
             <strong>Funzionamento e sicurezza del sito</strong> — base giuridica: legittimo
             interesse del Titolare (art. 6, lett. f, GDPR).
@@ -115,7 +115,7 @@ export default function PrivacyPolicy() {
 
       <LegalSection id="diritti" title="5. Diritti dell'interessato (artt. 15–22 GDPR)">
         <p>In qualità di interessato, hai diritto di:</p>
-        <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
+        <ul className="list-disc space-y-1.5 pl-6 marker:text-ocra-testo">
           <li><strong>accesso</strong> ai tuoi dati personali (art. 15);</li>
           <li><strong>rettifica</strong> dei dati inesatti o incompleti (art. 16);</li>
           <li><strong>cancellazione</strong> ("diritto all'oblio", art. 17);</li>
@@ -129,11 +129,11 @@ export default function PrivacyPolicy() {
         </ul>
         <p>
           Le richieste possono essere inviate a{" "}
-          <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             privacy@corrieredile.it
           </a>
           . Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali
-          (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             garanteprivacy.it
           </a>).
         </p>

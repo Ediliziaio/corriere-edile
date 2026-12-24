@@ -32,9 +32,9 @@ function renderBold(text: string, keyBase: string): ReactNode[] {
 }
 
 const EXTERNAL_CLS =
-  "font-medium text-navy underline decoration-gold-500 decoration-2 underline-offset-2 hover:text-gold-600";
+  "text-navy underline decoration-ocra decoration-2 underline-offset-[3px] hover:bg-ocra-carta";
 const INTERNAL_CLS =
-  "font-medium text-navy underline decoration-gold-500 decoration-2 underline-offset-2 hover:text-gold-600";
+  "text-navy underline decoration-ocra decoration-2 underline-offset-[3px] hover:bg-ocra-carta";
 
 export function renderRichText(text: string): ReactNode {
   const parts: ReactNode[] = [];

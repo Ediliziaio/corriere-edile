@@ -59,7 +59,7 @@ function Sezioni({ voci }: { voci: Sezione[] }) {
     const Elenco = passaggi ? "ol" : "ul";
     return (
       <section key={titolo}>
-        <h2 className="border-l-4 border-gold-500 pl-3 font-serif font-bold">{titolo}</h2>
+        <h2 className="border-b border-filo-2 pb-1.5 font-serif font-bold text-ink">{titolo}</h2>
         {testo?.map((t) => <p key={t}>{t}</p>)}
         {elenco && <Elenco>{elenco.map((v) => <li key={v}>{v}</li>)}</Elenco>}
       </section>
@@ -73,7 +73,7 @@ export default function PaginaAutore() {
       <p className="da-intro">{INTRO}</p>
       <a className="da-salta" href="#candidatura">Vai al modulo</a>
       <Sezioni voci={PRIMA} />
-      <h2 className="border-l-4 border-gold-500 pl-3 font-serif font-bold">Invia la candidatura</h2>
+      <h2 className="border-b border-filo-2 pb-1.5 font-serif font-bold text-ink">Invia la candidatura</h2>
       <ModuloAutore
         formId="063e3c73-3d0c-4ac7-9ff0-16d84c37be71"
         argomenti={["Gare e appalti pubblici","Subappalto e contratti","Personale e DURC","Conti e gestione d’impresa","Strumenti digitali"]}

@@ -1,5 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  // Sul telefono un tocco non deve lasciare il titolo sottolineato
+  future: { hoverOnlyWhenSupported: true },
   darkMode: ["class"],
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
@@ -23,6 +25,10 @@ module.exports = {
           500: "#F0A81C",
           600: "#D18E0A",
         },
+        // Inchiostri e fili della pagina, ocra leggibile come testo
+        ink: { DEFAULT: "#0F1E33", 2: "#44526A", 3: "#5F6C80" },
+        filo: { DEFAULT: "#D5DBE4", 2: "#B9C3D1" },
+        ocra: { DEFAULT: "#F0A81C", testo: "#8A5600", carta: "#FFF7E4" },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -68,16 +74,18 @@ module.exports = {
         },
       },
       fontFamily: {
-        // Serif per titoli editoriali, sans per testo/UI (next/font CSS variables)
-        serif: ["var(--font-serif)", '"Playfair Display"', "Georgia", "serif"],
+        // Serif stretto per i titoli, sans per testo e interfaccia (next/font CSS variables)
+        serif: ["var(--font-serif)", '"Roboto Serif"', "Georgia", "serif"],
         sans: ["var(--font-sans)", '"Source Sans 3"', "system-ui", "-apple-system", "sans-serif"],
       },
       borderRadius: {
-        xl: "calc(var(--radius) + 4px)",
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
-        xs: "calc(var(--radius) - 6px)",
+        // Angoli da foglio stampato: niente schede arrotondate
+        DEFAULT: "2px",
+        xl: "2px",
+        lg: "2px",
+        md: "2px",
+        sm: "1px",
+        xs: "1px",
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",

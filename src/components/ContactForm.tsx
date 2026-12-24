@@ -83,12 +83,12 @@ export default function ContactForm(){
   return <div className="richiesta-testata">
     <style>{`
 .richiesta-testata{max-width:680px;margin:20px auto;color:#17283a;font:16px/1.5 system-ui,sans-serif}
-.richiesta-testata form{display:grid;gap:16px;border:1px solid #d5dce2;border-top:4px solid #122f54;border-radius:8px;padding:clamp(14px,3vw,26px);background:white;min-width:0}
+.richiesta-testata form{display:grid;gap:16px;border:1px solid #D5DBE4;border-top:3px solid #16345C;border-radius:0;padding:clamp(14px,3vw,26px);background:white;min-width:0}
 .richiesta-testata fieldset{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;padding:0;border:0;margin:0}
 .richiesta-testata label{display:block;font:600 15px/1.45 system-ui,sans-serif;color:#17283a;min-width:0}
-.richiesta-testata :is(input:not([type=checkbox]),textarea,select){display:block;font:400 16px/1.45 system-ui,sans-serif;border:1px solid #8797a6;border-radius:5px;width:100%;min-width:0;max-width:100%;box-sizing:border-box;padding:10px;background:white;color:#17283a;margin-top:5px}
+.richiesta-testata :is(input:not([type=checkbox]),textarea,select){display:block;font:400 16px/1.45 inherit;font-family:inherit;border:1px solid #8797a6;border-radius:2px;width:100%;min-width:0;max-width:100%;box-sizing:border-box;padding:10px;background:white;color:#17283a;margin-top:5px}
 .richiesta-testata :focus-visible{outline:3px solid #122f54;outline-offset:2px}
-.richiesta-testata button[type=submit],.richiesta-testata a.autore{background:#122f54;color:white;padding:13px 18px;font-weight:650;border-radius:5px;cursor:pointer;text-align:center;border:0}
+.richiesta-testata button[type=submit],.richiesta-testata a.autore{background:#16345C;color:white;padding:13px 18px;font-weight:650;border-radius:2px;cursor:pointer;text-align:center;border:0}
 .richiesta-testata a,.richiesta-testata button[type=button]{color:#122f54;text-decoration:underline;cursor:pointer;font:inherit}
 .richiesta-testata button[type=button]{background:none;border:0;padding:0}
 .richiesta-testata small{display:block;font:400 14px/1.5 system-ui,sans-serif}

@@ -1,21 +1,13 @@
 [
   {
-    "family": "Playfair Display",
-    "style": "italic",
-    "weight": "400 900",
-    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7.woff2",
-    "file": "PlayfairDisplay-latin-italic.woff2",
-    "subset": "latin",
-    "sha256": "54af24bd0f911f0fd7399d5445ea2023ff501d6a69f2d728f1213072f977ab14"
-  },
-  {
-    "family": "Playfair Display",
+    "family": "Roboto Serif",
     "style": "normal",
-    "weight": "400 900",
-    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
-    "file": "PlayfairDisplay-latin-normal.woff2",
+    "weight": "400 800",
+    "width": "76 (asse wdth fissato)",
+    "url": "npm:@fontsource-variable/roboto-serif@5.3.2/files/roboto-serif-latin-wdth-normal.woff2",
+    "file": "RobotoSerif76-latin-normal.woff2",
     "subset": "latin",
-    "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    "sha256": "c9d1556eb50412986b3cec045d97f024a91019b041541c8ffffd553fa7926787"
   },
   {
     "family": "Source Sans 3",

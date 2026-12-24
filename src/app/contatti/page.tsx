@@ -73,7 +73,7 @@ export default function Contatti() {
       <div className="grid gap-8 md:grid-cols-5">
         {/* ===== Form contatti (invio al CRM Edilizia in Cloud) ===== */}
         <section aria-labelledby="form-contatti" className="md:col-span-3">
-          <h2 id="form-contatti" className="border-l-4 border-gold-500 pl-3 font-serif text-xl font-bold text-navy-800">
+          <h2 id="form-contatti" className="border-b border-filo-2 pb-1.5 font-serif text-[23px] font-bold leading-7 text-ink">
             Scrivici
           </h2>
           <ContactForm />
@@ -81,30 +81,30 @@ export default function Contatti() {
 
         {/* ===== Recapiti ===== */}
         <aside aria-labelledby="recapiti" className="md:col-span-2">
-          <h2 id="recapiti" className="border-l-4 border-gold-500 pl-3 font-serif text-xl font-bold text-navy-800">
+          <h2 id="recapiti" className="border-b border-filo-2 pb-1.5 font-serif text-[23px] font-bold leading-7 text-ink">
             Recapiti
           </h2>
           <ul className="mt-4 space-y-4 text-sm">
             <li className="flex items-start gap-3">
-              <Mail className="mt-0.5 h-5 w-5 shrink-0 text-gold-600" aria-hidden="true" />
+              <Mail className="mt-0.5 h-5 w-5 shrink-0 text-ocra-testo" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-navy-800">Redazione</p>
-                <a href="mailto:redazione@corrieredile.it" className="text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+                <a href="mailto:redazione@corrieredile.it" className="text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
                   redazione@corrieredile.it
                 </a>
               </div>
             </li>
             <li className="flex items-start gap-3">
-              <Mail className="mt-0.5 h-5 w-5 shrink-0 text-gold-600" aria-hidden="true" />
+              <Mail className="mt-0.5 h-5 w-5 shrink-0 text-ocra-testo" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-navy-800">Pubblicità e partnership</p>
-                <a href="mailto:pubblicita@corrieredile.it" className="text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+                <a href="mailto:pubblicita@corrieredile.it" className="text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
                   pubblicita@corrieredile.it
                 </a>
               </div>
             </li>
             <li className="flex items-start gap-3">
-              <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-gold-600" aria-hidden="true" />
+              <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-ocra-testo" aria-hidden="true" />
               <div>
                 <p className="font-semibold text-navy-800">Sede</p>
                 <p className="text-muted-foreground">
@@ -129,7 +129,7 @@ export default function Contatti() {
             La redazione legge tutte le segnalazioni. Le richieste di correzione sui contenuti sono
             valutate con priorità; le proposte commerciali ricevono risposta entro 2 giorni
             lavorativi. Per urgenze normative o legali scrivere a{" "}
-            <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="mailto:privacy@corrieredile.it" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               privacy@corrieredile.it
             </a>
             .

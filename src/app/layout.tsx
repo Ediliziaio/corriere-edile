@@ -9,13 +9,12 @@ import CookieBanner from "@/components/CookieBanner";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
 import ScrollToTop from "@/components/ScrollToTop";
 import SalvaCampagna from "@/components/SalvaCampagna";
+import { FEATURED_ARTICLE } from "@/data/fullArticles";
 
 // Same editorial fonts, bundled locally: builds never fetch Google Fonts.
-const playfair = localFont({
-  src: [
-    { path: "./fonts/PlayfairDisplay-latin-normal.woff2", weight: "400 900", style: "normal" },
-    { path: "./fonts/PlayfairDisplay-latin-italic.woff2", weight: "400 900", style: "italic" },
-  ],
+const robotoSerif = localFont({
+  // Roboto Serif con l'asse larghezza fissato a 76: titoli lunghi in poche righe.
+  src: [{ path: "./fonts/RobotoSerif76-latin-normal.woff2", weight: "400 800", style: "normal" }],
   display: "swap",
   adjustFontFallback: "Times New Roman",
   variable: "--font-serif",
@@ -71,21 +70,25 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="it" className={`${playfair.variable} ${sourceSans.variable}`}>
+    <html lang="it" className={`${robotoSerif.variable} ${sourceSans.variable}`}>
       <body className="flex min-h-screen flex-col bg-white font-sans text-foreground antialiased">
         {/* JSON-LD globale: Organization + WebSite su tutte le pagine */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(GLOBAL_JSONLD) }} />
         {/* Skip link per accessibilità da tastiera */}
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-gold-500 focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-navy-900"
+          className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-ocra focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-navy-900"
         >
           Salta al contenuto principale
         </a>
         <ScrollToTop />
         {/* Parametri di campagna (UTM, gclid, fbclid) salvati per i form */}
         <SalvaCampagna />
-        <Header buildDate={italianDate()} />
+        {/* Solo titolo e indirizzo: i dati completi degli articoli restano sul server */}
+        <Header
+          buildDate={italianDate()}
+          latest={{ slug: FEATURED_ARTICLE.slug, title: FEATURED_ARTICLE.title }}
+        />
         <main id="main-content" className="flex-1">{children}</main>
         <Footer />
         {/* Banner consenso cookie GDPR — globale, persistito in localStorage */}

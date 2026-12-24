@@ -1,17 +1,26 @@
 import Link from "next/link";
-import { HelpCircle } from "lucide-react";
 import AdSlot from "@/components/AdSlot";
-import { EIC_WIDE, EIC_BOX, EIC_INFEED, EIC_STRIP, EIC_HALFPAGE } from "@/lib/adv";
-import ArticleCard, { CategoryChip, ArticleMeta, articleUrl, webpSrc } from "@/components/ArticleCard";
-import { MostRead, NewsletterBox } from "@/components/Sidebar";
+import { EIC_BOX, EIC_INFEED, EIC_STRIP, EIC_HALFPAGE } from "@/lib/adv";
+import ArticleCard, {
+  ArticleMeta,
+  Copertina,
+  Linguetta,
+  Occhiello,
+  Registro,
+  RigaArticolo,
+  articleUrl,
+  conFoto,
+} from "@/components/ArticleCard";
+import { NewsletterBox, ProssimeFiere } from "@/components/Sidebar";
 import FaqItem from "@/components/FaqAccordion";
 import { jsonLd, absUrl } from "@/lib/site";
 import { categoryUrl } from "@/lib/categories";
-import { HOME_FAQS } from "@/data/articles";
+import { CATEGORIES, HOME_FAQS } from "@/data/articles";
 import {
   ALL_ARTICLES,
   FEATURED_ARTICLE,
   getArticlesByCategory,
+  type FullArticle,
 } from "@/data/fullArticles";
 
 /*
@@ -50,19 +59,45 @@ const FAQ_JSONLD = {
   })),
 };
 
+/** Prima quelli con la foto, a parità di ordine: servono dove la foto regge il blocco. */
+const primaConFoto = (l: FullArticle[]) => [...l.filter(conFoto), ...l.filter((a) => !conFoto(a))];
+
 export default function Home() {
-  const featured = FEATURED_ARTICLE;
-  // 4 secondari: i più recenti dopo l'articolo in evidenza
-  const secondary = ALL_ARTICLES.slice(1, 5);
-  // Ultime Notizie: tutti i 20 articoli reali
+  // Ultime notizie nei dati strutturati: tutti gli articoli, in ordine di data
   const latest = ALL_ARTICLES;
+
+  /*
+    Ogni articolo compare UNA volta: apertura, spalla, notizie, focus, guide e
+    infine il registro, che raccoglie tutti gli altri. Così la home resta corta
+    ma continua a collegare ogni articolo pubblicato.
+  */
+  const usati = new Set<string>();
+  const prendi = (lista: FullArticle[], n: number) => {
+    const scelti = lista.filter((a) => !usati.has(a.slug)).slice(0, n);
+    scelti.forEach((a) => usati.add(a.slug));
+    return scelti;
+  };
+
+  const featured = FEATURED_ARTICLE;
+  usati.add(featured.slug);
+  const spalla = prendi(ALL_ARTICLES, 2);
+  const colonna = prendi(ALL_ARTICLES, 5);
+  const notizie = prendi(ALL_ARTICLES, 8);
   // Focus Normativa & Bonus: articoli reali delle due categorie fiscali/normative
-  const focus = [...getArticlesByCategory("Normativa"), ...getArticlesByCategory("Bonus & Fisco")].slice(0, 4);
+  const focus = prendi(
+    primaConFoto([...getArticlesByCategory("Normativa"), ...getArticlesByCategory("Bonus & Fisco")]),
+    5
+  );
   // Guide & Approfondimenti: contenuti evergreen (Progetti + Prodotti & Materiali)
-  const guides = [
-    ...getArticlesByCategory("Progetti"),
-    ...getArticlesByCategory("Prodotti & Materiali"),
-  ].slice(0, 3);
+  const guides = prendi(
+    primaConFoto([...getArticlesByCategory("Progetti"), ...getArticlesByCategory("Prodotti & Materiali")]),
+    3
+  );
+  const registro = CATEGORIES.map((c) => ({
+    sezione: c,
+    articoli: getArticlesByCategory(c).filter((a) => !usati.has(a.slug)),
+  })).filter((g) => g.articoli.length > 0);
+  const [focusApertura, ...focusAltri] = focus;
 
   return (
     <>
@@ -70,154 +105,111 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLd([FAQ_JSONLD, homeItemList(latest)]) }}
       />
-      {/* ============ HERO: In Evidenza ============ */}
-      <section aria-labelledby="in-evidenza" className="mx-auto max-w-7xl px-4 pt-6">
+
+      {/* ============ Prima pagina ============ */}
+      <section aria-labelledby="in-evidenza" className="pagina pt-5">
         <h1 id="in-evidenza" className="sr-only">
           Corriere Edile: imprese di costruzione, gare d'appalto e codice dei contratti
         </h1>
-        <div className="grid gap-6 lg:grid-cols-3">
-          {/* Articolo principale */}
-          <article className="group relative overflow-hidden rounded-lg lg:col-span-2">
-            <Link href={articleUrl(featured.slug)} aria-label={featured.title}>
-              <picture>
-                {webpSrc(featured.image) && <source srcSet={webpSrc(featured.image)} type="image/webp" />}
-                <img
-                  src={featured.image}
-                  alt={featured.imageAlt}
-                  width={1200}
-                  height={675}
-                  fetchPriority="high" // LCP: l'immagine hero non va mai lazy-loadata
-                  className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-105 lg:aspect-auto lg:h-full"
-                />
-              </picture>
-              <div className="absolute inset-0 bg-gradient-to-t from-navy-900/95 via-navy-900/40 to-transparent" />
-              <div className="absolute bottom-0 space-y-2 p-6">
-                <CategoryChip label={featured.category} />
-                <h2 className="font-serif text-2xl font-bold leading-tight text-white sm:text-3xl lg:text-4xl">
-                  {featured.title}
-                </h2>
-                <p className="hidden max-w-2xl text-sm text-navy-100 sm:block">{featured.excerpt}</p>
-                <ArticleMeta date={featured.published} readingTime={featured.readingTime} light />
-              </div>
-            </Link>
+        <div className="grid gap-y-6 lg:grid-cols-12 lg:gap-y-0">
+          {/* Apertura */}
+          <article className="lg:col-span-6 lg:pr-6">
+            {/* LCP: l'immagine di apertura non va mai lazy-loadata */}
+            {conFoto(featured) && <Copertina article={featured} larghezza={1200} priority className="mb-4" />}
+            <Occhiello article={featured} />
+            <h2 className="titolo mt-1 text-[31px] leading-[35px] tracking-[-0.005em] sm:text-[42px] sm:leading-[46px]">
+              <Link href={articleUrl(featured.slug)}>{featured.title}</Link>
+            </h2>
+            <p className="mt-3 text-[18px] leading-[27px] text-ink-2">{featured.excerpt}</p>
+            <div className="mt-2.5">
+              <ArticleMeta date={featured.published} readingTime={featured.readingTime} />
+            </div>
           </article>
 
-          {/* Secondarie */}
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-            {secondary.map((a) => (
-              <article key={a.slug} className="group flex gap-3 overflow-hidden rounded-lg border border-border bg-white p-2 shadow-xs">
-                <Link href={articleUrl(a.slug)} className="shrink-0" tabIndex={-1} aria-hidden="true">
-                  <img
-                    src={a.image}
-                    alt={a.imageAlt}
-                    loading="lazy"
-                    decoding="async"
-                    width={160}
-                    height={110}
-                    className="h-24 w-32 rounded object-cover sm:h-full sm:w-36"
-                  />
-                </Link>
-                <div className="flex flex-col gap-1 py-1 pr-2">
-                  <CategoryChip label={a.category} />
-                  <h3 className="font-serif text-sm font-bold leading-snug text-navy-800 group-hover:text-navy">
-                    <Link href={articleUrl(a.slug)} className="line-clamp-3 hover:underline">{a.title}</Link>
-                  </h3>
-                  <div className="mt-auto">
-                    <ArticleMeta date={a.published} readingTime={a.readingTime} />
-                  </div>
-                </div>
+          {/* Spalla: due articoli con foto */}
+          <div className="grid content-start gap-5 border-t border-filo pt-5 sm:grid-cols-2 lg:col-span-3 lg:grid-cols-1 lg:border-l lg:border-t-0 lg:px-6 lg:pt-0">
+            {spalla.map((a, i) => (
+              <div key={a.slug} className={i > 0 ? "border-t border-filo pt-5 sm:border-t-0 sm:pt-0 lg:border-t lg:pt-5" : ""}>
+                <ArticleCard article={a} sommario={false} priority={i === 0} />
+              </div>
+            ))}
+          </div>
+
+          {/* Colonna dei titoli */}
+          <div className="border-t border-filo lg:col-span-3 lg:border-l lg:border-t-0 lg:pl-6">
+            {colonna.map((a, i) => (
+              <article key={a.slug} className={`border-filo py-3.5 ${i > 0 ? "border-t" : "lg:pt-0"} ${i === colonna.length - 1 ? "pb-0" : ""}`}>
+                <Occhiello article={a} />
+                <h3 className="titolo mt-0.5 text-[19px] leading-[24px]">
+                  <Link href={articleUrl(a.slug)}>{a.title}</Link>
+                </h3>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* AD: billboard dopo l'hero */}
+      {/* AD: striscia dopo la prima pagina */}
       <AdSlot
-        format="billboard"
+        format="leaderboard"
         id="home_billboard_top"
-        className="my-8 px-4"
-        creative={EIC_WIDE("home_billboard_top")}
+        className="mt-8 px-4"
+        creative={EIC_STRIP("home_billboard_top")}
         creativeMobile={EIC_INFEED("home_billboard_top")}
       />
 
-      {/* ============ Ultime Notizie + Sidebar ============ */}
-      <section aria-labelledby="ultime-notizie" className="mx-auto max-w-7xl px-4 py-4">
-        <div className="grid gap-8 lg:grid-cols-3">
-          <div className="lg:col-span-2">
-            <div className="mb-5 flex items-center justify-between border-b-2 border-navy pb-2">
-              <h2 id="ultime-notizie" className="font-serif text-2xl font-bold text-navy-800">
-                Ultime Notizie
-              </h2>
-              <span className="text-sm font-semibold text-muted-foreground">
-                {latest.length} articoli
-              </span>
-            </div>
-            <div className="grid gap-6 sm:grid-cols-2">
-              {latest.map((a, i) => (
-                <ArticleCard key={a.slug} article={a} priority={i < 2} />
+      {/* ============ Ultime Notizie + colonna ============ */}
+      <section aria-labelledby="ultime-notizie" className="pagina mt-10">
+        <div className="grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+          <div>
+            <Linguetta id="ultime-notizie" titolo="Ultime Notizie">
+              <Link href="/archivio" className="linguetta-link"><span className="sm:hidden">Archivio</span><span className="hidden sm:inline">Archivio completo: {latest.length} articoli</span></Link>
+            </Linguetta>
+            <div className="divide-y divide-filo">
+              {notizie.map((a) => (
+                <div key={a.slug} className="py-5">
+                  <RigaArticolo article={a} />
+                </div>
               ))}
             </div>
           </div>
 
-          <aside aria-label="Contenuti correlati" className="space-y-6">
+          <aside aria-label="Contenuti correlati" className="grid content-start gap-8 sm:grid-cols-2 lg:grid-cols-1">
             <AdSlot format="mpu" id="home_mpu_sidebar" creative={EIC_BOX("home_mpu_sidebar")} />
-            <MostRead />
+            <ProssimeFiere />
             <NewsletterBox />
-            <AdSlot format="halfpage" id="home_halfpage_sidebar" creative={EIC_HALFPAGE("home_halfpage_sidebar")} />
+            {/* Mezza pagina 300×600 solo nella colonna del computer: sul telefono riempiva lo schermo */}
+            <AdSlot format="halfpage" id="home_halfpage_sidebar" className="hidden lg:block" creative={EIC_HALFPAGE("home_halfpage_sidebar")} />
           </aside>
         </div>
       </section>
 
       {/* ============ Focus Normativa & Bonus — articoli reali delle due categorie ============ */}
-      <section aria-labelledby="focus-normativa" className="bg-navy-50 py-10">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="mb-6 flex flex-wrap items-end justify-between gap-2 border-b-2 border-gold-500 pb-2">
-            <div>
-              <h2 id="focus-normativa" className="font-serif text-2xl font-bold text-navy-800">
-                Focus Normativa &amp; Bonus
-              </h2>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Norme, aliquote e adempimenti: le guide aggiornate per imprese e professionisti.
-              </p>
+      <section aria-labelledby="focus-normativa" className="pagina mt-10">
+        <Linguetta id="focus-normativa" titolo={<>Focus Normativa &amp; Bonus</>}>
+          <p className="hidden gap-5 sm:flex">
+            <Link href={categoryUrl("Normativa")} className="linguetta-link">Tutta la Normativa</Link>
+            <Link href={categoryUrl("Bonus & Fisco")} className="linguetta-link">Bonus &amp; Fisco</Link>
+          </p>
+        </Linguetta>
+        <p className="pb-4 pt-3 text-[16px] leading-6 text-ink-2">
+          Norme, aliquote e adempimenti: le guide aggiornate per imprese e professionisti.
+        </p>
+        <div className="grid gap-y-6 lg:grid-cols-12">
+          {focusApertura && (
+            <div className="lg:col-span-5 lg:pr-6">
+              <ArticleCard article={focusApertura} />
             </div>
-            <p className="flex gap-3 text-sm font-semibold">
-              <Link href={categoryUrl("Normativa")} className="text-gold-600 hover:underline">
-                Tutta la Normativa →
-              </Link>
-              <Link href={categoryUrl("Bonus & Fisco")} className="text-gold-600 hover:underline">
-                Bonus &amp; Fisco →
-              </Link>
-            </p>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {focus.map((a) => (
-              <article key={a.slug} className="group flex flex-col overflow-hidden rounded-lg border border-border bg-white shadow-xs">
-                <Link href={articleUrl(a.slug)} tabIndex={-1} aria-hidden="true">
-                  <img
-                    src={a.image}
-                    alt={a.imageAlt}
-                    loading="lazy"
-                    decoding="async"
-                    width={400}
-                    height={225}
-                    className="aspect-[16/9] w-full object-cover"
-                  />
-                </Link>
-                <div className="flex flex-1 flex-col p-4">
-                  <CategoryChip label={a.category} />
-                  <h3 className="mt-3 font-serif text-base font-bold leading-snug text-navy-800">
-                    <Link href={articleUrl(a.slug)} className="line-clamp-3 hover:underline">
-                      {a.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-                    {a.excerpt}
-                  </p>
-                  <div className="mt-3">
-                    <ArticleMeta date={a.published} readingTime={a.readingTime} />
-                  </div>
-                </div>
+          )}
+          <div className="grid content-start gap-x-6 gap-y-5 sm:grid-cols-2 lg:col-span-7 lg:border-l lg:border-filo lg:pl-6">
+            {focusAltri.map((a) => (
+              <article key={a.slug} className="border-t border-filo pt-4 lg:[&:nth-child(-n+2)]:border-t-0 lg:[&:nth-child(-n+2)]:pt-0">
+                <Occhiello article={a} />
+                <h3 className="titolo mt-0.5 text-[20px] leading-[25px]">
+                  <Link href={articleUrl(a.slug)}>{a.title}</Link>
+                </h3>
+                <p className="mt-1.5 line-clamp-4 text-[16px] leading-[23px] text-ink-2">{a.excerpt}</p>
+                <div className="mt-1.5"><ArticleMeta date={a.published} readingTime={a.readingTime} /></div>
               </article>
             ))}
           </div>
@@ -225,38 +217,42 @@ export default function Home() {
       </section>
 
       {/* ============ Guide & Approfondimenti — evergreen (GEO) ============ */}
-      <section aria-labelledby="guide" className="mx-auto max-w-7xl px-4 py-10">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-2 border-b-2 border-navy pb-2">
-          <div>
-            <h2 id="guide" className="font-serif text-2xl font-bold text-navy-800">
-              Guide &amp; Approfondimenti
-            </h2>
-            <p className="mt-1 text-sm text-muted-foreground">
-              Contenuti evergreen: guide complete e autorevoli sui temi tecnici del settore.
-            </p>
-          </div>
-          <Link href={categoryUrl("Progetti")} className="text-sm font-semibold text-gold-600 hover:underline">
-            Tutti i Progetti →
-          </Link>
+      <section aria-labelledby="guide" className="pagina mt-10">
+        <Linguetta id="guide" titolo={<>Guide &amp; Approfondimenti</>}>
+          <Link href={categoryUrl("Progetti")} className="linguetta-link"><span className="hidden sm:inline">Tutti i </span>Progetti</Link>
+        </Linguetta>
+        <div className="grid gap-y-6 pt-5 md:grid-cols-3">
+          {guides.map((a, i) => (
+            <div key={a.slug} className={`border-filo ${i > 0 ? "border-t pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0" : ""} ${i < guides.length - 1 ? "md:pr-6" : ""}`}>
+              <ArticleCard article={a} />
+            </div>
+          ))}
         </div>
-        <div className="grid gap-6 md:grid-cols-3">
-          {guides.map((a) => (
-            <ArticleCard key={a.slug} article={a} />
+      </section>
+
+      {/* ============ Registro: tutti gli altri articoli, per sezione e data ============ */}
+      <section aria-labelledby="registro" className="pagina mt-10">
+        <Linguetta id="registro" titolo="Il registro degli articoli">
+          <Link href="/archivio" className="linguetta-link">Archivio<span className="hidden sm:inline"> completo</span></Link>
+        </Linguetta>
+        <div className="gap-x-10 pt-1 md:columns-2 xl:columns-3">
+          {registro.map((g) => (
+            <section key={g.sezione} aria-label={g.sezione} className="pt-4">
+              <h3 className="break-after-avoid font-serif text-[19px] font-bold leading-6 text-navy">
+                <Link href={categoryUrl(g.sezione)} className="hover:underline">{g.sezione}</Link>
+              </h3>
+              <Registro articles={g.articoli} livello="h4" />
+            </section>
           ))}
         </div>
       </section>
 
       {/* ============ FAQ homepage ============ */}
-      <section aria-labelledby="faq-home" className="mx-auto max-w-4xl px-4 pb-10">
-        <div className="mb-6 flex items-center gap-2 border-b-2 border-gold-500 pb-2">
-          <HelpCircle className="h-6 w-6 text-gold-600" aria-hidden="true" />
-          <h2 id="faq-home" className="font-serif text-2xl font-bold text-navy-800">
-            Domande frequenti sul mondo dell'edilizia
-          </h2>
-        </div>
-        <div className="space-y-3">
+      <section aria-labelledby="faq-home" className="pagina mt-10">
+        <Linguetta id="faq-home" titolo="Domande frequenti sul mondo dell'edilizia" />
+        <div className="gap-x-10 md:columns-2">
           {HOME_FAQS.map((f, i) => (
-            <FaqItem key={i} q={f.q} a={f.a} />
+            <div key={i} className="break-inside-avoid"><FaqItem q={f.q} a={f.a} /></div>
           ))}
         </div>
       </section>
@@ -265,7 +261,7 @@ export default function Home() {
       <AdSlot
         format="leaderboard"
         id="home_leaderboard_footer"
-        className="mb-8 px-4"
+        className="mt-10 px-4"
         creative={EIC_STRIP("home_leaderboard_footer")}
         creativeMobile={EIC_BOX("home_leaderboard_footer")}
       />

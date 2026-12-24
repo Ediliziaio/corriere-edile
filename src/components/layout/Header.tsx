@@ -1,16 +1,30 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { Search, Menu, X, Zap } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Search, Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { CATEGORIES } from "@/data/articles";
-import { FEATURED_ARTICLE } from "@/data/fullArticles";
-import { articleUrl } from "@/components/ArticleCard";
 import { categoryUrl } from "@/lib/categories";
 import { italianDate } from "@/lib/dateIt";
+import Marchio from "@/components/layout/Marchio";
 
-export default function Header({ buildDate }: { buildDate: string }) {
+/** Pagine di servizio: prima erano raggiungibili quasi solo dal piè di pagina. */
+const STRUMENTI = [
+  { href: "/quale-titolo-edilizio", label: "Quale pratica serve" },
+  { href: "/norme-tecniche", label: "Norme tecniche" },
+  { href: "/fiere-edilizia", label: "Calendario fiere" },
+  { href: "/archivio", label: "Archivio" },
+];
+
+export default function Header({
+  buildDate,
+  latest,
+}: {
+  buildDate: string;
+  /** Articolo più recente: arriva dal server, così i testi completi non finiscono nel JavaScript. */
+  latest: { slug: string; title: string };
+}) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
   /*
@@ -36,6 +50,8 @@ export default function Header({ buildDate }: { buildDate: string }) {
   useEffect(() => setClientDate(italianDate()), []);
   const today = clientDate ?? buildDate;
   const router = useRouter();
+  const pathname = usePathname() ?? "/";
+  const isHome = pathname === "/";
 
   const submitSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -47,154 +63,153 @@ export default function Header({ buildDate }: { buildDate: string }) {
   };
 
   return (
-    <header className="w-full">
+    <header className="w-full bg-white">
+      {/* Testata: simbolo e nome a sinistra, data e ricerca a destra */}
+      <div className="pagina flex items-center justify-between gap-6 py-2.5 md:py-5">
+        <Link
+          href="/"
+          aria-label="Corriere Edile — Torna alla homepage"
+          className="flex min-w-0 items-center gap-2.5 md:gap-4"
+        >
+          <Marchio className="h-10 w-auto shrink-0 md:h-[72px]" />
+          <span className="min-w-0">
+            <span className="block whitespace-nowrap font-serif text-[27px] font-extrabold leading-none tracking-[-0.01em] text-navy md:text-[52px] lg:text-[60px]">
+              Corriere Edile
+            </span>
+            <span className="mt-1 block truncate text-[12.5px] leading-4 text-ink-2 md:mt-1.5 md:text-[17px] md:leading-5">
+              Imprese, appalti e codice dei contratti
+            </span>
+          </span>
+        </Link>
 
-      {/* Utility bar: data edizione + link servizio */}
-      <div className="bg-navy-900 text-navy-100">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 text-xs">
-          <p className="capitalize" suppressHydrationWarning>
-            <span className="sr-only">Data di oggi: </span>
-            {today} <span className="mx-2 hidden sm:inline">·</span>
-            <span className="hidden text-gold-500 sm:inline">Edizione di oggi</span>
-          </p>
-          <nav aria-label="Servizi utente" className="flex items-center gap-4">
-            <Link href="/quale-titolo-edilizio" className="hover:text-gold-500">Quale pratica serve</Link>
-            <Link href="/diventa-autore" className="hidden hover:text-gold-500 sm:inline">Diventa autore</Link>
-            <Link href="/contatti" className="hover:text-gold-500">Contatti</Link>
-            <Link
-              href="/archivio"
-              className="rounded bg-gold-500 px-2.5 py-0.5 font-semibold text-navy-900 hover:bg-gold-600"
+        <div className="hidden w-[330px] shrink-0 md:block">
+          <div className="mb-2 flex items-baseline justify-between gap-4 text-[14px] leading-5 text-ink-2">
+            <p className="first-letter:uppercase" suppressHydrationWarning>
+              <span className="sr-only">Data di oggi: </span>
+              {today}
+            </p>
+            <nav aria-label="Servizi utente" className="flex gap-4">
+              <Link href="/diventa-autore" className="hover:text-navy hover:underline">Diventa autore</Link>
+              <Link href="/contatti" className="hover:text-navy hover:underline">Contatti</Link>
+            </nav>
+          </div>
+          <form role="search" aria-label="Cerca nel sito" className="flex" onSubmit={submitSearch}>
+            <label htmlFor="site-search" className="sr-only">Cerca notizie, bonus, norme</label>
+            <input
+              id="site-search"
+              type="search"
+              name="q"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Cerca notizie, bonus, norme"
+              className="h-10 min-w-0 flex-1 border border-r-0 border-filo-2 bg-white px-3 text-[15px] text-ink outline-none placeholder:text-ink-3 focus:border-navy"
+            />
+            <button
+              type="submit"
+              aria-label="Avvia ricerca"
+              className="flex h-10 w-11 shrink-0 items-center justify-center bg-navy text-white transition-colors hover:bg-navy-900"
             >
-              Archivio
-            </Link>
-          </nav>
+              <Search className="h-[18px] w-[18px]" strokeWidth={2} />
+            </button>
+          </form>
         </div>
+
+        <button
+          className="-mr-2 flex h-11 w-11 shrink-0 items-center justify-center text-navy md:hidden"
+          aria-label={menuOpen ? "Chiudi menu" : "Apri menu"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+        </button>
       </div>
 
-      {/* Masthead: logo + ricerca + social */}
-      <div className="border-b border-border bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4">
-          <Link href="/" aria-label="Corriere Edile — Torna alla homepage" className="shrink-0">
-            <img
-              src="/logo.png"
-              alt="Corriere Edile — imprese e appalti"
-              className="h-12 w-auto sm:h-16"
-              width={240}
-              height={80}
-            />
-          </Link>
-
-          <form
-            role="search"
-            aria-label="Cerca nel sito"
-            className="hidden w-full max-w-md items-center md:flex"
-            onSubmit={submitSearch}
-          >
-            <label htmlFor="site-search" className="sr-only">Cerca notizie, bonus, norme</label>
-            <div className="relative w-full">
+      {menuOpen && (
+        <div className="border-t border-filo md:hidden">
+          <div className="pagina py-4">
+            <form role="search" aria-label="Cerca nel sito" onSubmit={submitSearch} className="flex">
+              <label htmlFor="site-search-mobile" className="sr-only">Cerca notizie, bonus, norme</label>
               <input
-                id="site-search"
+                id="site-search-mobile"
                 type="search"
                 name="q"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Cerca notizie, bonus, norme…"
-                className="w-full rounded-full border border-border bg-muted py-2 pl-4 pr-10 text-sm outline-none focus:border-navy focus:ring-1 focus:ring-navy"
+                placeholder="Cerca notizie, bonus, norme"
+                className="h-11 min-w-0 flex-1 border border-r-0 border-filo-2 px-3 text-[16px] text-ink outline-none placeholder:text-ink-3 focus:border-navy"
               />
               <button
                 type="submit"
                 aria-label="Avvia ricerca"
-                className="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-navy p-1.5 text-white hover:bg-navy-600"
+                className="flex h-11 w-12 shrink-0 items-center justify-center bg-navy text-white"
               >
-                <Search className="h-4 w-4" />
+                <Search className="h-[18px] w-[18px]" />
               </button>
-            </div>
-          </form>
-
-          {/* I canali social tornano qui quando i profili esistono davvero:
-              un'icona che rimanda a "#" e' un link morto in ogni pagina. */}
-
-          <button
-            className="md:hidden text-navy"
-            aria-label={menuOpen ? "Chiudi menu" : "Apri menu"}
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen(!menuOpen)}
-          >
-            {menuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+            </form>
+            <ul className="mt-3 grid grid-cols-2 gap-x-4">
+              {[
+                ...CATEGORIES.map((c) => ({ href: categoryUrl(c), label: c })),
+                ...STRUMENTI,
+                { href: "/diventa-autore", label: "Diventa autore" },
+                { href: "/contatti", label: "Contatti" },
+              ].map((v) => (
+                <li key={v.href} className="border-b border-filo">
+                  <Link
+                    href={v.href}
+                    className="block py-2.5 text-[16px] font-semibold leading-6 text-ink"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    {v.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
-      </div>
+      )}
 
-      {/* Nav categorie sticky — anche landmark di navigazione principale */}
-      <nav aria-label="Sezioni" className="sticky top-0 z-40 border-b border-navy-800 bg-navy shadow-sm">
-        <div className="mx-auto max-w-7xl px-4">
-          <ul className="hidden items-center gap-1 overflow-x-auto md:flex">
-            {CATEGORIES.map((c) => (
+      {/* Sezioni: una riga sola, sul telefono scorre di lato */}
+      <nav aria-label="Sezioni" className="border-b-[3px] border-t border-b-navy border-t-filo">
+        <ul className="pagina scorre flex gap-5 overflow-x-auto md:gap-7">
+          {CATEGORIES.map((c) => {
+            const attiva = pathname.startsWith(categoryUrl(c));
+            return (
               <li key={c}>
                 <Link
                   href={categoryUrl(c)}
-                  className="block whitespace-nowrap px-3 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-600 hover:text-gold-500"
+                  aria-current={attiva ? "page" : undefined}
+                  className={`block whitespace-nowrap border-b-[3px] pb-2 pt-[11px] text-[16px] font-semibold leading-5 transition-colors md:text-[17px] ${
+                    attiva ? "border-ocra text-navy" : "border-transparent text-ink hover:border-ocra"
+                  }`}
                 >
                   {c}
                 </Link>
               </li>
-            ))}
-          </ul>
-          {menuOpen && (
-            <div className="md:hidden">
-              {/* Ricerca mobile */}
-              <form role="search" aria-label="Cerca nel sito" onSubmit={submitSearch} className="border-t border-navy-800 px-2 py-3">
-                <label htmlFor="site-search-mobile" className="sr-only">Cerca notizie, bonus, norme</label>
-                <div className="relative">
-                  <input
-                    id="site-search-mobile"
-                    type="search"
-                    name="q"
-                    value={query}
-                    onChange={(e) => setQuery(e.target.value)}
-                    placeholder="Cerca notizie, bonus, norme…"
-                    className="w-full rounded-full border border-navy-700 bg-navy-800 py-2 pl-4 pr-10 text-sm text-white placeholder:text-navy-200/60 focus:border-gold-500 focus:outline-none"
-                  />
-                  <button
-                    type="submit"
-                    aria-label="Avvia ricerca"
-                    className="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-gold-500 p-1.5 text-navy-900"
-                  >
-                    <Search className="h-4 w-4" />
-                  </button>
-                </div>
-              </form>
-              <ul>
-                {CATEGORIES.map((c) => (
-                  <li key={c}>
-                    <Link
-                      href={categoryUrl(c)}
-                      className="block border-t border-navy-800 px-2 py-2.5 text-sm font-semibold text-white"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      {c}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </div>
+            );
+          })}
+        </ul>
       </nav>
 
-      {/* Ticker Ultim'ora */}
-      <div className="border-b border-border bg-gold-50" role="marquee" aria-label="Notizie di ultim'ora">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 overflow-x-auto px-4 py-1.5 text-sm">
-          <span className="flex shrink-0 items-center gap-1 rounded bg-gold-500 px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-navy-900">
-            <Zap className="h-3 w-3" /> Ultim'ora
-          </span>
-          <Link href={articleUrl(FEATURED_ARTICLE.slug)} className="whitespace-nowrap font-medium text-navy-800 hover:underline">
-            {FEATURED_ARTICLE.title}
-          </Link>
-          <span className="hidden text-muted-foreground md:inline">·</span>
-          <Link href={articleUrl(FEATURED_ARTICLE.slug)} className="hidden whitespace-nowrap font-medium text-navy-800 hover:underline md:inline">
-            ANCE: a giugno +2,1% la produzione nelle costruzioni
-          </Link>
+      {/* Riga di servizio: ultimo articolo (fuori dalla home, dove è già in apertura) e strumenti */}
+      <div className={`border-b border-filo ${isHome ? "hidden md:block" : ""}`}>
+        <div className="pagina flex items-center justify-between gap-6 py-1.5 text-[14px] leading-5">
+          {isHome ? (
+            <p className="text-ink-2">Gare, subappalti, codice dei contratti e mercato, per chi lavora nelle imprese</p>
+          ) : (
+            <p className="min-w-0 truncate text-ink-2">
+              Appena pubblicato:{" "}
+              <Link href={`/articolo/${latest.slug}/`} className="font-semibold text-navy hover:underline">
+                {latest.title}
+              </Link>
+            </p>
+          )}
+          <ul className="hidden shrink-0 gap-5 lg:flex">
+            {STRUMENTI.map((s) => (
+              <li key={s.href}>
+                <Link href={s.href} className="font-semibold text-navy hover:underline">{s.label}</Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </header>

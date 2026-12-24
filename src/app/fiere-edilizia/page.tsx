@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronRight, CalendarDays, MapPin } from "lucide-react";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
 import { FIERE, isPast, eventJsonLd } from "@/lib/fiere";
 import { ALL_ARTICLES } from "@/data/fullArticles";
@@ -62,52 +61,33 @@ export default function FiereEdilizia() {
   const Card = ({ f, past }: { f: (typeof FIERE)[number]; past?: boolean }) => {
     const a = art(f.articleSlug);
     return (
-      <article
-        className={`flex flex-col gap-3 rounded-lg border p-5 sm:flex-row sm:items-start ${
-          past ? "border-border bg-muted/40" : "border-navy-200 bg-white shadow-xs"
-        }`}
-      >
-        <div
-          aria-hidden="true"
-          className={`flex h-14 w-14 shrink-0 flex-col items-center justify-center rounded-md text-white ${
-            past ? "bg-navy-200" : "bg-navy"
-          }`}
-        >
-          <CalendarDays className="h-6 w-6" />
-        </div>
-        <div className="flex-1">
-          <h3 className="font-serif text-xl font-bold text-navy-900">
-            <Link href={`/articolo/${f.articleSlug}/`} className="hover:text-gold-600 hover:underline">
+      <article className="border-b border-filo py-5">
+        <p className={`text-[17px] font-semibold leading-6 ${past ? "text-ink-3" : "text-ocra-testo"}`}>{f.dateLabel}</p>
+        <div>
+          <h3 className="titolo text-[25px] leading-[30px]">
+            <Link href={`/articolo/${f.articleSlug}/`} >
               {f.name}
             </Link>
           </h3>
-          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-            <span className={`font-semibold ${past ? "text-muted-foreground" : "text-gold-600"}`}>
-              {f.dateLabel}
-            </span>
-            <span className="flex items-center gap-1 text-muted-foreground">
-              <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-              {f.venue}, {f.city}
-            </span>
-          </p>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{f.focus}</p>
+          <p className="dati text-[15px]">{f.venue}, {f.city}</p>
+          <p className="mt-1.5 text-[16px] leading-6 text-ink-2">{f.focus}</p>
           {a && (
-            <p className="mt-3 text-sm">
+            <p className="mt-2 text-[16px]">
               <Link
                 href={`/articolo/${f.articleSlug}/`}
-                className="font-semibold text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600"
+                className="font-semibold text-navy underline decoration-ocra decoration-2 underline-offset-[3px]"
               >
-                Leggi l'anteprima completa →
+                Leggi l'anteprima completa
               </Link>
             </p>
           )}
           {f.guideSlug && (
-            <p className="mt-2 rounded-md border-l-4 border-gold-500 bg-gold-50 px-3 py-2 text-sm">
+            <p className="mt-1.5 text-[16px]">
               <Link
                 href={`/articolo/${f.guideSlug}/`}
-                className="font-semibold text-navy-900 hover:text-gold-600 hover:underline"
+                className="font-semibold text-navy underline decoration-ocra decoration-2 underline-offset-[3px]"
               >
-                {f.guideLabel ?? "Approfondimento tecnico"} →
+                {f.guideLabel ?? "Approfondimento tecnico"}
               </Link>
             </p>
           )}
@@ -120,32 +100,29 @@ export default function FiereEdilizia() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(blocks) }} />
 
-      <div className="mx-auto max-w-4xl px-4 py-6">
-        <nav aria-label="Breadcrumb" className="mb-4">
-          <ol className="flex items-center gap-1 text-xs text-muted-foreground">
+      <div className="pagina pt-4">
+        <nav aria-label="Breadcrumb">
+          <ol className="dati flex items-center gap-1.5">
             <li><Link href="/" className="hover:text-navy hover:underline">Home</Link></li>
-            <li aria-hidden="true"><ChevronRight className="h-3 w-3" /></li>
-            <li aria-current="page" className="font-semibold text-navy-800">Fiere edilizia</li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Fiere edilizia</li>
           </ol>
         </nav>
 
-        <header className="mb-8">
-          <h1 className="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <header className="mb-8 mt-3">
+          <h1 className="font-serif text-[40px] font-extrabold leading-[44px] tracking-[-0.01em] text-navy sm:text-[52px] sm:leading-[56px]">
             Fiere edilizia 2026-2027: il calendario
           </h1>
-          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-[90ch] text-[18px] leading-[27px] text-ink-2">
             Le principali fiere italiane delle costruzioni: date, sedi e temi di ogni edizione.
             Per ciascun appuntamento trovi l'anteprima con i settori espositivi, le tendenze
             attese e cosa conviene vedere se lavori in cantiere, in ufficio tecnico o in
             progettazione.
           </p>
           {/* Risposta diretta answer-first (AEO) */}
-          <div
-            id="in-sintesi-fiere"
-            className="mt-5 rounded-lg border-l-4 border-gold-500 bg-gold-50 p-5"
-          >
-            <h2 className="font-serif text-lg font-bold text-navy-800">In sintesi</h2>
-            <p className="mt-2 text-sm leading-relaxed text-navy-900">
+          <div id="in-sintesi-fiere" className="mt-6">
+            <div className="linguetta"><h2 className="linguetta-titolo">In sintesi</h2></div>
+            <p className="bg-ocra-carta px-5 py-4 text-[17px] leading-[26px] text-ink">
               Le fiere di riferimento per l'edilizia italiana sono <strong>SAIE</strong> a
               BolognaFiere (cantiere digitale e industrializzazione), <strong>Marmomac</strong> a
               Veronafiere dal 22 al 25 settembre 2026 (pietra naturale),{" "}
@@ -158,10 +135,8 @@ export default function FiereEdilizia() {
 
         {prossime.length > 0 && (
           <section aria-labelledby="prossime" className="mb-10">
-            <h2 id="prossime" className="mb-4 border-b-2 border-navy pb-2 font-serif text-2xl font-bold text-navy-800">
-              Prossimi appuntamenti
-            </h2>
-            <div className="space-y-4">
+            <div className="linguetta"><h2 id="prossime" className="linguetta-titolo">Prossimi appuntamenti</h2></div>
+            <div className="grid gap-x-10 md:grid-cols-2">
               {prossime.map((f) => <Card key={f.articleSlug} f={f} />)}
             </div>
           </section>
@@ -169,20 +144,18 @@ export default function FiereEdilizia() {
 
         {passate.length > 0 && (
           <section aria-labelledby="passate" className="mb-10">
-            <h2 id="passate" className="mb-4 border-b-2 border-border pb-2 font-serif text-xl font-bold text-muted-foreground">
-              Edizioni concluse
-            </h2>
-            <div className="space-y-4">
+            <div className="linguetta"><h2 id="passate" className="linguetta-titolo">Edizioni concluse</h2></div>
+            <div className="grid gap-x-10 md:grid-cols-2">
               {passate.map((f) => <Card key={f.articleSlug} f={f} past />)}
             </div>
           </section>
         )}
 
-        <section aria-labelledby="nota" className="rounded-lg border border-border bg-muted p-5">
-          <h2 id="nota" className="font-serif text-lg font-bold text-navy-800">
+        <section aria-labelledby="nota" className="border-t border-filo-2 pt-4">
+          <h2 id="nota" className="font-serif text-[20px] font-bold leading-6 text-ink">
             Come usiamo le date
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-1.5 max-w-[90ch] text-[16px] leading-6 text-ink-2">
             Pubblichiamo solo le date confermate dagli enti fieristici. Quando il calendario
             ufficiale non è ancora uscito lo segnaliamo come <em>in via di conferma</em> invece di
             indicare una data presunta: su un calendario di settore un errore di date fa perdere

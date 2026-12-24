@@ -111,24 +111,24 @@ export default function CookiePolicy() {
 
       <LegalSection id="browser" title="5. Gestione dei cookie dal browser">
         <p>Ogni browser consente di bloccare o eliminare i cookie dalle impostazioni:</p>
-        <ul className="list-disc space-y-1.5 pl-6 marker:text-gold-600">
+        <ul className="list-disc space-y-1.5 pl-6 marker:text-ocra-testo">
           <li>
-            <a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               Google Chrome
             </a>
           </li>
           <li>
-            <a href="https://support.apple.com/it-it/guide/safari/sfri11471/mac" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="https://support.apple.com/it-it/guide/safari/sfri11471/mac" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               Apple Safari
             </a>
           </li>
           <li>
-            <a href="https://support.mozilla.org/it/kb/protezione-antitracciamento-avanzata-firefox-desktop" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="https://support.mozilla.org/it/kb/protezione-antitracciamento-avanzata-firefox-desktop" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               Mozilla Firefox
             </a>
           </li>
           <li>
-            <a href="https://support.microsoft.com/it-it/microsoft-edge/eliminare-i-cookie-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+            <a href="https://support.microsoft.com/it-it/microsoft-edge/eliminare-i-cookie-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
               Microsoft Edge
             </a>
           </li>

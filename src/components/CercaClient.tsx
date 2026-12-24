@@ -3,7 +3,6 @@
 import { useMemo } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { SearchX, Search } from "lucide-react";
 import ArticleCard from "@/components/ArticleCard";
 import { ALL_ARTICLES, type Block, type FullArticle } from "@/data/fullArticles";
 import { stripMarkdown } from "@/lib/richText";
@@ -71,13 +70,12 @@ export default function CercaClient() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
-      <header className="mb-8 border-b-2 border-gold-500 pb-4">
+      <header className="mb-6 border-b-[3px] border-navy pb-4">
         <h1 className="flex items-center gap-3 font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
-          <Search className="h-8 w-8 text-gold-600" aria-hidden="true" />
           {query ? (
             <>
               {results.length} {results.length === 1 ? "risultato" : "risultati"} per{" "}
-              <span className="text-gold-600">"{query}"</span>
+              <span className="text-ocra-testo">«{query}»</span>
             </>
           ) : (
             "Cerca nel sito"
@@ -90,7 +88,6 @@ export default function CercaClient() {
 
       {query && results.length === 0 && (
         <div className="flex flex-col items-center rounded-lg border border-border bg-muted px-6 py-16 text-center">
-          <SearchX className="h-12 w-12 text-gold-500" aria-hidden="true" />
           <p className="mt-4 font-serif text-xl font-bold text-navy-800">
             Nessun risultato per "{query}"
           </p>
@@ -114,7 +111,7 @@ export default function CercaClient() {
       )}
 
       {results.length > 0 && (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {results.map((a, i) => (
             <ArticleCard key={a.slug} article={a} priority={i < 3} />
           ))}

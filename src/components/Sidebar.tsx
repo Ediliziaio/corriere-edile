@@ -1,41 +1,56 @@
-"use client";
-
 import Link from "next/link";
-import { Mail } from "lucide-react";
 import { getLatestArticles } from "@/data/fullArticles";
-import { articleUrl } from "@/components/ArticleCard";
+import { FIERE, isPast } from "@/lib/fiere";
+import { articleUrl, formatDateIT, Linguetta } from "@/components/ArticleCard";
 
-/** "Più Letti" — lista numerata editoriale (5 articoli reali più recenti) */
-export function MostRead() {
-  const items = getLatestArticles(5);
+/**
+ * Gli ultimi articoli pubblicati.
+ * Prima si chiamava «Più Letti», ma l'elenco è sempre stato quello dei più
+ * recenti: nessuna lettura viene contata. Il nome ora dice quello che è.
+ */
+export function AppenaPubblicati({ escludi }: { escludi?: string }) {
+  const items = getLatestArticles(5, escludi);
   return (
-    <section aria-labelledby="piu-letti" className="rounded-lg border border-border bg-white p-4">
-      <h2 id="piu-letti" className="mb-3 border-b-2 border-gold-500 pb-2 font-serif text-lg font-bold text-navy-800">
-        Più Letti
-      </h2>
-      <ol className="space-y-3">
-        {items.map((a, i) => (
-          <li key={a.slug} className="flex gap-3">
-            <span
-              aria-hidden="true"
-              className="font-serif text-2xl font-bold leading-none text-gold-500"
-            >
-              {i + 1}
-            </span>
-            <Link
-              href={articleUrl(a.slug)}
-              className="text-sm font-medium leading-snug text-navy-800 hover:underline"
-            >
-              {a.title}
-            </Link>
+    <section aria-labelledby="appena-pubblicati">
+      <Linguetta id="appena-pubblicati" titolo="Appena pubblicati" />
+      <ul>
+        {items.map((a) => (
+          <li key={a.slug} className="border-b border-filo py-2.5">
+            <time dateTime={a.published} className="dati">{formatDateIT(a.published)}</time>
+            {a.sponsor && <span className="dati"> · Contenuto sponsorizzato · {a.sponsor}</span>}
+            <p className="titolo mt-0.5 text-[17px] leading-[22px]">
+              <Link href={articleUrl(a.slug)}>{a.title}</Link>
+            </p>
           </li>
         ))}
-      </ol>
+      </ul>
     </section>
   );
 }
 
-/** Box iscrizione newsletter per sidebar */
+/** Prossime fiere, dal calendario già pubblicato in /fiere-edilizia: solo date documentate. */
+export function ProssimeFiere() {
+  const prossime = FIERE.filter((f) => !isPast(f)).slice(0, 4);
+  if (!prossime.length) return null;
+  return (
+    <section aria-labelledby="prossime-fiere">
+      <Linguetta id="prossime-fiere" titolo="Prossime fiere">
+        <Link href="/fiere-edilizia" className="linguetta-link">Calendario</Link>
+      </Linguetta>
+      <ul>
+        {prossime.map((f) => (
+          <li key={f.name} className="border-b border-filo py-2.5">
+            <p className="dati">{f.dateLabel} · {f.city}</p>
+            <p className="titolo text-[17px] leading-[22px]">
+              <Link href={articleUrl(f.articleSlug)}>{f.name}</Link>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 /**
  * Box redazione.
  * Sostituisce il precedente form newsletter: prometteva un "briefing delle
@@ -44,24 +59,15 @@ export function MostRead() {
  */
 export function NewsletterBox() {
   return (
-    <section
-      id="newsletter"
-      aria-labelledby="newsletter-title"
-      className="rounded-lg bg-navy p-5 text-white"
-    >
-      <div className="mb-2 flex items-center gap-2">
-        <Mail className="h-5 w-5 text-gold-500" aria-hidden="true" />
-        <h2 id="newsletter-title" className="font-serif text-lg font-bold">
-          Scrivi alla redazione
-        </h2>
-      </div>
-      <p className="mb-3 text-sm text-navy-100">
+    <section id="newsletter" aria-labelledby="newsletter-title">
+      <Linguetta id="newsletter-title" titolo="Scrivi alla redazione" />
+      <p className="mt-3 text-[16px] leading-[23px] text-ink-2">
         Hai una segnalazione su una norma, una correzione da proporre o un tema tecnico che
         vorresti approfondito? La redazione legge tutto.
       </p>
       <a
         href="mailto:redazione@corrieredile.it"
-        className="inline-block rounded-md bg-gold-500 px-4 py-2 text-sm font-bold text-navy-900 hover:bg-gold-600"
+        className="mt-2 inline-block text-[16px] font-semibold text-navy underline decoration-ocra decoration-2 underline-offset-4 hover:decoration-navy"
       >
         redazione@corrieredile.it
       </a>

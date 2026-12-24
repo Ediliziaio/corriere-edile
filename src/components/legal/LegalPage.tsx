@@ -44,10 +44,10 @@ export default function LegalPage({
 export function LegalSection({ id, title, children }: { id?: string; title: string; children: ReactNode }) {
   return (
     <section aria-labelledby={id}>
-      <h2 id={id} className="border-l-4 border-gold-500 pl-3 font-serif text-xl font-bold text-navy-800">
+      <h2 id={id} className="border-b border-filo-2 pb-1.5 font-serif text-[23px] font-bold leading-7 text-ink">
         {title}
       </h2>
-      <div className="mt-3 space-y-3 text-[15px] leading-relaxed">{children}</div>
+      <div className="mt-3 space-y-3 text-[17px] leading-[27px]">{children}</div>
     </section>
   );
 }

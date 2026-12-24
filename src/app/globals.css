@@ -16,15 +16,15 @@
     --secondary: 216 30% 95%;
     --secondary-foreground: 216 62% 22%;
     --muted: 216 20% 95%;
-    --muted-foreground: 220 9% 40%;
+    --muted-foreground: 218 21% 34%;
     --accent: 39 87% 52%;
     --accent-foreground: 216 62% 14%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
+    --border: 216 22% 86%;
     --input: 240 5.9% 90%;
     --ring: 240 5.9% 10%;
-    --radius: 0.625rem;
+    --radius: 0.125rem;
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
     --sidebar-primary: 240 5.9% 10%;
@@ -75,13 +75,99 @@
   }
 }
 
+/* ==========================================================================
+   Corriere Edile — impaginazione
+   Il mondo è quello dell'ufficio gare: fascicoli con la linguetta, quadri
+   economici rigati, righe datate come in un registro di protocollo.
+   ========================================================================== */
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 2px solid #16345C; outline-offset: 2px; }
+}
+
+@layer components {
+  .pagina { @apply mx-auto w-full max-w-7xl px-4; }
+
+  /* Linguetta da fascicolo: intestazione di sezione */
+  .linguetta { @apply flex items-end justify-between gap-4 border-b-[3px] border-navy; }
+  .linguetta-titolo {
+    @apply bg-ocra font-serif font-bold text-navy-900;
+    font-size: 19px; line-height: 22px; padding: 8px 32px 7px 14px;
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 100%, 0 100%);
+    flex-shrink: 0; max-width: 100%;
+  }
+  .linguetta-link { @apply shrink-0 pb-1.5 text-[15px] font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
+
+  /* Occhiello con il nome della sezione */
+  .occhiello { @apply text-[14px] font-semibold leading-5 text-ocra-testo; }
+  .dati { @apply text-[13px] leading-5 text-ink-3; font-variant-numeric: tabular-nums; }
+  .titolo { @apply font-serif font-bold text-ink; }
+  .titolo a { text-decoration-line: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  @media (hover: hover) { .titolo a:hover { text-decoration-color: #F0A81C; } }
+
+  /* Registro: riga con data e titolo */
+  .registro > li { @apply grid gap-x-3 border-b border-filo py-2; grid-template-columns: 84px 1fr; }
+  .registro time { @apply dati pt-px; }
+  .registro a { @apply text-[16px] font-semibold leading-[21px] text-ink underline decoration-transparent underline-offset-[3px] hover:decoration-ocra; text-decoration-thickness: 2px; }
+
+  /* Domande frequenti: la risposta sta sempre nell'HTML */
+  .domanda { @apply border-b border-filo; }
+  .domanda > summary { @apply flex cursor-pointer list-none items-start justify-between gap-4 py-3.5; }
+  .domanda > summary::-webkit-details-marker { display: none; }
+  .domanda > summary h3 { @apply font-serif text-[18px] font-bold leading-6 text-ink; }
+  .domanda > summary::after {
+    content: ""; flex: none; width: 10px; height: 10px; margin: 5px 4px 0 0;
+    border-right: 2px solid #16345C; border-bottom: 2px solid #16345C; transform: rotate(45deg);
+    transition: transform .16s cubic-bezier(.22,1,.36,1);
+  }
+  .domanda[open] > summary::after { transform: translateY(5px) rotate(225deg); }
+  @media (hover: hover) {
+    .domanda > summary:hover h3 { text-decoration: underline; text-decoration-color: #F0A81C; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  }
+
+  /* Corpo dell'articolo */
+  .corpo { @apply text-[19px] leading-[31px] text-[#1C2736]; }
+  .corpo > * + * { margin-top: 20px; }
+  .corpo > h2 { @apply font-serif text-[27px] font-bold leading-[32px] text-ink; margin-top: 44px; scroll-margin-top: 20px; }
+  .corpo > h2 + * { margin-top: 12px; }
+  .corpo > h3 { @apply font-serif text-[21px] font-bold leading-[27px] text-ink; margin-top: 30px; }
+  .corpo > h3 + * { margin-top: 8px; }
+  .corpo > ul { @apply list-none; }
+  .corpo > ul > li { @apply relative pl-6; }
+  .corpo > ul > li + li { margin-top: 10px; }
+  .corpo > ul > li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 10px; height: 3px; background: #F0A81C; }
+
+  /* Tabelle come un quadro economico: fili, niente riquadro */
+  .quadro { @apply overflow-x-auto border-t-[3px] border-navy; }
+  .quadro table { @apply w-full border-collapse text-[16px] leading-6; font-variant-numeric: tabular-nums; }
+  .quadro caption { @apply py-2 text-left text-[14px] leading-5 text-ink-3; caption-side: bottom; }
+  .quadro thead th { @apply bg-navy-50 px-3 py-2 text-left align-bottom font-bold text-ink first:pl-3; }
+  .quadro tbody tr { @apply border-b border-filo; }
+  .quadro tbody th, .quadro tbody td { @apply px-3 py-2.5 text-left align-top; }
+  .quadro tbody th { @apply font-semibold text-ink; }
+}
+
+@media (max-width: 639px) {
+  .corpo { font-size: 18px; line-height: 29px; }
+  .corpo > h2 { font-size: 24px; line-height: 29px; margin-top: 36px; }
+  .corpo > ul > li::before { top: 12px; }
+  .linguetta-titolo { font-size: 18px; padding-right: 28px; }
+}
+
+/* La barra delle sezioni scorre di lato sul telefono, senza barra visibile */
+.scorre { scrollbar-width: none; }
+.scorre::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
 /* Pulsante «Aggiungi ai preferiti su Google» (pagine articolo) */
-.gpref{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:12px;
-  background:#fff;color:#1f2937;font-weight:500;font-size:15px;line-height:1.2;text-decoration:none;
-  border:2px solid transparent;
-  background-image:linear-gradient(#fff,#fff),linear-gradient(90deg,#FBBC05,#34A853,#4285F4,#EA4335);
-  background-origin:border-box;background-clip:padding-box,border-box;
-  box-shadow:0 1px 3px rgba(0,0,0,.08);transition:box-shadow .15s}
-.gpref:hover{box-shadow:0 3px 10px rgba(0,0,0,.14)}
-.gpref:focus-visible{outline:2px solid #4285F4;outline-offset:2px}
+.gpref{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:6px 12px;border-radius:2px;
+  background:#fff;color:#0F1E33;font-weight:600;font-size:14px;line-height:20px;text-decoration:none;
+  border:1px solid #B9C3D1;transition:border-color .15s,background-color .15s}
+.gpref:hover{border-color:#16345C;background:#EEF3F9}
+.gpref:focus-visible{outline:2px solid #16345C;outline-offset:2px}
 .gpref svg{flex:none}
+@media (max-width: 639px){.gpref{gap:6px;padding:6px 8px;font-size:13px}}

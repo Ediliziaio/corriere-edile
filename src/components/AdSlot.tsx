@@ -25,7 +25,7 @@ const MAXW: Record<AdFormat, string> = {
   leaderboard: "max-w-[1200px]",
   mpu: "max-w-[300px]",
   halfpage: "max-w-[300px]",
-  infeed: "max-w-[640px]",
+  infeed: "max-w-[480px]",
 };
 
 function Banner({ c, className = "" }: { c: Creative; className?: string }) {
@@ -34,7 +34,7 @@ function Banner({ c, className = "" }: { c: Creative; className?: string }) {
       href={c.href}
       target="_blank"
       rel="sponsored nofollow noopener noreferrer"
-      className={`block overflow-hidden rounded-md ${className}`}
+      className={`block ${className}`}
     >
       <picture>
         <source srcSet={`/images/adv/${c.base}.webp`} type="image/webp" />
@@ -74,10 +74,8 @@ export default function AdSlot({
   if (creative) {
     return (
       <aside aria-label="Pubblicità" data-ad-slot={id} className={`mx-auto w-full ${className}`}>
-        <p className="mb-1 text-center text-[10px] uppercase tracking-widest text-muted-foreground">
-          Pubblicità
-        </p>
         <div className={`mx-auto ${MAXW[format]}`}>
+          <p className="mb-1 text-[13px] leading-4 text-ink-3">Pubblicità</p>
           {creativeMobile ? (
             <>
               <Banner c={creativeMobile} className="md:hidden" />

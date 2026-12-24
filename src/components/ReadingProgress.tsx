@@ -39,11 +39,11 @@ export default function ReadingProgress() {
       {/* Barra progresso lettura */}
       <div
         aria-hidden="true"
-        className="fixed inset-x-0 top-0 z-50 h-1 bg-navy-100"
+        className="fixed inset-x-0 top-0 z-40 h-[3px]"
       >
         <div
-          className="h-full bg-gold-500 transition-[width] duration-100"
-          style={{ width: `${progress * 100}%` }}
+          className="h-full origin-left bg-ocra"
+          style={{ transform: `scaleX(${progress})` }}
         />
       </div>
 
@@ -53,7 +53,7 @@ export default function ReadingProgress() {
           type="button"
           aria-label="Torna su"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-6 right-6 z-50 rounded-full bg-navy p-3 text-white shadow-lg transition-colors hover:bg-gold-500 hover:text-navy-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
+          className="fixed bottom-4 right-4 z-40 flex h-11 w-11 items-center justify-center bg-navy text-white transition-colors hover:bg-ocra hover:text-navy-900"
         >
           <ArrowUp className="h-5 w-5" aria-hidden="true" />
         </button>

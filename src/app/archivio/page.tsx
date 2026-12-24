@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronRight, Archive } from "lucide-react";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
 import { ALL_ARTICLES } from "@/data/fullArticles";
 import { CATEGORY_LIST, categoryUrl } from "@/lib/categories";
@@ -74,21 +73,20 @@ export default function Archivio() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(blocks) }} />
 
-      <div className="mx-auto max-w-5xl px-4 py-6">
-        <nav aria-label="Breadcrumb" className="mb-4">
-          <ol className="flex items-center gap-1 text-xs text-muted-foreground">
+      <div className="pagina pt-4">
+        <nav aria-label="Breadcrumb">
+          <ol className="dati flex items-center gap-1.5">
             <li><Link href="/" className="hover:text-navy hover:underline">Home</Link></li>
-            <li aria-hidden="true"><ChevronRight className="h-3 w-3" /></li>
-            <li aria-current="page" className="font-semibold text-navy-800">Archivio</li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Archivio</li>
           </ol>
         </nav>
 
-        <header className="mb-8">
-          <h1 className="flex items-center gap-3 font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
-            <Archive className="h-8 w-8 text-gold-500" aria-hidden="true" />
+        <header className="mb-8 mt-3">
+          <h1 className="font-serif text-[40px] font-extrabold leading-[44px] tracking-[-0.01em] text-navy sm:text-[52px] sm:leading-[56px]">
             Archivio completo
           </h1>
-          <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-[90ch] text-[18px] leading-[27px] text-ink-2">
             Tutti i {ALL_ARTICLES.length} articoli pubblicati da Corriere Edile, organizzati per
             sezione. Guide su normativa e bonus edilizi, analisi di mercato, schede prodotto e
             approfondimenti di cantiere per imprese, artigiani e professionisti delle costruzioni.
@@ -97,31 +95,31 @@ export default function Archivio() {
 
         {/* Sezioni */}
         <section aria-labelledby="per-sezione" className="mb-10">
-          <h2 id="per-sezione" className="mb-3 border-b-2 border-navy pb-2 font-serif text-xl font-bold text-navy-800">
+          <h2 id="per-sezione" className="sr-only">
             Le sezioni
           </h2>
           <ul className="flex flex-wrap gap-2">
             <li>
               <Link
                 href="/norme-tecniche"
-                className="inline-block rounded-full border border-gold-500 bg-gold-50 px-4 py-1.5 text-sm font-bold text-navy-800 hover:bg-gold-100"
+                className="inline-block border border-ocra bg-ocra-carta px-3 py-1.5 text-[15px] font-semibold text-navy-900 hover:bg-ocra"
               >
-                📘 Indice norme tecniche
+                Indice norme tecniche
               </Link>
             </li>
             <li>
               <Link
                 href="/fiere-edilizia"
-                className="inline-block rounded-full border border-gold-500 bg-gold-50 px-4 py-1.5 text-sm font-bold text-navy-800 hover:bg-gold-100"
+                className="inline-block border border-ocra bg-ocra-carta px-3 py-1.5 text-[15px] font-semibold text-navy-900 hover:bg-ocra"
               >
-                📅 Calendario fiere
+                Calendario fiere
               </Link>
             </li>
             {CATEGORY_LIST.map((c) => (
               <li key={c.slug}>
                 <Link
                   href={categoryUrl(c.slug)}
-                  className="inline-block rounded-full border border-navy-200 bg-navy-50 px-4 py-1.5 text-sm font-semibold text-navy-700 hover:border-gold-500 hover:text-gold-600"
+                  className="inline-block border border-filo-2 px-3 py-1.5 text-[15px] font-semibold text-navy hover:border-navy hover:bg-navy-50"
                 >
                   {c.name}
                 </Link>
@@ -135,32 +133,31 @@ export default function Archivio() {
           const items = sorted.filter((a) => a.category === c.name);
           if (!items.length) return null;
           return (
-            <section key={c.slug} aria-labelledby={`sez-${c.slug}`} className="mb-9">
-              <h2
-                id={`sez-${c.slug}`}
-                className="mb-3 flex items-baseline justify-between border-b-2 border-gold-500 pb-2 font-serif text-xl font-bold text-navy-800"
-              >
-                <Link href={categoryUrl(c.slug)} className="hover:text-gold-600">{c.name}</Link>
-                <span className="text-sm font-semibold text-muted-foreground">
+            <section key={c.slug} aria-labelledby={`sez-${c.slug}`} className="mb-9 break-inside-auto">
+              <div className="linguetta">
+                <h2 id={`sez-${c.slug}`} className="linguetta-titolo">
+                  <Link href={categoryUrl(c.slug)}>{c.name}</Link>
+                </h2>
+                <span className="dati pb-1.5">
                   {items.length} {items.length === 1 ? "articolo" : "articoli"}
                 </span>
-              </h2>
-              <ul className="divide-y divide-border">
+              </div>
+              <ul className="gap-x-10 lg:columns-2">
                 {items.map((a) => {
                   const au = getAuthorByName(a.author.name);
                   return (
-                    <li key={a.slug} className="py-2.5">
+                    <li key={a.slug} className="break-inside-avoid border-b border-filo py-2.5">
                       <Link
                         href={`/articolo/${a.slug}/`}
-                        className="font-semibold leading-snug text-navy-800 hover:text-gold-600 hover:underline"
+                        className="text-[17px] font-semibold leading-[22px] text-ink hover:underline"
                       >
                         {a.title}
                       </Link>
-                      <p className="mt-0.5 text-xs text-muted-foreground">
+                      <p className="dati mt-0.5">
                         <time dateTime={a.published}>{fmt(a.published)}</time>
                         {" · "}
                         {au ? (
-                          <Link href={authorUrl(au.slug)} className="hover:text-gold-600 hover:underline">
+                          <Link href={authorUrl(au.slug)} className="hover:text-ocra-testo hover:underline">
                             {a.author.name}
                           </Link>
                         ) : (

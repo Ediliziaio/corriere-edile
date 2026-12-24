@@ -69,11 +69,11 @@ export default function Termini() {
           L'iscrizione alla newsletter è gratuita e revocabile in ogni momento tramite il link di
           disiscrizione presente in ogni comunicazione. Il trattamento dei dati personali è
           descritto nella{" "}
-          <Link href="/privacy-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <Link href="/privacy-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             Privacy Policy
           </Link>{" "}
           e nella{" "}
-          <Link href="/cookie-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-gold-600">
+          <Link href="/cookie-policy" className="font-medium text-navy underline decoration-gold-500 underline-offset-2 hover:text-ocra-testo">
             Cookie Policy
           </Link>
           .

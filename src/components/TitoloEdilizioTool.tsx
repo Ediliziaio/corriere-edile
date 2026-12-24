@@ -188,7 +188,7 @@ export default function TitoloEdilizioTool() {
             </div>
           </dl>
 
-          <p className="mt-5 rounded-lg border-l-4 border-gold-500 bg-white p-4 text-sm text-navy-800">
+          <p className="mt-5 border border-ocra bg-ocra-carta p-4 text-sm text-navy-800">
             <strong>Da sapere:</strong> {e.attenzione}
           </p>
 
@@ -202,7 +202,7 @@ export default function TitoloEdilizioTool() {
             </button>
             <Link
               href="https://www.rassegnaedile.it/normative/cila-scia-permesso-costruire-differenze/"
-              className="text-sm font-semibold text-navy-900 underline hover:text-gold-600"
+              className="text-sm font-semibold text-navy-900 underline hover:text-ocra-testo"
             >
               Leggi la guida completa ai titoli edilizi
             </Link>
