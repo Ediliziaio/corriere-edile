@@ -95,9 +95,9 @@
   .linguetta-link { @apply min-w-0 text-right text-[16px] leading-6 font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
   aside .linguetta-titolo, .colonna .linguetta-titolo { font-size: 21px; line-height: 26px; letter-spacing: 0; }
 
-  /* Fascia scura: le foto dei cantieri, quasi tutte di sera, qui rendono */
   /* Fascia grigio acciaio: le foto di cantiere, spesso notturne, devono staccare dal fondo */
   .fascia { background: #E4EAF2; }
+  .fascia .text-ink-3, .fascia .dati { color: #536079; }
 
   /* Occhiello con il nome della sezione */
   .occhiello { @apply text-[15px] font-semibold leading-[22px] text-ocra-testo; }
