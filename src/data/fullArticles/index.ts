@@ -1,3 +1,4 @@
+import { ccnlEquivalenza } from "./ccnl-equivalenza";
 import { fornituraPieOpera } from "./fornitura-pie-opera";
 import { revisionePrezziTol } from "./revisione-prezzi-tol";
 import { costoSaggiCapitolatoGaraLavori } from "./costo-saggi-capitolato-gara-lavori";
@@ -39,6 +40,7 @@ export * from "./types";
 
 /** Tutti gli articoli, dal più recente al più vecchio (per `published`). */
 export const ALL_ARTICLES: FullArticle[] = [
+  ...ccnlEquivalenza,
   ...fornituraPieOpera,
   ...revisionePrezziTol,
   ...costoSaggiCapitolatoGaraLavori,
