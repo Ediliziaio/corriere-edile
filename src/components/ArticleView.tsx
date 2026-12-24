@@ -2,20 +2,22 @@ import Link from "next/link";
 import { getAuthorByName, authorUrl } from "@/lib/authors";
 import { Facebook, Linkedin } from "lucide-react";
 import AdSlot from "@/components/AdSlot";
-import { EIC_INFEED, EIC_BOX } from "@/lib/adv";
+import { EIC_INFEED, EIC_BOX, EIC_STRIP } from "@/lib/adv";
 import { AppenaPubblicati } from "@/components/Sidebar";
 import ReadingProgress from "@/components/ReadingProgress";
 import FaqItem from "@/components/FaqAccordion";
 import { SITE } from "@/lib/site";
 import { renderRichText, extractExternalLinks } from "@/lib/richText";
+import { richiami } from "@/lib/richiami";
 import { categoryUrl } from "@/lib/categories";
 import {
   ALL_ARTICLES,
+  getArticlesByCategory,
   getRelatedArticles,
   type Block,
   type FullArticle,
 } from "@/data/fullArticles";
-import ArticleCard, { articleUrl, Linguetta, webpSrc } from "@/components/ArticleCard";
+import ArticleCard, { articleUrl, conFoto, Copertina, fotoDi, Linguetta, Occhiello } from "@/components/ArticleCard";
 
 /** Il marchio attuale di X: la libreria di icone ha ancora l'uccellino di Twitter. */
 function SimboloX({ className }: { className?: string; strokeWidth?: number }) {
@@ -40,10 +42,22 @@ const fmt = (iso: string) =>
 /**
  * Renderer dei blocchi del corpo articolo.
  * - AdSlot in-article dopo la fine della 2ª sezione h2 (posizione IAB in-article).
- * - Box "Leggi anche" dopo la fine della 3ª sezione h2: internal linking
+ * - "Leggi anche" con foto dopo la fine della 4ª sezione h2: internal linking
  *   dentro il corpo del testo verso il primo articolo correlato.
+ * - Richiami a margine negli articoli lunghi: frasi del testo stesso (lib/richiami).
+ * Il testo sta in una colonna da leggere; tabelle, pubblicità e «Leggi anche» usano tutta la larghezza.
  */
-function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: string; title: string } }) {
+function ArticleBody({ blocks, promo, aMargine }: { blocks: Block[]; promo?: FullArticle; aMargine: Map<number, string> }) {
+  const annuncio = (
+    <AdSlot
+      key="ad-inarticle"
+      format="leaderboard"
+      id="article_infeed_1"
+      className="largo my-10"
+      creative={EIC_STRIP("article_infeed_1")}
+      creativeMobile={EIC_INFEED("article_infeed_1")}
+    />
+  );
   const out: React.ReactNode[] = [];
   let h2Seen = 0;
   let adInserted = false;
@@ -54,16 +68,20 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
       h2Seen += 1;
       if (h2Seen === 3 && !adInserted) {
         adInserted = true;
-        out.push(<AdSlot key="ad-inarticle" format="infeed" id="article_infeed_1" className="my-9" creative={EIC_INFEED("article_infeed_1")} />);
+        out.push(annuncio);
       }
-      if (h2Seen === 4 && !promoInserted && promo) {
+      if (h2Seen === 5 && !promoInserted && promo) {
         promoInserted = true;
         out.push(
-          <aside key="leggi-anche" aria-label="Leggi anche" className="my-9 border-y border-filo-2 py-4">
-            <p className="occhiello">Leggi anche</p>
-            <p className="titolo mt-0.5 text-[21px] leading-[27px]">
-              <Link href={articleUrl(promo.slug)}>{promo.title}</Link>
-            </p>
+          <aside key="leggi-anche" aria-label="Leggi anche" className={`largo my-10 border-y-[3px] border-navy py-5 ${conFoto(promo) ? "grid grid-cols-[116px_minmax(0,1fr)] gap-x-4 sm:grid-cols-[270px_minmax(0,1fr)] sm:gap-x-6" : ""}`}>
+            <Copertina article={promo} formato="aspect-[4/3] sm:aspect-[3/2]" className="self-start" />
+            <div>
+              <p className="occhiello">Leggi anche{promo.sponsor && <span className="ml-2 text-ink-2">Contenuto sponsorizzato · {promo.sponsor}</span>}</p>
+              <p className="titolo mt-0.5 text-[20px] leading-[25px] sm:text-[27px] sm:leading-[32px]">
+                <Link href={articleUrl(promo.slug)}>{promo.title}</Link>
+              </p>
+              <p className="mt-2 hidden text-[17px] leading-[26px] text-ink-2 sm:block">{promo.excerpt}</p>
+            </div>
           </aside>
         );
       }
@@ -74,6 +92,9 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
       );
       return;
     }
+    const frase = aMargine.get(i);
+    // La frase sta in un attributo: è già scritta nel testo, a chi ascolta la pagina non va ripetuta
+    if (frase) out.push(<div key={`r${i}`} className="richiamo" data-frase={frase} aria-hidden="true" />);
     switch (b.type) {
       case "p":
         out.push(
@@ -102,8 +123,8 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
         break;
       case "quote":
         out.push(
-          <blockquote key={i} className="my-9 border-t-[3px] border-ocra pt-4">
-            <p className="font-serif text-[23px] font-semibold leading-[32px] text-navy">{renderRichText(b.text)}</p>
+          <blockquote key={i} className="largo my-10 bg-ocra-carta px-5 py-6 sm:px-8 sm:py-7">
+            <p className="font-serif text-[23px] font-semibold leading-[31px] text-navy sm:text-[27px] sm:leading-[37px]">{renderRichText(b.text)}</p>
             {b.author && <cite className="mt-2 block text-[16px] not-italic leading-6 text-ink-3">— {b.author}</cite>}
           </blockquote>
         );
@@ -111,7 +132,7 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
       case "table":
         // Tabelle strutturate: dati facilmente estratti da AI Overview / featured snippet
         out.push(
-          <div key={i} className="quadro my-8">
+          <div key={i} className="quadro largo my-9">
             <table>
               {b.caption && <caption>{renderRichText(b.caption)}</caption>}
               <thead>
@@ -144,7 +165,7 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
   // Fallback: se l'articolo ha meno di 3 h2, l'annuncio va a metà corpo
   if (!adInserted) {
     const mid = Math.max(1, Math.floor(out.length / 2));
-    out.splice(mid, 0, <AdSlot key="ad-inarticle" format="infeed" id="article_infeed_1" className="my-9" creative={EIC_INFEED("article_infeed_1")} />);
+    out.splice(mid, 0, annuncio);
   }
 
   return <div className="corpo">{out}</div>;
@@ -158,6 +179,17 @@ function ArticleBody({ blocks, promo }: { blocks: Block[]; promo?: { slug: strin
 export default function ArticleView({ article }: { article: FullArticle }) {
   const toc = article.body.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2");
   const related = getRelatedArticles(article.related);
+  const foto = fotoDi(article);
+  /*
+    In fondo, i correlati scelti dalla redazione. Se sono meno di tre, o senza foto, si aggiungono
+    pezzi con foto della stessa sezione: i correlati restano tutti.
+  */
+  const mancanti = Math.max(0, 3 - related.filter(conFoto).length);
+  const aggiunti = getArticlesByCategory(article.category)
+    .filter((a) => a.slug !== article.slug && !a.sponsor && conFoto(a) && !related.includes(a))
+    .slice(0, mancanti);
+  const finali = [...related.filter(conFoto), ...aggiunti];
+  const altriCorrelati = related.filter((a) => !conFoto(a));
 
   // Fonti e aziende citate: domini esterni linkati nel contenuto (E-E-A-T + GEO)
   const bodyTexts: string[] = article.body.flatMap((b) => {
@@ -216,22 +248,27 @@ export default function ArticleView({ article }: { article: FullArticle }) {
             </ol>
           </nav>
 
-          <header className="mt-4 max-w-[1000px]">
-            <p className="occhiello text-[16px] leading-6">{article.category}</p>
-            {article.sponsor && (
-              <p className="mt-1 inline-block bg-ocra-carta px-2 py-1 text-[15px] font-semibold leading-5 text-ink" role="note">
-                Contenuto sponsorizzato · {article.sponsor}
-              </p>
-            )}
-            <h1 itemProp="headline" className="titolo mt-1 text-[33px] leading-[37px] tracking-[-0.005em] sm:text-[48px] sm:leading-[53px]">
-              {article.title}
-            </h1>
-            <p className="mt-3 text-[19px] leading-[28px] text-ink-2 sm:text-[21px] sm:leading-[31px]">{article.subtitle}</p>
-          </header>
-
+          {/*
+            Apertura: titolo a tutta pagina, sommario e firma affiancati, foto intera sotto.
+            Se la copertina è una vecchia grafica col titolo dentro, si mostra la sua sola parte
+            fotografica, accanto al titolo; se non ha una parte fotografica, la grafica resta piccola.
+          */}
+          <header className={`mt-3 ${foto?.larga ? "" : "gap-x-12 lg:grid lg:grid-cols-[minmax(0,1fr)_400px]"}`}>
+            <div>
+              <p className="occhiello text-[17px] leading-6">{article.category}</p>
+              {article.sponsor && (
+                <p className="mt-1 inline-block bg-ocra-carta px-2 py-1 text-[15px] font-semibold leading-5 text-ink" role="note">
+                  Contenuto sponsorizzato · {article.sponsor}
+                </p>
+              )}
+              <h1 itemProp="headline" className={`titolo mt-1 tracking-[-0.01em] ${foto?.larga ? "max-w-[1160px] text-[34px] leading-[38px] sm:text-[58px] sm:leading-[62px]" : "text-[34px] leading-[38px] sm:text-[50px] sm:leading-[55px]"}`}>
+                {article.title}
+              </h1>
+              <div className={foto?.larga ? "gap-x-12 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start" : ""}>
+                <p className="mt-4 text-[20px] leading-[29px] text-ink-2 sm:text-[22px] sm:leading-[32px]">{article.subtitle}</p>
           {/* Firma: E-E-A-T (autore, ruolo, date machine-readable) */}
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-y border-filo py-3">
-            <div className="text-[15px] leading-[22px] text-ink-2">
+          <div className="mt-5 flex flex-col gap-y-3 border-t border-filo-2 pt-3">
+            <div className="text-[16px] leading-[24px] text-ink-2">
               <p>
                 <span className="font-semibold text-ink">
                   di{" "}
@@ -296,43 +333,61 @@ export default function ArticleView({ article }: { article: FullArticle }) {
             </div>
           </div>
 
-          {/*
-            Tre colonne sul computer: indice che accompagna la lettura, testo, colonna
-            di servizio. Sul telefono l'ordine è quello del codice: foto, sintesi, indice, testo.
-          */}
-          <div className="mt-5 lg:grid lg:grid-cols-[212px_minmax(0,1fr)_300px] lg:gap-x-10">
-            {/* Immagine principale con figcaption/credit — semantica <figure>, WebP + fallback */}
-            <figure className="lg:col-span-2">
+              </div>
+            </div>
+            {!foto?.larga && (
+              <figure className="mt-5 lg:mt-1">
+                <img
+                  src={foto?.src ?? article.image}
+                  alt={article.imageAlt}
+                  width={800}
+                  height={foto ? 1000 : 420}
+                  fetchPriority="high"
+                  className={`w-full bg-navy-50 object-cover ${!foto ? "aspect-[1200/630]" : foto.verticale ? "aspect-[4/3] lg:aspect-[4/5]" : "aspect-[3/2]"}`}
+                />
+                {article.imageCaption && <figcaption className="dati mt-1.5">{article.imageCaption} <span>Grafica: Corriere Edile</span></figcaption>}
+                <link itemProp="image" href={`${SITE.url}${article.image}`} />
+              </figure>
+            )}
+          </header>
+          {foto?.larga && (
+            <figure className="mt-6">
               <picture>
-                {webpSrc(article.image) && <source srcSet={webpSrc(article.image)} type="image/webp" />}
+                {foto.webp && <source srcSet={foto.webp} type="image/webp" />}
                 <img
                   src={article.image}
                   alt={article.imageAlt}
-                  width={1200}
-                  height={675}
+                  width={1440}
+                  height={720}
                   fetchPriority="high"
                   itemProp="image"
-                  className="aspect-[16/9] w-full bg-navy-50 object-cover"
+                  className="aspect-[3/2] w-full bg-navy-50 object-cover sm:aspect-[2/1]"
                 />
               </picture>
               {article.imageCaption && (
-                <figcaption className="dati mt-1.5 text-[14px]">
+                <figcaption className="dati mt-1.5">
                   {article.imageCaption} <span>Grafica: Corriere Edile</span>
                 </figcaption>
               )}
             </figure>
+          )}
 
+          {/*
+            Due colonne: a sinistra si legge, a destra indice e notizie accompagnano la lettura.
+            Sul telefono l'ordine è sintesi, indice, testo, poi il resto.
+          */}
+          <div className="mt-8 flex flex-col lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-x-12">
             {/*
               Box "In sintesi" — pattern answer-first (AEO):
               le key takeaway in apertura danno una risposta completa e citabile
               anche a chi (umano o AI) legge solo l'inizio del contenuto.
             */}
             {article.summary.length > 0 && (
-              <section id="in-sintesi-box" aria-labelledby="in-sintesi" className="mt-7 lg:col-start-2 lg:row-start-2">
-                <Linguetta id="in-sintesi" titolo="In sintesi" />
-                <ul className="bg-ocra-carta px-4 py-1 sm:px-5">
+              <section id="in-sintesi-box" aria-labelledby="in-sintesi" className="order-1 bg-ocra-carta px-5 pb-5 pt-4 sm:px-7 sm:pb-6 sm:pt-5 lg:col-start-1 lg:row-start-1">
+                <h2 id="in-sintesi" className="font-serif text-[25px] font-extrabold leading-[30px] text-navy">In sintesi</h2>
+                <ul className="mt-2 grid gap-x-9 sm:grid-cols-2">
                   {article.summary.map((s, i) => (
-                    <li key={i} className="border-b border-[#EBD9AE] py-3 text-[17px] leading-[25px] text-ink last:border-b-0">
+                    <li key={i} className="border-t border-[#E3CB93] py-3 last:odd:col-span-full text-[17px] leading-[25px] text-ink sm:text-[18px] sm:leading-[27px]">
                       {renderRichText(s)}
                     </li>
                   ))}
@@ -340,29 +395,36 @@ export default function ArticleView({ article }: { article: FullArticle }) {
               </section>
             )}
 
-            {/* Indice con anchor link — UX + jump links in SERP */}
-            <div className="mt-7 lg:col-start-1 lg:row-span-2 lg:row-start-2">
-              <nav aria-labelledby="indice" className="lg:sticky lg:top-5 lg:max-h-[calc(100vh-40px)] lg:overflow-y-auto">
-                <h2 id="indice" className="border-b-[3px] border-navy pb-1.5 font-serif text-[18px] font-bold leading-6 text-navy">
-                  Indice dell'articolo
-                </h2>
-                <ol>
-                  {toc.map((t) => (
-                    <li key={t.id} className="border-b border-filo">
-                      <a href={`#${t.id}`} className="block py-2 text-[16px] leading-[21px] text-ink-2 hover:text-navy hover:underline lg:text-[15px] lg:leading-5">
-                        {t.text}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </nav>
-            </div>
+            {/* Colonna: la pubblicità in cima resta lì, indice e ultime notizie seguono la lettura */}
+            <aside aria-label="Indice e ultime notizie" className="contents lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:flex lg:flex-col lg:gap-9">
+              <div className="contents lg:order-2 lg:sticky lg:top-5 lg:block">
+                <nav aria-labelledby="indice" className="order-2 mt-8 lg:mt-0">
+                  <h2 id="indice" className="border-t-[3px] border-navy pt-2 font-serif text-[21px] font-extrabold leading-[26px] text-navy">
+                    Indice dell'articolo
+                  </h2>
+                  <ol className="mt-1">
+                    {toc.map((t) => (
+                      <li key={t.id} className="border-b border-filo last:border-b-0">
+                        <a href={`#${t.id}`} className="block py-2 text-[16px] leading-[21px] text-ink-2 hover:text-navy hover:underline">
+                          {t.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
+                <div className="colonna order-6 mt-10 lg:mt-7"><AppenaPubblicati escludi={article.slug} quanti={toc.length > 8 ? 2 : 3} /></div>
+              </div>
+              <div className="order-5 mt-10 lg:order-1 lg:mt-0">
+                <AdSlot format="mpu" id="article_mpu_sidebar" creative={EIC_BOX("article_mpu_sidebar")} />
+              </div>
+            </aside>
 
-            <div className="mt-8 min-w-0 lg:col-start-2 lg:row-start-3">
+            <div className="order-3 mt-8 min-w-0 lg:col-start-1 lg:row-start-2">
               {/* Corpo del testo: renderer blocchi con gerarchia H2/H3 pulita */}
               <div data-editorial-body><ArticleBody
                 blocks={article.body}
-                promo={related[0] ? { slug: related[0].slug, title: related[0].title } : undefined}
+                promo={related[0]}
+                aMargine={article.sponsor ? new Map() : richiami(article.body)}
               /></div>
 
               {/*
@@ -429,28 +491,32 @@ export default function ArticleView({ article }: { article: FullArticle }) {
               </aside>
             </div>
 
-            {/* ============ Colonna di servizio: segue la lettura ============ */}
-            <div className="mt-10 lg:col-start-3 lg:row-span-3 lg:row-start-1 lg:mt-0">
-              <aside aria-label="Contenuti correlati" className="space-y-7 lg:sticky lg:top-5">
-                <AdSlot format="mpu" id="article_mpu_sidebar" creative={EIC_BOX("article_mpu_sidebar")} />
-                <AppenaPubblicati escludi={article.slug} />
-              </aside>
-            </div>
           </div>
         </article>
 
         {/* Articoli correlati (slug reali risolti) */}
-        {related.length > 0 && (
+        {finali.length > 0 && (
           <section aria-labelledby="correlati" className="mt-12">
             <Linguetta id="correlati" titolo="Articoli correlati" />
-            <div className="grid gap-y-6 pt-5 md:grid-cols-3">
-              {related.map((a, i) => (
-                <div key={a.slug} className={`border-filo ${i % 3 > 0 ? "border-t pt-6 md:border-l md:border-t-0 md:pl-6 md:pt-0" : ""} ${i % 3 < 2 ? "md:pr-6" : ""}`}>
+            <div className="grid gap-x-8 gap-y-7 pt-4 md:grid-cols-3">
+              {finali.map((a) => (
+                <div key={a.slug}>
                   <ArticleCard article={a} />
                 </div>
               ))}
             </div>
           </section>
+        )}
+
+        {altriCorrelati.length > 0 && (
+          <ul aria-label="Altri articoli correlati" className="mt-7 grid gap-x-8 border-t border-filo md:grid-cols-3">
+            {altriCorrelati.map((a) => (
+              <li key={a.slug} className="border-b border-filo py-4 md:border-b-0">
+                <Occhiello article={a} data />
+                <p className="titolo mt-0.5 text-[20px] leading-[25px]"><Link href={articleUrl(a.slug)}>{a.title}</Link></p>
+              </li>
+            ))}
+          </ul>
         )}
 
         {/* Navigazione precedente/successivo — rafforza il flusso di internal linking */}

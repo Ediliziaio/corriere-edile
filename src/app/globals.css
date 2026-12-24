@@ -89,27 +89,35 @@
 @layer components {
   .pagina { @apply mx-auto w-full max-w-7xl px-4; }
 
-  /* Linguetta da fascicolo: intestazione di sezione */
-  .linguetta { @apply flex items-end justify-between gap-4 border-b-[3px] border-navy; }
-  .linguetta-titolo {
-    @apply bg-ocra font-serif font-bold text-navy-900;
-    font-size: 19px; line-height: 22px; padding: 8px 32px 7px 14px;
-    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 100%, 0 100%);
-    flex-shrink: 0; max-width: 100%;
-  }
-  .linguetta-link { @apply min-w-0 pb-1.5 text-right text-[15px] leading-5 font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
+  /* Intestazione di sezione: filo pieno e nome in grande. Il giallo resta in testata. */
+  .linguetta { @apply flex items-baseline justify-between gap-4 border-t-[3px] border-navy pt-2.5; }
+  .linguetta-titolo { @apply font-serif font-extrabold text-navy; font-size: 29px; line-height: 34px; letter-spacing: -.01em; }
+  .linguetta-link { @apply min-w-0 text-right text-[16px] leading-6 font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
+  aside .linguetta-titolo, .colonna .linguetta-titolo { font-size: 21px; line-height: 26px; letter-spacing: 0; }
+
+  /* Fascia scura: le foto dei cantieri, quasi tutte di sera, qui rendono */
+  .fascia { @apply bg-navy-900 text-white; }
+  .fascia .linguetta { @apply border-ocra; }
+  .fascia .linguetta-titolo, .fascia .linguetta-link, .fascia .titolo { @apply text-white; }
+  .fascia .occhiello { @apply text-ocra; }
+  .fascia .occhiello span + span, .fascia .occhiello time, .fascia .dati, .fascia p { @apply text-[#C3CEDD]; }
+  .fascia .occhiello { color: #F0A81C; }
 
   /* Occhiello con il nome della sezione */
-  .occhiello { @apply text-[14px] font-semibold leading-5 text-ocra-testo; }
-  .dati { @apply text-[13px] leading-5 text-ink-3; font-variant-numeric: tabular-nums; }
+  .occhiello { @apply text-[15px] font-semibold leading-[22px] text-ocra-testo; }
+  .dati { @apply text-[14px] leading-5 text-ink-3; font-variant-numeric: tabular-nums; }
   .titolo { @apply font-serif font-bold text-ink; }
   .titolo a { text-decoration-line: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   @media (hover: hover) { .titolo a:hover { text-decoration-color: #F0A81C; } }
 
   /* Registro: riga con data e titolo */
-  .registro > li { @apply grid gap-x-3 border-b border-filo py-2; grid-template-columns: 84px 1fr; }
+  .registro > li { @apply grid gap-x-3 border-b border-filo py-2; grid-template-columns: 88px 1fr; }
   .registro time { @apply dati pt-px; }
-  .registro a { @apply text-[16px] font-semibold leading-[21px] text-ink underline decoration-transparent underline-offset-[3px] hover:decoration-ocra; text-decoration-thickness: 2px; }
+  @media (max-width: 639px) {
+    .registro-breve > li { grid-template-columns: 1fr; }
+    .registro-breve time { display: none; }
+  }
+  .registro a { @apply text-[17px] font-semibold leading-[22px] text-ink underline decoration-transparent underline-offset-[3px] hover:decoration-ocra; text-decoration-thickness: 2px; }
 
   /* Domande frequenti: la risposta sta sempre nell'HTML */
   .domanda { @apply border-b border-filo; }
@@ -129,7 +137,13 @@
   /* Corpo dell'articolo */
   .corpo { @apply text-[19px] leading-[31px] text-[#1C2736]; }
   .corpo > * + * { margin-top: 20px; }
-  .corpo > h2 { @apply font-serif text-[27px] font-bold leading-[32px] text-ink; margin-top: 44px; scroll-margin-top: 20px; }
+  /* Il testo resta in una colonna da leggere; .largo usa anche il margine */
+  .corpo > :is(p, h2, h3, ul) { max-width: 730px; }
+  .corpo > h2:first-child { margin-top: 0; }
+  .corpo > p:first-child { @apply text-[21px] leading-[34px] text-ink; }
+  .richiamo { float: right; clear: right; width: 236px; margin: 8px 0 20px 32px; @apply border-t-[3px] border-ocra pt-3; }
+  .richiamo::before { content: attr(data-frase); @apply block font-serif text-[21px] font-bold leading-[28px] text-navy; }
+  .corpo > h2 { @apply font-serif text-[30px] font-bold leading-[36px] text-ink; margin-top: 48px; scroll-margin-top: 20px; }
   .corpo > h2 + * { margin-top: 12px; }
   .corpo > h3 { @apply font-serif text-[21px] font-bold leading-[27px] text-ink; margin-top: 30px; }
   .corpo > h3 + * { margin-top: 8px; }
@@ -140,6 +154,12 @@
 
   /* Tabelle come un quadro economico: fili, niente riquadro */
   .quadro { @apply overflow-x-auto border-t-[3px] border-navy; }
+  .quadro-pagina td { font-weight: 600; }
+  @media (max-width: 639px) {
+    .quadro-pagina table { font-size: 15px; line-height: 21px; }
+    .quadro-pagina tbody tr:nth-child(n+4) { display: none; }
+    .quadro-pagina :is(th, td) { padding-left: 8px; padding-right: 8px; }
+  }
   .quadro table { @apply w-full border-collapse text-[16px] leading-6; font-variant-numeric: tabular-nums; }
   .quadro caption { @apply py-2 text-left text-[14px] leading-5 text-ink-3; caption-side: bottom; }
   .quadro thead th { @apply bg-navy-50 px-3 py-2 text-left align-bottom font-bold text-ink first:pl-3; }
@@ -148,17 +168,17 @@
   .quadro tbody th { @apply font-semibold text-ink; }
 }
 
+@media (max-width: 1023px) and (min-width: 640px) {
+  .richiamo { width: 180px; margin-left: 24px; }
+}
 @media (max-width: 639px) {
   .corpo { font-size: 18px; line-height: 29px; }
-  .corpo > h2 { font-size: 24px; line-height: 29px; margin-top: 36px; }
+  .corpo > h2 { font-size: 26px; line-height: 31px; margin-top: 38px; }
+  .corpo > p:first-child { font-size: 20px; line-height: 31px; }
+  .richiamo { float: none; width: auto; margin: 28px 0; }
+  .richiamo::before { font-size: 23px; line-height: 31px; }
   .corpo > ul > li::before { top: 12px; }
-  .linguetta-titolo { font-size: 18px; padding-right: 28px; }
-}
-
-/* Telefoni molto stretti: la linguetta può andare a capo, il collegamento no */
-@media (max-width: 379px) {
-  .linguetta-titolo { flex-shrink: 1; }
-  .linguetta-link { flex-shrink: 0; }
+  .linguetta-titolo { font-size: 25px; line-height: 30px; }
 }
 
 /* La barra delle sezioni scorre di lato sul telefono, senza barra visibile */

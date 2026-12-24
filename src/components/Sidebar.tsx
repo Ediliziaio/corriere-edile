@@ -1,26 +1,29 @@
 import Link from "next/link";
 import { getLatestArticles } from "@/data/fullArticles";
 import { FIERE, isPast } from "@/lib/fiere";
-import { articleUrl, formatDateIT, Linguetta } from "@/components/ArticleCard";
+import { articleUrl, conFoto, Copertina, formatDateIT, Linguetta } from "@/components/ArticleCard";
 
 /**
  * Gli ultimi articoli pubblicati.
  * Prima si chiamava «Più Letti», ma l'elenco è sempre stato quello dei più
  * recenti: nessuna lettura viene contata. Il nome ora dice quello che è.
  */
-export function AppenaPubblicati({ escludi }: { escludi?: string }) {
-  const items = getLatestArticles(5, escludi);
+export function AppenaPubblicati({ escludi, quanti = 3 }: { escludi?: string; quanti?: number }) {
+  const items = getLatestArticles(quanti, escludi);
   return (
     <section aria-labelledby="appena-pubblicati">
       <Linguetta id="appena-pubblicati" titolo="Appena pubblicati" />
       <ul>
         {items.map((a) => (
-          <li key={a.slug} className="border-b border-filo py-2.5">
-            <time dateTime={a.published} className="dati">{formatDateIT(a.published)}</time>
-            {a.sponsor && <span className="dati"> · Contenuto sponsorizzato · {a.sponsor}</span>}
-            <p className="titolo mt-0.5 text-[17px] leading-[22px]">
-              <Link href={articleUrl(a.slug)}>{a.title}</Link>
-            </p>
+          <li key={a.slug} className={`border-b border-filo py-3 last:border-b-0 ${conFoto(a) ? "grid grid-cols-[88px_minmax(0,1fr)] gap-x-3" : ""}`}>
+            <Copertina article={a} larghezza={176} formato="aspect-square" className="mt-1 self-start" />
+            <div>
+              <time dateTime={a.published} className="dati">{formatDateIT(a.published)}</time>
+              {a.sponsor && <span className="dati"> · Contenuto sponsorizzato · {a.sponsor}</span>}
+              <p className="titolo mt-0.5 text-[17px] leading-[22px]">
+                <Link href={articleUrl(a.slug)}>{a.title}</Link>
+              </p>
+            </div>
           </li>
         ))}
       </ul>

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
+import ArticleCard, {
+  Breve,
   Copertina,
   Linguetta,
   Occhiello,
@@ -9,6 +10,7 @@ import {
   Registro,
   articleUrl,
   conFoto,
+  conFotoLarga,
 } from "@/components/ArticleCard";
 import { SITE, jsonLd, absUrl } from "@/lib/site";
 import { getArticlesByCategory } from "@/data/fullArticles";
@@ -73,11 +75,13 @@ export default async function CategoryPage({
   const articles = getArticlesByCategory(category.name);
   const readingPath = CATEGORY_READING_PATHS[category.slug];
 
-  // Apertura, cinque di fianco, quelli con la foto in righe (a coppie) e gli altri nel registro
+  // Apertura a tutta pagina, tre schede con foto, i recenti senza foto in breve,
+  // poi le righe con foto (a coppie) e il registro per tutti gli altri
   const [apertura, ...seguenti] = articles;
-  const fianco = seguenti.slice(0, apertura && conFoto(apertura) ? 5 : 3);
-  const resto = seguenti.slice(fianco.length);
-  const fotografati = resto.filter(conFoto);
+  const schede = seguenti.filter(conFoto).slice(0, 3);
+  const brevi = seguenti.slice(0, 8).filter((a) => !conFoto(a)).slice(0, apertura && conFoto(apertura) ? 4 : 3);
+  const resto = seguenti.filter((a) => !schede.includes(a) && !brevi.includes(a));
+  const fotografati = resto.filter(conFoto).slice(0, 8);
   const righe =
     fotografati.length >= 2 ? fotografati.slice(0, fotografati.length - (fotografati.length % 2)) : [];
   const registro = resto.filter((a) => !righe.includes(a));
@@ -144,32 +148,47 @@ export default async function CategoryPage({
 
       {apertura ? (
         <section aria-label={`Articoli della sezione ${category.name}`} className="pagina pt-5">
-          <div className="grid gap-y-6 lg:grid-cols-12 lg:gap-y-0">
-            <article className={fianco.length ? "lg:col-span-7 lg:pr-6" : "lg:col-span-8"}>
-              {conFoto(apertura) && <Copertina article={apertura} larghezza={1200} priority className="mb-4" />}
-              <Occhiello article={apertura} data sezione={false} />
-              <h2 className="titolo mt-1 text-[29px] leading-[33px] sm:text-[38px] sm:leading-[42px]">
-                <Link href={articleUrl(apertura.slug)}>{apertura.title}</Link>
-              </h2>
-              <p className="mt-3 text-[18px] leading-[27px] text-ink-2">{apertura.excerpt}</p>
+          {conFoto(apertura) ? (
+            <article className={`grid gap-x-9 gap-y-4 lg:items-center ${conFotoLarga(apertura) ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" : "lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"}`}>
+              <Copertina article={apertura} larghezza={1200} formato={conFotoLarga(apertura) ? "aspect-[3/2]" : "aspect-[4/3] lg:aspect-[6/5]"} priority />
+              <div>
+                <Occhiello article={apertura} data sezione={false} />
+                <h2 className="titolo mt-1 text-[30px] leading-[34px] sm:text-[42px] sm:leading-[47px]">
+                  <Link href={articleUrl(apertura.slug)}>{apertura.title}</Link>
+                </h2>
+                <p className="mt-3 text-[19px] leading-[29px] text-ink-2">{apertura.excerpt}</p>
+              </div>
             </article>
-            {fianco.length > 0 && (
-              <div className="border-t border-filo lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-6">
-                {fianco.map((a, i) => (
-                  <article key={a.slug} className={`border-filo py-3.5 ${i > 0 ? "border-t" : "lg:pt-0"} ${conFoto(a) ? "grid grid-cols-[minmax(0,1fr)_112px] gap-x-4 sm:grid-cols-[minmax(0,1fr)_160px]" : ""}`}>
-                    <div>
-                      <Occhiello article={a} data sezione={false} />
-                      <h2 className="titolo mt-0.5 text-[19px] leading-[24px] sm:text-[20px] sm:leading-[25px]">
-                        <Link href={articleUrl(a.slug)}>{a.title}</Link>
-                      </h2>
-                      {!conFoto(a) && <p className="mt-1 text-[16px] leading-[23px] text-ink-2">{a.excerpt}</p>}
-                    </div>
-                    {conFoto(a) && <Copertina article={a} larghezza={320} className="mt-1" />}
-                  </article>
+          ) : (
+            <div className={brevi.length > 1 ? "grid gap-x-10 gap-y-6 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" : ""}>
+              <article className={`bg-ocra-carta px-5 py-6 sm:px-8 sm:py-8 ${brevi.length > 1 ? "flex flex-col justify-center" : "gap-x-12 lg:grid lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end"}`}>
+                <div>
+                <Occhiello article={apertura} data sezione={false} />
+                <h2 className="titolo mt-1 text-[30px] leading-[34px] sm:text-[46px] sm:leading-[51px]">
+                  <Link href={articleUrl(apertura.slug)}>{apertura.title}</Link>
+                </h2>
+                </div>
+                <p className="mt-4 text-[19px] leading-[29px] text-ink-2">{apertura.excerpt}</p>
+              </article>
+              <div className={brevi.length > 1 ? "" : "mt-6 empty:hidden"}>
+                {brevi.map((a, i) => (
+                  <div key={a.slug} className={`border-t border-filo ${i > 0 ? "mt-4 pt-4" : "pt-4 lg:border-t-0 lg:pt-0"}`}><Breve article={a} livello="h2" sommario /></div>
                 ))}
               </div>
-            )}
-          </div>
+            </div>
+          )}
+          {schede.length > 0 && (
+            <div className="mt-8 grid gap-x-8 gap-y-7 border-t border-filo pt-6 md:grid-cols-3">
+              {schede.map((a) => <ArticleCard key={a.slug} article={a} livello="h2" sezione={false} />)}
+            </div>
+          )}
+          {conFoto(apertura) && brevi.length > 0 && (
+            <div className="mt-6 grid gap-x-8 border-filo sm:grid-cols-2 lg:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] lg:border-t">
+              {brevi.map((a) => (
+                <div key={a.slug} className="border-t border-filo py-4 lg:border-t-0 lg:pb-0"><Breve article={a} livello="h2" /></div>
+              ))}
+            </div>
+          )}
         </section>
       ) : (
         <p className="pagina py-10 text-[17px] text-ink-2">
