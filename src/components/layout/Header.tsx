@@ -65,25 +65,25 @@ export default function Header({
   return (
     <header className="w-full bg-white">
       {/* Testata: simbolo e nome a sinistra, data e ricerca a destra */}
-      <div className="pagina flex items-center justify-between gap-6 py-2.5 md:py-5">
+      <div className="pagina flex items-center justify-between gap-6 py-2 md:py-2.5">
         <Link
           href="/"
           aria-label="Corriere Edile — Torna alla homepage"
-          className="flex min-w-0 items-center gap-2.5 md:gap-4"
+          className="flex min-w-0 items-center gap-2.5 md:gap-3"
         >
-          <Marchio className="h-10 w-auto shrink-0 md:h-[72px]" />
+          <Marchio className="h-9 w-auto shrink-0 md:h-[48px]" />
           <span className="min-w-0">
-            <span className="block whitespace-nowrap font-serif text-[27px] font-extrabold leading-none tracking-[-0.01em] text-navy md:text-[52px] lg:text-[60px]">
+            <span className="block whitespace-nowrap font-serif text-[25px] font-extrabold leading-none tracking-[-0.01em] text-navy md:text-[34px] lg:text-[38px]">
               Corriere Edile
             </span>
-            <span className="mt-1 block truncate text-[12.5px] leading-4 text-ink-2 md:mt-1.5 md:text-[17px] md:leading-5">
+            <span className="mt-1 block truncate text-[12.5px] leading-4 text-ink-2 md:mt-1 md:text-[14.5px] md:leading-[18px]">
               Imprese, appalti e codice dei contratti
             </span>
           </span>
         </Link>
 
         <div className="hidden w-[330px] shrink-0 md:block">
-          <div className="mb-2 flex items-baseline justify-between gap-4 text-[14px] leading-5 text-ink-2">
+          <div className="mb-1 flex items-baseline justify-between gap-4 text-[14px] leading-5 text-ink-2">
             <p className="first-letter:uppercase" suppressHydrationWarning>
               <span className="sr-only">Data di oggi: </span>
               {today}
@@ -102,12 +102,12 @@ export default function Header({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Cerca notizie, bonus, norme"
-              className="h-10 min-w-0 flex-1 border border-r-0 border-filo-2 bg-white px-3 text-[15px] text-ink outline-none placeholder:text-ink-3 focus:border-navy"
+              className="h-9 min-w-0 flex-1 border border-r-0 border-filo-2 bg-white px-3 text-[15px] text-ink outline-none placeholder:text-ink-3 focus:border-navy"
             />
             <button
               type="submit"
               aria-label="Avvia ricerca"
-              className="flex h-10 w-11 shrink-0 items-center justify-center bg-navy text-white transition-colors hover:bg-navy-900"
+              className="flex h-9 w-11 shrink-0 items-center justify-center bg-navy text-white transition-colors hover:bg-navy-900"
             >
               <Search className="h-[18px] w-[18px]" strokeWidth={2} />
             </button>
@@ -178,7 +178,7 @@ export default function Header({
                 <Link
                   href={categoryUrl(c)}
                   aria-current={attiva ? "page" : undefined}
-                  className={`block whitespace-nowrap border-b-[3px] pb-2 pt-[11px] text-[16px] font-semibold leading-5 transition-colors md:text-[17px] ${
+                  className={`block whitespace-nowrap border-b-[3px] pb-2 pt-[11px] text-[16px] font-semibold leading-5 transition-colors md:pb-1.5 md:pt-[9px] ${
                     attiva ? "border-ocra text-navy" : "border-transparent text-ink hover:border-ocra"
                   }`}
                 >
@@ -191,8 +191,8 @@ export default function Header({
       </nav>
 
       {/* Riga di servizio: ultimo articolo (fuori dalla home, dove è già in apertura) e strumenti */}
-      <div className={`border-b border-filo ${isHome ? "hidden md:block" : ""}`}>
-        <div className="pagina flex items-center justify-between gap-6 py-1.5 text-[14px] leading-5">
+      <div className={`border-b border-filo ${isHome ? "hidden lg:block" : ""}`}>
+        <div className="pagina flex items-center justify-between gap-6 py-1 text-[14px] leading-5">
           {isHome ? (
             <p className="text-ink-2">Gare, subappalti, codice dei contratti e mercato, per chi lavora nelle imprese</p>
           ) : (
