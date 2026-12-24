@@ -96,12 +96,8 @@
   aside .linguetta-titolo, .colonna .linguetta-titolo { font-size: 21px; line-height: 26px; letter-spacing: 0; }
 
   /* Fascia scura: le foto dei cantieri, quasi tutte di sera, qui rendono */
-  .fascia { @apply bg-navy-900 text-white; }
-  .fascia .linguetta { @apply border-ocra; }
-  .fascia .linguetta-titolo, .fascia .linguetta-link, .fascia .titolo { @apply text-white; }
-  .fascia .occhiello { @apply text-ocra; }
-  .fascia .occhiello span + span, .fascia .occhiello time, .fascia .dati, .fascia p { @apply text-[#C3CEDD]; }
-  .fascia .occhiello { color: #F0A81C; }
+  /* Fascia grigio acciaio: le foto di cantiere, spesso notturne, devono staccare dal fondo */
+  .fascia { background: #E4EAF2; }
 
   /* Occhiello con il nome della sezione */
   .occhiello { @apply text-[15px] font-semibold leading-[22px] text-ocra-testo; }
@@ -155,17 +151,23 @@
   /* Tabelle come un quadro economico: fili, niente riquadro */
   .quadro { @apply overflow-x-auto border-t-[3px] border-navy; }
   .quadro-pagina td { font-weight: 600; }
-  @media (max-width: 639px) {
-    .quadro-pagina table { font-size: 15px; line-height: 21px; }
-    .quadro-pagina tbody tr:nth-child(n+4) { display: none; }
-    .quadro-pagina :is(th, td) { padding-left: 8px; padding-right: 8px; }
-  }
   .quadro table { @apply w-full border-collapse text-[16px] leading-6; font-variant-numeric: tabular-nums; }
   .quadro caption { @apply py-2 text-left text-[14px] leading-5 text-ink-3; caption-side: bottom; }
   .quadro thead th { @apply bg-navy-50 px-3 py-2 text-left align-bottom font-bold text-ink first:pl-3; }
   .quadro tbody tr { @apply border-b border-filo; }
   .quadro tbody th, .quadro tbody td { @apply px-3 py-2.5 text-left align-top; }
   .quadro tbody th { @apply font-semibold text-ink; }
+  @media (max-width: 639px) {
+    /* Tre colonne non ci stanno: la voce sopra, i valori sotto, ognuno col nome della sua colonna */
+    .quadro-pagina thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .quadro-pagina :is(table, tbody) { display: block; }
+    .quadro-pagina caption { display: block; }
+    .quadro-pagina tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; padding: 12px 14px 13px; }
+    .quadro-pagina tbody tr:nth-child(n+5) { display: none; }
+    .quadro-pagina tbody th { grid-column: 1 / -1; padding: 0; font-size: 17px; line-height: 22px; font-weight: 700; }
+    .quadro-pagina tbody td { padding: 0; font-size: 16px; line-height: 21px; }
+    .quadro-pagina tbody td::before { content: attr(data-voce); display: block; font-size: 14px; line-height: 19px; font-weight: 400; color: #55606F; }
+  }
 }
 
 @media (max-width: 1023px) and (min-width: 640px) {

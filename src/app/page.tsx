@@ -7,7 +7,6 @@ import {
   Copertina,
   Linguetta,
   Occhiello,
-  Registro,
   RigaArticolo,
   articleUrl,
   conFoto,
@@ -91,7 +90,7 @@ export default function Home() {
   /*
     Ogni articolo compare UNA volta. L'apertura e le sezioni si riempiono da sole: il più
     recente apre, ogni sezione prende i suoi e sceglie il pezzo forte fra quelli con la foto.
-    Chi non trova posto finisce nel registro in fondo, quindi resta sempre raggiungibile.
+    Chi non trova posto (i più vecchi) sta nella pagina della sua sezione e nell'archivio, linkati in fondo.
     I contenuti a pagamento stanno insieme, dichiarati, e non occupano i posti delle notizie.
   */
   const usati = new Set<string>();
@@ -153,10 +152,7 @@ export default function Home() {
 
   const sponsorizzati = prendi(ALL_ARTICLES, 6, (a) => Boolean(a.sponsor) && conFoto(a));
 
-  const registro = CATEGORIES.map((c) => ({
-    sezione: c,
-    articoli: getArticlesByCategory(c).filter((a) => !usati.has(a.slug)),
-  })).filter((g) => g.articoli.length > 0);
+  const conteggi = CATEGORIES.map((c) => ({ sezione: c, quanti: getArticlesByCategory(c).length })).filter((g) => g.quanti > 0);
 
   return (
     <>
@@ -269,7 +265,7 @@ export default function Home() {
                       <thead><tr>{quadro.head.map((h, i) => <th key={i} scope="col">{h}</th>)}</tr></thead>
                       <tbody>
                         {quadro.rows.slice(0, 5).map((r, i) => (
-                          <tr key={i}>{r.map((c, j) => j === 0 ? <th key={j} scope="row">{renderRichText(c)}</th> : <td key={j}>{renderRichText(c)}</td>)}</tr>
+                          <tr key={i}>{r.map((c, j) => j === 0 ? <th key={j} scope="row">{renderRichText(c)}</th> : <td key={j} data-voce={quadro.head[j]}>{renderRichText(c)}</td>)}</tr>
                         ))}
                       </tbody>
                     </table>
@@ -298,7 +294,7 @@ export default function Home() {
         </section>
       )}
 
-      {/* ============ Cantieri e Mercato: fascia scura, foto in piedi ============ */}
+      {/* ============ Cantieri e Mercato: fascia grigio acciaio, le foto notturne staccano dal fondo ============ */}
       <section aria-label="Cantieri e Mercato" className="fascia pb-10 pt-8">
         <div className="pagina grid gap-x-10 gap-y-10 lg:grid-cols-2">
           {[
@@ -323,7 +319,7 @@ export default function Home() {
               )}
               <div className="mt-6">
                 {medi.map((a) => (
-                  <article key={a.slug} className="grid grid-cols-[116px_minmax(0,1fr)] gap-x-4 border-t border-white/20 py-4">
+                  <article key={a.slug} className="grid grid-cols-[116px_minmax(0,1fr)] gap-x-4 border-t border-filo-2 py-4">
                     <Copertina article={a} formato="aspect-[4/3]" className="mt-1 self-start" />
                     <div>
                       <Occhiello article={a} data sezione={false} />
@@ -332,7 +328,7 @@ export default function Home() {
                   </article>
                 ))}
                 {brevi.map((a) => (
-                  <div key={a.slug} className="border-t border-white/20 py-4"><Breve article={a} /></div>
+                  <div key={a.slug} className="border-t border-filo-2 py-4 last:pb-0"><Breve article={a} /></div>
                 ))}
               </div>
             </section>
@@ -340,31 +336,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============ Prodotti e Progetti: vetrina di quattro foto in piedi ============ */}
-      <section aria-labelledby="vetrina" className="pagina mt-10">
-        <Linguetta id="vetrina" titolo="Prodotti, materiali e progetti">
-          <p className="hidden gap-5 sm:flex">
-            <Link href={categoryUrl("Prodotti & Materiali")} className="linguetta-link">Prodotti &amp; Materiali</Link>
-            <Link href={categoryUrl("Progetti")} className="linguetta-link">Progetti</Link>
-          </p>
-        </Linguetta>
-        <div className="grid grid-cols-2 gap-x-4 gap-y-6 pt-4 sm:gap-x-6 lg:grid-cols-4">
-          {vetrina.map((a) => (
-            <article key={a.slug}>
-              <Copertina article={a} formato="aspect-[4/5]" className="mb-3" />
-              <Occhiello article={a} />
-              <h3 className="titolo mt-0.5 text-[18px] leading-[23px] sm:text-[21px] sm:leading-[26px]"><Link href={articleUrl(a.slug)}>{a.title}</Link></h3>
-            </article>
-          ))}
-        </div>
-        <div className="mt-6 grid gap-x-8 border-filo sm:grid-cols-2 lg:grid-cols-4 lg:border-t">
-          {vetrinaBrevi.map((a) => (
-            <div key={a.slug} className="border-t border-filo py-4 lg:border-t-0 lg:pb-0"><Breve article={a} /></div>
-          ))}
-        </div>
-      </section>
-
-      {/* ============ Attualità, fiere e redazione ============ */}
+      {/* ============ Attualità e fiere ============ */}
       <section aria-labelledby="attualita" className="pagina mt-10">
         <div className="grid gap-x-10 gap-y-9 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div>
@@ -393,10 +365,32 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <aside aria-label="Fiere e redazione" className="grid content-start gap-8 sm:grid-cols-2 lg:grid-cols-1">
-            <ProssimeFiere />
-            <NewsletterBox />
-          </aside>
+          {/* Mezza pagina 300×600 solo nella colonna del computer: sul telefono riempiva lo schermo */}
+          <AdSlot format="halfpage" id="home_halfpage_sidebar" className="hidden lg:block" creative={EIC_HALFPAGE("home_halfpage_sidebar")} />
+        </div>
+      </section>
+
+      {/* ============ Prodotti e Progetti: vetrina di quattro foto in piedi ============ */}
+      <section aria-labelledby="vetrina" className="pagina mt-10">
+        <Linguetta id="vetrina" titolo="Prodotti, materiali e progetti">
+          <p className="hidden gap-5 sm:flex">
+            <Link href={categoryUrl("Prodotti & Materiali")} className="linguetta-link">Prodotti &amp; Materiali</Link>
+            <Link href={categoryUrl("Progetti")} className="linguetta-link">Progetti</Link>
+          </p>
+        </Linguetta>
+        <div className="grid grid-cols-2 gap-x-4 gap-y-6 pt-4 sm:gap-x-6 lg:grid-cols-4">
+          {vetrina.map((a) => (
+            <article key={a.slug}>
+              <Copertina article={a} formato="aspect-[4/5]" className="mb-3" />
+              <Occhiello article={a} />
+              <h3 className="titolo mt-0.5 text-[18px] leading-[23px] sm:text-[21px] sm:leading-[26px]"><Link href={articleUrl(a.slug)}>{a.title}</Link></h3>
+            </article>
+          ))}
+        </div>
+        <div className="mt-6 grid gap-x-8 border-filo sm:grid-cols-2 lg:grid-cols-4 lg:border-t">
+          {vetrinaBrevi.map((a) => (
+            <div key={a.slug} className="border-t border-filo py-4 lg:border-t-0 lg:pb-0"><Breve article={a} /></div>
+          ))}
         </div>
       </section>
 
@@ -418,36 +412,27 @@ export default function Home() {
         </section>
       )}
 
-      {/* ============ Registro: tutti gli altri articoli, per sezione e data ============ */}
-      <section aria-labelledby="registro" className="pagina mt-10">
-        <Linguetta id="registro" titolo="Gli altri articoli">
-          <Link href="/archivio" className="linguetta-link">Archivio<span className="hidden sm:inline"> completo: {latest.length} articoli</span></Link>
-        </Linguetta>
-        <div className="grid gap-x-10 pt-1 lg:grid-cols-[minmax(0,1fr)_300px]">
-          <div className="gap-x-10 md:columns-2">
-            {registro.map((g) => (
-              <section key={g.sezione} aria-label={g.sezione} className="pt-4">
-                <h3 className="break-after-avoid font-serif text-[20px] font-bold leading-6 text-navy">
-                  <Link href={categoryUrl(g.sezione)} className="hover:underline">{g.sezione}</Link>
-                </h3>
-                <Registro articles={g.articoli} livello="h4" breve />
-              </section>
+      {/* ============ In fondo: domande, fiere, redazione e la strada per tutti gli altri articoli ============ */}
+      <section className="pagina mt-10 grid gap-x-10 gap-y-9 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)]">
+        <section aria-labelledby="faq-home">
+          <Linguetta id="faq-home" titolo="Domande frequenti sul mondo dell'edilizia" />
+          <div className="pt-1">
+            {HOME_FAQS.map((f, i) => (
+              <FaqItem key={i} q={f.q} a={f.a} />
             ))}
           </div>
-          {/* Mezza pagina 300×600 solo nella colonna del computer: sul telefono riempiva lo schermo */}
-          <AdSlot format="halfpage" id="home_halfpage_sidebar" className="hidden pt-4 lg:block" creative={EIC_HALFPAGE("home_halfpage_sidebar")} />
-        </div>
+        </section>
+        <ProssimeFiere />
+        <NewsletterBox />
       </section>
-
-      {/* ============ FAQ homepage ============ */}
-      <section aria-labelledby="faq-home" className="pagina mt-10">
-        <Linguetta id="faq-home" titolo="Domande frequenti sul mondo dell'edilizia" />
-        <div className="gap-x-10 pt-1 md:columns-2">
-          {HOME_FAQS.map((f, i) => (
-            <div key={i} className="break-inside-avoid"><FaqItem q={f.q} a={f.a} /></div>
+      <nav aria-label="Tutti gli articoli" className="pagina mt-8">
+        <p className="flex flex-wrap items-baseline gap-x-6 gap-y-1 border-y border-filo py-3 text-[16px] leading-7">
+          <Link href="/archivio" className="linguetta-link">Archivio completo: {latest.length} articoli</Link>
+          {conteggi.map((g) => (
+            <Link key={g.sezione} href={categoryUrl(g.sezione)} className="hover:underline">{g.sezione} <span className="text-ink-3">{g.quanti}</span></Link>
           ))}
-        </div>
-      </section>
+        </p>
+      </nav>
 
       {/* AD: leaderboard prima del footer */}
       <AdSlot
