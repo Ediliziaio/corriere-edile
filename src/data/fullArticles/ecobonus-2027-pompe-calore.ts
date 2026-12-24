@@ -16,11 +16,11 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       "tetto 96000 euro ecobonus",
     ],
     subtitle:
-      "Aggiornamento 23 dicembre 2026: il testo approvato dalla Camera in prima lettura comprende la modifica sulle pompe di calore e sulla geotermia. Non è ancora una nuova legge vigente.",
+      "Aggiornamento 24 dicembre 2026: il dossier del Senato sul disegno di legge A.S. 2132 conferma la modifica approvata dalla Camera sulle pompe di calore e sulla geotermia. Non è ancora una nuova legge vigente.",
     excerpt:
       "L'emendamento 4.67, presentato il 15 dicembre, scrive in modo espresso pompe di calore e geotermia nell'ecobonus 2027. Aliquote, tetto di spesa e il parallelo sui beni vincolati.",
     published: "2026-12-18T18:20:00+01:00",
-    updated: "2026-12-23T07:00:00+01:00",
+    updated: "2026-12-24T07:06:00+01:00",
     readingTime: 24,
     author: {
       name: "Redazione Corriere Edile",
@@ -33,7 +33,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     imageCaption:
       "Grafica originale della testata. L'emendamento 4.67 è una proposta del Governo alla Camera, non una norma pubblicata in Gazzetta Ufficiale.",
     summary: [
-      "Il 15 dicembre 2026 il Governo ha presentato l'emendamento 4.67. Il 22 dicembre la Camera ha approvato il disegno di legge di bilancio in prima lettura; non è ancora una nuova legge vigente.",
+      "Il 15 dicembre 2026 il Governo ha presentato l'emendamento 4.67. Il 22 dicembre la Camera ha approvato il disegno di legge di bilancio in prima lettura; il dossier parlamentare del 23 dicembre lo esamina come A.S. 2132. Non è ancora una nuova legge vigente.",
       "La proposta antepone, nella lettera c) dell'articolo 360-ter, le spese per sostituire l'impianto di climatizzazione invernale con pompe di calore ad alta efficienza e con impianti geotermici a bassa entalpia.",
       "Le aliquote restano quelle del disegno di legge: 36%, oppure 50% se paga il proprietario o il titolare di un diritto reale sull'abitazione principale. Il tetto è di spesa, 96.000 euro per unità.",
       "A legislazione vigente, per il 2027, l'Agenzia indica ancora il 36% e il 30%. Il vademecum ENEA aggiornato al 23 settembre 2026 indica una detrazione massima di 30.000 euro.",
@@ -42,7 +42,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     body: [
       {
         type: "p",
-        text: "Aggiornamento del 23 dicembre 2026. La [seduta 766 della Camera del 22 dicembre](https://webtv.camera.it/evento/33281) ha concluso la prima lettura del disegno di legge di bilancio C. 3174-bis-A/R. Nel [dossier parlamentare ID0016d del 20 dicembre](https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm), la modifica derivata dall'emendamento 4.67 è riportata all'articolo 1, comma 19, lettera b): la futura lettera c) del comma 2 dell'articolo 360-ter include anche le sostituzioni con pompe di calore ad alta efficienza e con geotermia a bassa entalpia. L'approvazione della Camera non conclude l'iter parlamentare. Le aliquote e i limiti descritti per il nuovo regime restano condizionati all'approvazione definitiva, alla pubblicazione e alla decorrenza della legge. La ricostruzione che segue documenta la proposta originaria del 15 dicembre e il dossier del 18 dicembre.",
+        text: "Aggiornamento del 24 dicembre 2026. La [seduta 766 della Camera del 22 dicembre](https://webtv.camera.it/evento/33281) ha concluso la prima lettura del disegno di legge di bilancio C. 3174-bis-A/R. Nel [dossier parlamentare ID0016d del 20 dicembre](https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm), la modifica derivata dall'emendamento 4.67 è riportata all'articolo 1, comma 19, lettera b): la futura lettera c) del comma 2 dell'articolo 360-ter include anche le sostituzioni con pompe di calore ad alta efficienza e con geotermia a bassa entalpia. Il [dossier parlamentare A.S. 2132 del 23 dicembre](https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf) conferma la presenza della disposizione nel testo all'esame del Senato. L'approvazione della Camera non conclude l'iter parlamentare. Le aliquote e i limiti descritti per il nuovo regime restano condizionati all'approvazione definitiva, alla pubblicazione e alla decorrenza della legge. La ricostruzione che segue documenta la proposta originaria del 15 dicembre e il dossier del 18 dicembre.",
       },
       {
         type: "p",
@@ -325,7 +325,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     faqs: [
       {
         q: "L'emendamento 4.67 sulle pompe di calore è già in vigore?",
-        a: "No. Il Servizio Bilancio dello Stato, nel dossier n. 567 del 18 dicembre 2026, scrive che il Governo lo ha presentato nella seduta del 15 dicembre, riferito al disegno di legge di bilancio A.C. 3174-bis. Il testo è nell'allegato della V Commissione del 16 dicembre. La Camera ha approvato il disegno di legge in prima lettura il 22 dicembre 2026; non è una nuova legge vigente e il testo può ancora cambiare.",
+        a: "No. Il Servizio Bilancio dello Stato, nel dossier n. 567 del 18 dicembre 2026, scrive che il Governo lo ha presentato nella seduta del 15 dicembre, riferito al disegno di legge di bilancio A.C. 3174-bis. Il testo è nell'allegato della V Commissione del 16 dicembre. La Camera ha approvato il disegno di legge in prima lettura il 22 dicembre 2026; il dossier parlamentare del 23 dicembre è riferito all'A.S. 2132. Non è una nuova legge vigente e il testo può ancora cambiare.",
       },
       {
         q: "Quale aliquota si applicherebbe a una pompa di calore pagata nel 2027?",
