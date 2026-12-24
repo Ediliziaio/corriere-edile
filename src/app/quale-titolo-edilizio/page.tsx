@@ -140,7 +140,7 @@ export default function QualeTitoloEdilizio() {
       />
 
       <div className="mx-auto max-w-3xl px-4 py-10">
-        <nav aria-label="Percorso di navigazione" className="mb-6 flex items-center gap-1 text-xs text-navy-600">
+        <nav aria-label="Percorso di navigazione" className="dati mb-6 flex items-center gap-1.5">
           <Link href="/" className="hover:underline">
             Home
           </Link>

@@ -133,7 +133,7 @@ export default function TitoloEdilizioTool() {
     <section className="rounded-xl border border-navy-200 bg-navy-50/40 p-5 sm:p-6">
       {!e ? (
         <>
-          <p className="text-xs font-semibold uppercase tracking-wider text-navy-600">
+          <p className="occhiello">
             Domanda {passo + 1} di {DOMANDE.length}
           </p>
           <h2 className="mt-2 font-serif text-xl font-bold text-navy-900 sm:text-2xl">
@@ -167,7 +167,7 @@ export default function TitoloEdilizioTool() {
         </>
       ) : (
         <div aria-live="polite">
-          <p className="text-xs font-semibold uppercase tracking-wider text-navy-600">
+          <p className="occhiello">
             Titolo richiesto
           </p>
           <h2 className="mt-2 font-serif text-2xl font-bold text-navy-900">{e.titolo}</h2>

@@ -97,7 +97,7 @@
     clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 100%, 0 100%);
     flex-shrink: 0; max-width: 100%;
   }
-  .linguetta-link { @apply shrink-0 pb-1.5 text-[15px] font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
+  .linguetta-link { @apply min-w-0 pb-1.5 text-right text-[15px] leading-5 font-semibold text-navy underline decoration-transparent underline-offset-4 hover:decoration-ocra; text-decoration-thickness: 2px; }
 
   /* Occhiello con il nome della sezione */
   .occhiello { @apply text-[14px] font-semibold leading-5 text-ocra-testo; }
@@ -153,6 +153,12 @@
   .corpo > h2 { font-size: 24px; line-height: 29px; margin-top: 36px; }
   .corpo > ul > li::before { top: 12px; }
   .linguetta-titolo { font-size: 18px; padding-right: 28px; }
+}
+
+/* Telefoni molto stretti: la linguetta può andare a capo, il collegamento no */
+@media (max-width: 379px) {
+  .linguetta-titolo { flex-shrink: 1; }
+  .linguetta-link { flex-shrink: 0; }
 }
 
 /* La barra delle sezioni scorre di lato sul telefono, senza barra visibile */

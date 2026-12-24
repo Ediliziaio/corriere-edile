@@ -19,7 +19,7 @@ export default function LegalPage({
   return (
       <div className="mx-auto max-w-3xl px-4 py-8">
         <nav aria-label="Breadcrumb" className="mb-4">
-          <ol className="flex flex-wrap items-center gap-1 text-xs text-muted-foreground">
+          <ol className="dati flex flex-wrap items-center gap-1.5">
             <li>
               <Link href="/" className="hover:text-navy hover:underline">Home</Link>
             </li>

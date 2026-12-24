@@ -58,7 +58,7 @@ export default function CookiePolicy() {
             <div key={cat.category} className="overflow-hidden rounded-lg border border-border">
               <div className="bg-navy px-4 py-2.5">
                 <h3 className="text-sm font-bold text-white">{cat.category}</h3>
-                <p className="mt-0.5 text-xs text-navy-100">{cat.purpose}</p>
+                <p className="mt-0.5 text-[14px] leading-5 text-navy-100">{cat.purpose}</p>
               </div>
               <table className="w-full text-sm">
                 <thead>
