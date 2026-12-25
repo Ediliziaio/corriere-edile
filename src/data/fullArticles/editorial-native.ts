@@ -879,6 +879,19 @@ export const editorialNative: FullArticle[] = [
       },
       {
         "type": "h2",
+        "id": "esempio-revisioni-porta",
+        "text": "Due revisioni della stessa porta prima del sopralluogo"
+      },
+      {
+        "type": "p",
+        "text": "Nella pianta A03 revisione 2 la porta P4 apre sul corridoio. Nella revisione 3 apre verso la camera. Il preventivo del falegname cita solo A03. Prima di ordinare, chiedi quale revisione è stata usata per il prezzo e quale descrive il lavoro da eseguire. Una data più recente può riferirsi a una proposta ancora da approvare."
+      },
+      {
+        "type": "p",
+        "text": "Nel verbale annota il codice P4, le due revisioni, il verso da confermare e chi aggiornerà l’abaco delle porte. Alla risposta collega il disegno confermato e la riga del preventivo interessata. Chi riceve il verbale può così controllare anche la posizione dell’interruttore senza ricostruire la conversazione."
+      },
+      {
+        "type": "h2",
         "id": "cominciare-dal-cartiglio-e-dall-identita-del-documento",
         "text": "Cominciare dal cartiglio e dall'identità del documento"
       },
