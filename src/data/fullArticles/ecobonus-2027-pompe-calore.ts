@@ -16,11 +16,11 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       "tetto 96000 euro ecobonus",
     ],
     subtitle:
-      "Aggiornamento 24 dicembre 2026: il dossier del Senato sul disegno di legge A.S. 2132 conferma la modifica approvata dalla Camera sulle pompe di calore e sulla geotermia. Non è ancora una nuova legge vigente.",
+      "Aggiornamento 24 dicembre 2026: il dossier del Senato sul disegno di legge A.S. 2132 conferma la modifica approvata dalla Camera sulle pompe di calore e sulla geotermia. Non è ancora una nuova legge vigente. Aggiornamento ENEA del 28 dicembre: testo generato con IA.",
     excerpt:
       "L'emendamento 4.67, presentato il 15 dicembre, scrive in modo espresso pompe di calore e geotermia nell'ecobonus 2027. Aliquote, tetto di spesa e il parallelo sui beni vincolati.",
     published: "2026-12-18T18:20:00+01:00",
-    updated: "2026-12-24T07:06:00+01:00",
+    updated: "2026-12-28T07:09:39+01:00",
     readingTime: 24,
     author: {
       name: "Redazione Corriere Edile",
@@ -226,12 +226,16 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       {
         type: "list",
         items: [
-          "Scheda descrittiva all'ENEA entro 90 giorni dalla fine dei lavori o dal collaudo, solo tramite il portale bonusfiscali.enea.it, nella sezione Ecobonus dell'anno di conclusione. La ricevuta con il codice CPID va conservata.",
+          "Scheda descrittiva all'ENEA: termine ordinario di 90 giorni dalla fine dei lavori, tramite bonusfiscali.enea.it nella sezione Ecobonus dell'anno di conclusione; dal 1° gennaio 2027 occorre distinguere i casi previsti dall'avviso riportato qui sotto. Conservare scheda trasmessa e ricevuta con codice CPID.",
           "Asseverazione di un tecnico abilitato, ai sensi dell'articolo 8 del decreto 6 agosto 2020, sulla rispondenza ai requisiti e sulla congruità delle spese, con computo metrico. Sotto i 100 kW di potenza nominale al focolare la parte sui requisiti può essere sostituita da una dichiarazione del fornitore, nei casi che il vademecum elenca.",
           "Schede tecniche della macchina, dichiarazione di conformità ai sensi del decreto ministeriale 37/2008 e libretto di impianto.",
           "Per chi non è titolare di reddito d'impresa, bonifico bancario o postale con causale, estremi della norma, codice fiscale di chi beneficia della detrazione e dati di fattura e beneficiario. I titolari di reddito d'impresa sono esonerati da quel bonifico e provano la spesa con altra documentazione idonea.",
           "In condominio: delibera, tabella millesimale e attestazione dell'amministratore sulla somma pagata dal condomino. Se paga il detentore: consenso del proprietario.",
         ],
+      },
+      {
+        type: "p",
+        text: "Aggiornamento del 28 dicembre 2026. L'[avviso ENEA del 22 dicembre](https://www.efficienzaenergetica.enea.it/vi-segnaliamo/avviso-per-il-portale-ecobonus-e-bonus-casa-2026-e-2027.html) riguarda la disponibilità del portale Ecobonus e Bonus Casa dal 1° gennaio 2027: fino al prossimo aggiornamento si potranno trasmettere soltanto le schede degli interventi conclusi nel 2026 le cui spese sono state tutte sostenute entro il 31 dicembre 2026. Per gli interventi conclusi nel 2026 con spese sostenute anche in parte nel 2027, e per quelli conclusi nel 2027, l'invio dovrà attendere l'aggiornamento. ENEA ne darà notizia nella [bacheca ufficiale](https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html), che continua a indicare il termine ordinario di 90 giorni dalla fine lavori. L'avviso non fissa una data di riapertura per questi casi e non introduce un nuovo termine generale; non modifica, da solo, le condizioni di spettanza della detrazione. Chi prepara un preventivo tenga separate le date effettive di fine lavori e spesa, conservi i documenti e faccia verificare il caso specifico senza anticipare pagamenti sulla sola base della disponibilità del portale.",
       },
       {
         type: "p",
@@ -337,7 +341,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         q: "L'emendamento cambia i requisiti tecnici della pompa di calore?",
-        a: "No. Non sostituisce i commi su asseverazioni, controlli ENEA e decreti attuativi. Il vademecum ENEA chiede la sostituzione di un impianto esistente, il limite di potenza e, dal 4 febbraio 2026, anche SCOP, SEER e SPER secondo il decreto legislativo n. 5 del 2026 e l'efficienza stagionale dell'allegato IV al decreto legislativo n. 199 del 2021, oltre ai valori del decreto 6 agosto 2020. La scheda va inviata a bonusfiscali.enea.it entro 90 giorni.",
+        a: "No. Non sostituisce i commi su asseverazioni, controlli ENEA e decreti attuativi. Il vademecum ENEA chiede la sostituzione di un impianto esistente, il limite di potenza e, dal 4 febbraio 2026, anche SCOP, SEER e SPER secondo il decreto legislativo n. 5 del 2026 e l'efficienza stagionale dell'allegato IV al decreto legislativo n. 199 del 2021, oltre ai valori del decreto 6 agosto 2020. La scheda segue il termine ordinario di 90 giorni dalla fine lavori. L'avviso ENEA del 22 dicembre, richiamato nel testo, precisa quali schede il portale accetta dal 1° gennaio 2027 mentre si attende l'aggiornamento: verificare la propria combinazione di fine lavori e spese. Non stabilisce un nuovo termine generale.",
       },
       {
         q: "Cosa cambia per gli immobili vincolati?",
