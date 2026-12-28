@@ -16,11 +16,11 @@ export const scadenzeBonus2026: FullArticle[] = [
       "aliquote abitazione principale",
     ],
     subtitle:
-      "Il 50% e il 36% si agganciano all'anno in cui si dà l'ordine di pagamento. Il disegno di legge di bilancio può ancora cambiare il 2027, ma non è in Gazzetta.",
+      "Il 50% e il 36% si agganciano all'anno in cui si dà l'ordine di pagamento. Il disegno di legge di bilancio può ancora cambiare il 2027, ma non è in Gazzetta. Aggiornamento ENEA del 28 dicembre: testo generato con IA.",
     excerpt:
       "Cosa fare entro il 31 dicembre 2026 per il bonus ristrutturazioni e il bonus mobili: data di spesa, bonifico parlante, aliquote di abitazione principale e altri immobili, e il testo ancora aperto sul 2027.",
     published: "2026-12-11T19:00:00+01:00",
-    updated: "2026-12-11T19:00:00+01:00",
+    updated: "2026-12-28T07:07:30+01:00",
     readingTime: 22,
     author: {
       name: "Redazione Corriere Edile",
@@ -41,7 +41,7 @@ export const scadenzeBonus2026: FullArticle[] = [
     body: [
       {
         type: "p",
-        text: "Mancano venti giorni al 31 dicembre 2026 e il punto che decide l'aliquota non è la data del collaudo. È la data in cui il committente, persona fisica, sostiene la spesa. La guida dell'Agenzia delle Entrate sulle ristrutturazioni, aggiornata a febbraio 2026, applica il criterio di cassa: la detrazione spetta nell'anno del pagamento, anche se i lavori sono iniziati prima o finiscono dopo. Per un'impresa che sta chiudendo un saldo, un acconto o una fornitura di arredi, la domanda di queste settimane è concreta. Quale percentuale si può scrivere accanto a un bonifico disposto entro giovedì 31 dicembre, e quale percentuale resta se lo stesso bonifico slitta a gennaio.",
+        text: "Alla prima pubblicazione dell'11 dicembre mancavano venti giorni al 31 dicembre 2026, e il punto che decide l'aliquota non è la data del collaudo. È la data in cui il committente, persona fisica, sostiene la spesa. La guida dell'Agenzia delle Entrate sulle ristrutturazioni, aggiornata a febbraio 2026, applica il criterio di cassa: la detrazione spetta nell'anno del pagamento, anche se i lavori sono iniziati prima o finiscono dopo. Per un'impresa che sta chiudendo un saldo, un acconto o una fornitura di arredi, la domanda di queste settimane è concreta. Quale percentuale si può scrivere accanto a un bonifico disposto entro giovedì 31 dicembre, e quale percentuale resta se lo stesso bonifico slitta a gennaio.",
       },
       {
         type: "p",
@@ -49,7 +49,7 @@ export const scadenzeBonus2026: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Questa lettura resta sul bonus ristrutturazioni e sul bonus mobili: pagamenti, causale, titolarità, data di inizio dei lavori collegati agli arredi. Il tetto unico di spesa dell'ecobonus e la proposta di stop allo spalmacrediti sono un altro fascicolo, già ricostruito nella [guida dell'11 dicembre sul disegno di legge](/articolo/ecobonus-2027-tetto-unico-spalmacrediti/). La [mappa dei bonus 2026](/articolo/bonus-edilizi-2026-guida-completa/) resta il quadro di partenza. Qui interessa solo che cosa, nelle prossime tre settimane, sposta una spesa da un anno d'imposta all'altro.",
+        text: "Questa lettura resta sul bonus ristrutturazioni e sul bonus mobili: pagamenti, causale, titolarità, data di inizio dei lavori collegati agli arredi. Il tetto unico di spesa dell'ecobonus e la proposta di stop allo spalmacrediti sono un altro fascicolo, già ricostruito nella [guida dell'11 dicembre sul disegno di legge](/articolo/ecobonus-2027-tetto-unico-spalmacrediti/). La [mappa dei bonus 2026](/articolo/bonus-edilizi-2026-guida-completa/) resta il quadro di partenza. Qui interessa solo che cosa, nelle settimane a cavallo di fine anno, sposta una spesa da un anno d'imposta all'altro.",
       },
       {
         type: "h2",
@@ -209,6 +209,14 @@ export const scadenzeBonus2026: FullArticle[] = [
       {
         type: "p",
         text: "Alcuni elettrodomestici, forni, frigoriferi, lavastoviglie, piani cottura elettrici, lavasciuga e lavatrici, vanno comunicati a ENEA sulla pagina del bonus casa. La mancata o tardiva trasmissione non fa perdere la detrazione: è la risoluzione n. 46/E del 18 aprile 2019, richiamata dalla guida. Lo stesso vale per la comunicazione ENEA sugli interventi di recupero che producono risparmio energetico, da inviare entro 90 giorni dalla fine dei lavori o del collaudo tramite [bonusfiscali.enea.it](https://bonusfiscali.enea.it/). Il 31 dicembre non è la scadenza di quel portale. È la scadenza dell'anno in cui la spesa si considera sostenuta. Confondere le due date fa correre un pagamento che poteva aspettare, o fa rimandare un pagamento che l'aliquota non aspetta.",
+      },
+      {
+        type: "p",
+        text: "Aggiornamento del 28 dicembre 2026. L'[avviso ENEA del 22 dicembre](https://www.efficienzaenergetica.enea.it/vi-segnaliamo/avviso-per-il-portale-ecobonus-e-bonus-casa-2026-e-2027.html) introduce una distinzione operativa per il portale Ecobonus e Bonus Casa dal 1° gennaio 2027, in attesa di ulteriori comunicazioni. Si potrà inviare la scheda soltanto per gli interventi terminati nel 2026 e interamente pagati entro il 31 dicembre 2026. Se invece i lavori sono finiti nel 2026 ma rimane una spesa da sostenere nel 2027, anche soltanto una parte, per la trasmissione bisognerà attendere l'aggiornamento del portale. Lo stesso vale per i lavori che termineranno nel 2027.",
+      },
+      {
+        type: "p",
+        text: "La [bacheca ENEA dedicata alle detrazioni](https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html) annuncerà l'aggiornamento del portale e continua a richiamare il termine ordinario dei 90 giorni decorrenti dalla fine dei lavori. L'avviso non fissa una data per l'aggiornamento e non introduce un nuovo termine generale di invio. Conserva nel fascicolo il documento di fine lavori, le ricevute delle spese e le informazioni tecniche; segui gli avvisi ufficiali e verifica con il professionista quando potrai trasmettere la pratica che ti riguarda. La disponibilità del portale non è un criterio per decidere quando sostenere una spesa né dimostra, da sola, la spettanza della detrazione.",
       },
       {
         type: "h2",
