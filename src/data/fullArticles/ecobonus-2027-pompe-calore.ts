@@ -7,7 +7,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     title: "Ecobonus 2027: l'emendamento 4.67 rimette le pompe di calore nell'elenco",
     metaTitle: "Ecobonus 2027: pompe di calore, emendamento 4.67",
     metaDescription:
-      "Ecobonus 2027: il bilancio approvato dal Senato il 29 dicembre include pompe di calore e geotermia. Aliquote, limiti e verifica della pubblicazione in Gazzetta.",
+      "Ecobonus 2027: dal 1 gennaio la legge 242/2026 include la sostituzione con pompe di calore e geotermia. Aliquote 36% e 50%, limiti e condizioni.",
     keywords: [
       "ecobonus 2027 pompe di calore",
       "emendamento 4.67 legge di bilancio",
@@ -16,12 +16,12 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       "tetto 96000 euro ecobonus",
     ],
     subtitle:
-      "Aggiornamento 30 dicembre 2026: il Senato ha approvato definitivamente il bilancio il 29 dicembre. Pompe di calore e geotermia sono nel testo approvato; la pubblicazione in Gazzetta Ufficiale non è ancora verificata. Aggiornamenti del testo generati con IA.",
+      "Aggiornamento 1 gennaio 2027: la legge n. 242/2026 è in vigore. La sostituzione con pompe di calore ad alta efficienza e geotermia a bassa entalpia è inclusa nell’ecobonus 2027. Aggiornamento generato con IA.",
     excerpt:
-      "Il testo di bilancio approvato definitivamente il 29 dicembre comprende la sostituzione con pompe di calore e geotermia. Restano da verificare pubblicazione, decorrenza e applicazione.",
+      "La legge di bilancio 2027, in vigore dal 1 gennaio, include le sostituzioni con pompe di calore e geotermia. Ecco aliquote, tetto di spesa e requisiti, distinti dal regime 2026.",
     published: "2026-12-18T18:20:00+01:00",
-    updated: "2026-12-30T06:59:22+01:00",
-    readingTime: 24,
+    updated: "2027-01-01T06:57:23+01:00",
+    readingTime: 25,
     author: {
       name: "Redazione Corriere Edile",
       role: "Redazione",
@@ -31,30 +31,38 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
     imageAlt:
       "Grafica editoriale Corriere Edile su fondo blu e oro: unità di pompa di calore stilizzata, edificio e la dicitura emendamento 4.67 sull'ecobonus 2027.",
     imageCaption:
-      "Grafica originale della testata riferita alla proposta del Governo del 15 dicembre. Il testo ha ottenuto l'approvazione parlamentare definitiva il 29 dicembre; la grafica non riproduce un atto pubblicato in Gazzetta Ufficiale.",
+      "Grafica originale della testata riferita alla proposta del Governo del 15 dicembre. Il testo approvato il 29 dicembre è stato pubblicato in Gazzetta il 30 dicembre; la grafica non riproduce l’atto ufficiale.",
     summary: [
-      "Il Governo ha presentato l'emendamento 4.67 il 15 dicembre. Dopo la prima lettura della Camera il 22 dicembre, il Senato ha approvato A.S. 2132 in via definitiva il 29 dicembre: 107 favorevoli e 60 contrari. Al 30 dicembre la pubblicazione in Gazzetta non è ancora verificata.",
-      "Il testo approvato include, nell'articolo 360-ter, comma 2, lettera c), la sostituzione degli impianti di climatizzazione invernale con pompe di calore ad alta efficienza o geotermia a bassa entalpia. Non ogni nuova installazione è una sostituzione agevolabile.",
-      "Nel testo approvato le aliquote sono 36%, oppure 50% alle condizioni di titolarità e abitazione principale. Il tetto è di spesa, 96.000 euro per unità o 40.000 euro per il numero di unità sulle parti comuni. Non si anticipa l'efficacia.",
-      "A legislazione vigente, per il 2027, l'Agenzia indica ancora il 36% e il 30%. Il vademecum ENEA aggiornato al 23 settembre 2026 indica una detrazione massima di 30.000 euro.",
-      "La ricostruzione storica esamina inoltre l'emendamento 4.047 sui beni vincolati: è una detrazione distinta, da verificare separatamente nel testo pubblicato.",
+      "L'emendamento 4.67 del 15 dicembre è confluito nella legge 30 dicembre 2026, n. 242, pubblicata nella Gazzetta Ufficiale n. 302, supplemento ordinario n. 48, ed efficace dal 1 gennaio 2027. Il Senato aveva approvato il testo il 29 dicembre con 107 favorevoli e 60 contrari.",
+      "L'articolo 1, comma 19, lettera b), introduce l'articolo 360-ter, comma 2, lettera c), che comprende la sostituzione degli impianti di climatizzazione invernale con pompe di calore ad alta efficienza o geotermia a bassa entalpia. Una nuova installazione non è automaticamente una sostituzione agevolabile.",
+      "Le aliquote vigenti per le spese 2027 sono 36%, oppure 50% alle condizioni di titolarità e abitazione principale. Limite complessivo di spesa: 96.000 euro per unità, o 40.000 euro moltiplicati per le unità dell’edificio sulle parti comuni. Dieci quote annuali.",
+      "Il limite di detrazione di 30.000 euro e le aliquote 2027 del vecchio vademecum ENEA descrivono il regime precedente alla legge n. 242. Vanno tenuti distinti dal nuovo tetto di spesa e dai requisiti tecnici applicabili al caso.",
+      "La disciplina dei beni vincolati, confluita nel comma 21 della stessa legge, resta distinta dall’ecobonus. L'avviso ENEA del 22 dicembre disciplina invece l’operatività del portale, non la spettanza delle detrazioni.",
     ],
     body: [
+      {
+        type: "p",
+        text: "Aggiornamento del 1 gennaio 2027. La [legge 30 dicembre 2026, n. 242](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00262&atto.dataPubblicazioneGazzetta=2026-12-30), pubblicata nella Gazzetta Ufficiale n. 302, supplemento ordinario n. 48 del 30 dicembre, entra in vigore oggi. Il [testo ufficiale, articolo 1, comma 19, lettera b)](https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261230&edizione=0&estensione=pdf&numeroGazzetta=302&numeroSupplemento=48&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=9) introduce l'articolo 360-ter del TUIR: la lettera c) del comma 2 include la sostituzione con pompe di calore ad alta efficienza e impianti geotermici a bassa entalpia. Il comma 4 conferma 36% e 50% alle condizioni previste; il comma 5 fissa il tetto di spesa complessivo di 96.000 euro per unità o 40.000 euro per il numero delle unità sulle parti comuni. Il comma 6 prevede dieci quote annuali. Il comma 8, lettera b), non richiede l'attestato energetico lì previsto per gli interventi della lettera c); non esonera da tutte le altre condizioni.",
+      },
+      {
+        type: "p",
+        text: "Il passaggio parlamentare descritto di seguito è ormai concluso. Al 30 dicembre, prima della verifica della pubblicazione, il dossier distingueva ancora proposta, voto e legge; oggi la verifica della Gazzetta è positiva. In apertura d'anno la [bacheca ENEA](https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html) rinvia ancora all'avviso del 22 dicembre: fino a ulteriori comunicazioni, il portale consente le schede per lavori terminati nel 2026 con tutte le spese sostenute entro il 31 dicembre 2026. Lavori terminati nel 2026 ma con spese anche nel 2027, e lavori terminati nel 2027, attendono l'aggiornamento. Questo non è un nuovo termine generale né un giudizio di spettanza. I paragrafi datati e i dossier citati conservano la storia legislativa; il confronto fra aliquote e tetti qui sotto identifica espressamente la disciplina vigente.",
+      },
       {
         type: "p",
         text: "Aggiornamento del 24 dicembre 2026. La [seduta 766 della Camera del 22 dicembre](https://webtv.camera.it/evento/33281) ha concluso la prima lettura del disegno di legge di bilancio C. 3174-bis-A/R. Nel [dossier parlamentare ID0016d del 20 dicembre](https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm), la modifica derivata dall'emendamento 4.67 è riportata all'articolo 1, comma 19, lettera b): la futura lettera c) del comma 2 dell'articolo 360-ter include anche le sostituzioni con pompe di calore ad alta efficienza e con geotermia a bassa entalpia. Il [dossier parlamentare A.S. 2132 del 23 dicembre](https://documenti.camera.it/leg19/dossier/pdf/ID0016i.pdf) conferma la presenza della disposizione nel testo all'esame del Senato. A quella data l'approvazione della Camera non concludeva l'iter parlamentare.",
       },
       {
         type: "p",
-        text: "Aggiornamento del 30 dicembre 2026. Il [resoconto definitivo della seduta n. 490 del Senato del 29 dicembre](https://www.parlamento.it/show-doc?id=0&id_oggetto=0&leg=0&part=doc_dc&tipodoc=hotresaula) registra il voto finale: 107 sì, 60 no e nessuna astensione. È un voto distinto dalla fiducia sull'articolo 1, con 112 sì e 66 no. Nel testo parlamentare approvato (articolo 1, comma 19, lettera b), articolo 360-ter, comma 2, lettera c) e commi 4 e 5) la sostituzione dell'impianto di riscaldamento esistente con pompe di calore ad alta efficienza o geotermia a bassa entalpia è inclusa espressamente; aliquote e limiti corrispondono al confronto riportato qui sotto. Gli scaldacqua per acqua calda sanitaria rimangono una voce distinta alla lettera d). Al momento di questo aggiornamento non abbiamo verificato la pubblicazione del provvedimento in Gazzetta Ufficiale: verificare il testo pubblicato, le decorrenze e i requisiti prima di applicarlo a spese del 2027. Anche l'operatività del portale ENEA è una verifica separata, come precisa l'aggiornamento del 28 dicembre. Le sezioni che seguono conservano la ricostruzione del dossier del 18 dicembre e le simulazioni del testo di allora, non una garanzia per il singolo preventivo.",
+        text: "Aggiornamento del 30 dicembre 2026. Il [resoconto definitivo della seduta n. 490 del Senato del 29 dicembre](https://www.parlamento.it/show-doc?id=0&id_oggetto=0&leg=0&part=doc_dc&tipodoc=hotresaula) registra il voto finale: 107 sì, 60 no e nessuna astensione. È un voto distinto dalla fiducia sull'articolo 1, con 112 sì e 66 no. Nel testo parlamentare approvato (articolo 1, comma 19, lettera b), articolo 360-ter, comma 2, lettera c) e commi 4 e 5) la sostituzione dell'impianto di riscaldamento esistente con pompe di calore ad alta efficienza o geotermia a bassa entalpia è inclusa espressamente; aliquote e limiti corrispondono al confronto riportato qui sotto. Gli scaldacqua per acqua calda sanitaria rimangono una voce distinta alla lettera d). Al momento di quell’aggiornamento la pubblicazione del provvedimento in Gazzetta Ufficiale non era ancora stata verificata; la verifica positiva è riportata nell’aggiornamento del 1 gennaio qui sopra. Anche l'operatività del portale ENEA è una verifica separata, come precisa l'aggiornamento del 28 dicembre. Le sezioni che seguono conservano la ricostruzione del dossier del 18 dicembre e le simulazioni del testo di allora, non una garanzia per il singolo preventivo.",
       },
       {
         type: "p",
-        text: "Il 18 dicembre 2026 il punto da leggere, per chi deve quotare una pompa di calore da pagare nel 2027, non è un articolo di Gazzetta. È il dossier n. 567 del Servizio Bilancio dello Stato, pubblicato quel giorno sulla proposta emendativa 4.67 del Governo al disegno di legge di bilancio. Il dossier dice che la proposta è stata presentata nella seduta del 15 dicembre. Il testo è nell'[allegato al bollettino della V Commissione del 16 dicembre](https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/html/2026/12/16/05/allegato.htm). Il 18 dicembre un preventivo che scriveva «detrazione certa» anticipava un voto; dopo l’approvazione parlamentare restano comunque da verificare pubblicazione, decorrenza e condizioni del singolo intervento.",
+        text: "Il 18 dicembre 2026, per chi doveva quotare una pompa di calore da pagare nel 2027, il riferimento disponibile era il dossier n. 567 del Servizio Bilancio dello Stato, pubblicato quel giorno sulla proposta emendativa 4.67 del Governo al disegno di legge di bilancio. Il dossier precisa che la proposta fu presentata nella seduta del 15 dicembre. Il testo storico è nell'[allegato al bollettino della V Commissione del 16 dicembre](https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/html/2026/12/16/05/allegato.htm). Quel giorno un preventivo che scriveva «detrazione certa» anticipava un voto. Oggi la legge è pubblicata ed efficace, ma occorre ancora accertare i requisiti del singolo intervento.",
       },
       {
         type: "p",
-        text: "La domanda pratica è stretta. Una sostituzione dell'impianto di climatizzazione invernale con una pompa di calore ad alta efficienza, o con un impianto geotermico a bassa entalpia, entra nell'elenco dell'ecobonus per le spese del 2027, oppure resta una voce che il testo unico e il disegno di legge non nominano? L'11 dicembre la testata ha ricostruito il testo base: nell'articolo 360-ter pubblicato la pompa di calore compariva nell'ibrido di fabbrica e nello scaldacqua, non come sostituzione autonoma del generatore. L'[approfondimento sul tetto di 96.000 euro](/articolo/ecobonus-2027-tetto-unico-spalmacrediti/) resta la lettura di quel testo. L'emendamento 4.67 è il tentativo del Governo di chiudere proprio quel buco, e il Servizio Bilancio spiega perché il buco non è solo redazionale.",
+        text: "La domanda pratica del dossier era stretta. La sostituzione del generatore invernale con una pompa di calore ad alta efficienza o un impianto geotermico a bassa entalpia sarebbe rientrata nell’elenco per le spese 2027? L'11 dicembre la testata aveva ricostruito il testo base: nell'articolo 360-ter proposto la pompa di calore compariva nell'ibrido di fabbrica e nello scaldacqua, non come sostituzione autonoma del generatore. L'[approfondimento sul tetto di 96.000 euro](/articolo/ecobonus-2027-tetto-unico-spalmacrediti/) documenta la lettura del testo di allora. L'emendamento 4.67 fu il tentativo del Governo di chiudere proprio quel buco. Con la legge n. 242 il passaggio è ora confermato.",
       },
       {
         type: "h2",
@@ -67,11 +75,11 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "La lettera c), nel testo del disegno di legge, oggi parte dalle caldaie a condensazione almeno in classe A, dai sistemi di termoregolazione evoluti, dagli apparecchi ibridi assemblati in fabbrica e dai generatori d'aria calda a condensazione, e chiude con l'esclusione delle caldaie uniche alimentate a combustibili fossili. Anteporre una frase non cancella quelle voci. Le pompe di calore autonome e la geotermia a bassa entalpia si aggiungerebbero in testa allo stesso elenco. Gli ibridi e gli scaldacqua a pompa di calore, questi ultimi alla lettera d), restano dove sono. L'esclusione delle caldaie fossili uniche non è toccata.",
+        text: "Nella versione originaria del disegno di legge la lettera c) partiva dalle caldaie a condensazione almeno in classe A, dai sistemi di termoregolazione evoluti, dagli apparecchi ibridi assemblati in fabbrica e dai generatori d'aria calda a condensazione; chiudeva con l'esclusione delle caldaie uniche alimentate a combustibili fossili. La legge ora inserisce in testa la sostituzione con pompe di calore ad alta efficienza e geotermia a bassa entalpia. Gli ibridi e gli scaldacqua a pompa di calore, questi ultimi alla lettera d), sono voci distinte. L'esclusione delle caldaie uniche a combustibili fossili è confermata.",
       },
       {
         type: "p",
-        text: "Il secondo tratto è un'abrogazione di coordinamento. L'emendamento sostituisce il numero 2) della lettera c) dell'articolo 4, comma 1, e riscrive la lettera qqq) del comma 1 dell'articolo 376 del testo unico, l'articolo delle abrogazioni. Nell'elenco dei commi dell'articolo 1 della legge n. 244 del 2007 da abrogare entra anche il comma 286, accanto al comma 24, lettera c), e ai commi 35, 36, 60, 61 e 62. Il Servizio Bilancio non ha osservazioni su questo passaggio: per il 2027 l'agevolazione di quegli impianti verrebbe ricondotta all'articolo 360-ter, e il vecchio rinvio non avrebbe più un ruolo autonomo.",
+        text: "Il secondo passaggio della proposta era un’abrogazione di coordinamento: il vecchio comma 286 della legge n. 244 del 2007 entra nell’elenco dell’articolo 376 del testo unico. Il Servizio Bilancio non aveva osservazioni su questo passaggio. La legge n. 242, articolo 1, comma 19, lettera c), numero 2, conferma il coordinamento inserendo fra le abrogazioni anche il comma 24, lettera c), e il comma 286 della legge n. 244. Per le spese 2027 la disciplina temporanea è nell’articolo 360-ter: non si ricava un secondo massimale dal vecchio rinvio.",
       },
       {
         type: "p",
@@ -88,7 +96,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Dal 1° gennaio 2027 la disciplina dell'ecobonus confluisce nell'articolo 372 del nuovo testo unico. Il Servizio Bilancio constata che quell'articolo non richiama il comma 286 nella sottorubrica e non nomina, tra gli interventi, la sostituzione con pompe di calore ad alta efficienza o con geotermia a bassa entalpia. Nomina gli scaldacqua a pompa di calore, al comma 4, e gli ibridi, al comma 9. Il comma 286 non è fra le norme che l'articolo 376 abroga in modo espresso: la lettera qqq), riguardo alla legge n. 244 del 2007, abroga i commi 35, 36, 60, 61 e 62. Il comma 347 della legge n. 296 del 2006, quello a cui il comma 286 rinvia, è invece abrogato ed è stato trasfuso nell'articolo 372, comma 4. L'articolo 360-ter del disegno di legge ripete la stessa omissione: nella lettera c) del comma 2, fra le pompe di calore, ci sono solo gli ibridi; la lettera d) riguarda solo gli scaldacqua.",
+        text: "Nel testo unico prima della manovra, destinato a operare dal 1 gennaio 2027, la disciplina dell'ecobonus confluiva nell'articolo 372. Il Servizio Bilancio constatava che quell'articolo non richiamava il comma 286 nella sottorubrica e non nominava, tra gli interventi, la sostituzione con pompe di calore ad alta efficienza o con geotermia a bassa entalpia. Nominava gli scaldacqua a pompa di calore, al comma 4, e gli ibridi, al comma 9. Il comma 286 non era fra le norme espressamente abrogate dall’articolo 376 originario, mentre il comma 347 della legge n. 296 del 2006, a cui rinviava, era abrogato e trasfuso nell’articolo 372, comma 4. Il disegno di legge iniziale ripeteva l’omissione nell’articolo 360-ter. Questa è la ricostruzione dell'istruttoria precedente alla legge, non la descrizione dell’elenco vigente oggi.",
       },
       {
         type: "p",
@@ -107,59 +115,53 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       {
         type: "h2",
         id: "aliquote-2026-e-testo-per-il-2027",
-        text: "Quali aliquote descrivono oggi l'Agenzia e l'ENEA, e quali il disegno di legge",
+        text: "Aliquote 2026 e disciplina 2027: il confronto dopo la pubblicazione della legge",
       },
       {
         type: "p",
-        text: "Sulla pagina del risparmio energetico l'[Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/agevolazioni/agevolazioni-risparmio-energetico) scrive che, per le spese del 2025 e del 2026, la detrazione è del 36%, elevata al 50% se l'intervento riguarda l'abitazione principale. Per le spese del 2027 la stessa pagina indica il 30%, oppure il 36% sull'abitazione principale, e richiama l'articolo 1, comma 22, lettera a), della legge n. 199/2025. Le caldaie uniche a combustibili fossili restano fuori. La detrazione è in dieci rate annuali. È la descrizione pubblica della disciplina precedente al completamento dell’iter della manovra. Le [scadenze di cassa al 31 dicembre 2026](/articolo/bonus-edilizi-scadenze-31-dicembre-2026/) restano il riferimento per un bonifico di quest'anno: l'emendamento non le sposta.",
+        text: "La pagina del risparmio energetico dell'[Agenzia delle Entrate](https://www.agenziaentrate.gov.it/portale/aree-tematiche/casa/agevolazioni/agevolazioni-risparmio-energetico), nella ricostruzione del dossier precedente alla manovra, indicava per le spese 2025 e 2026 il 36%, elevato al 50% per l'abitazione principale alle condizioni previste. Per il 2027 indicava invece 30%, oppure 36%, in base alla legge n. 199/2025. Questo secondo schema è il confronto storico, non il testo vigente per il 2027. Le [scadenze di cassa al 31 dicembre 2026](/articolo/bonus-edilizi-scadenze-31-dicembre-2026/) documentano il quadro delle spese del 2026; il cambio di anno non lo riscrive retroattivamente.",
       },
       {
         type: "p",
-        text: "Il [vademecum ENEA sulle pompe di calore](https://www.efficienzaenergetica.enea.it/images/detrazioni/VADEMECUM_2026/347_POMPE%20DI%20CALORE.pdf), aggiornato al 23 settembre 2026 e riferito al comma 347 della legge n. 296 del 2006, stampa la stessa sequenza di aliquote e aggiunge il limite: detrazione massima ammissibile di 30.000 euro per unità immobiliare. Fino al 31 dicembre 2024 l'aliquota indicata è il 65%. Nel 2025 e nel 2026 è il 50% sull'abitazione principale e il 36% negli altri casi. Nel 2027, nel vademecum, è il 36% sull'abitazione principale e il 30% negli altri casi. Per i redditi sopra 75.000 euro il foglio rinvia all'articolo 16-ter del D.P.R. 917/1986. Per la nozione di abitazione principale rinvia alla circolare dell'Agenzia n. 8/E del 19 giugno 2025. Quel foglio è anteriore all'emendamento e descrive il regime che l'ENEA sta applicando, non il successivo testo di bilancio approvato dal Parlamento.",
+        text: "Il [vademecum ENEA sulle pompe di calore](https://www.efficienzaenergetica.enea.it/images/detrazioni/VADEMECUM_2026/347_POMPE%20DI%20CALORE.pdf), aggiornato al 23 settembre 2026 e riferito al comma 347 della legge n. 296 del 2006, indicava la detrazione massima di 30.000 euro per unità. Fino al 31 dicembre 2024 riportava il 65%; nel 2025 e nel 2026 il 50% sull'abitazione principale e il 36% negli altri casi, e nel 2027, prima della manovra, 36% e 30%. Per i redditi sopra 75.000 euro rinviava all'articolo 16-ter del D.P.R. 917/1986 e per l'abitazione principale alla circolare n. 8/E del 19 giugno 2025. Il documento è anteriore alla legge n. 242: le aliquote e il massimale 2027 si leggono nel testo nuovo, mentre la documentazione tecnica va verificata in funzione del caso e degli eventuali successivi aggiornamenti.",
       },
       {
         type: "p",
-        text: "Il testo approvato dal Parlamento contiene le aliquote ricostruite nel dossier per le spese del 2027; il confronto è con la disciplina precedente, non con il 2026. L'articolo 360-ter eleverebbe la detrazione al 36% per tutte le tipologie, e al 50% per gli interventi sull'abitazione principale effettuati dai titolari del diritto di proprietà o di un diritto reale di godimento. Il 50% non è scritto per chiunque abiti l'appartamento. Il dossier, come il testo base, chiede la proprietà o un diritto reale di godimento. Un inquilino o un comodatario che paga da solo non ricava il 50% da questa frase. La detrazione resterebbe in dieci quote annuali. L'emendamento 4.67 non propone un'aliquota speciale per le pompe di calore e non riporta il 65%.",
+        text: "La legge n. 242, articolo 360-ter, comma 4, stabilisce invece il 36% per le tipologie agevolate, elevato al 50% per le spese di proprietari o titolari di un diritto reale di godimento sull’unità adibita ad abitazione principale. Il 50% non è riconosciuto indistintamente a chiunque abiti l'appartamento: un inquilino o un comodatario non ricava da questa disposizione l'aliquota maggiore. Il comma 6 dispone dieci quote annuali di uguale importo. Non esiste un’aliquota speciale per le pompe di calore né un ritorno automatico al 65%. Sulla singola situazione restano le verifiche di spettanza, capienza, spesa rimasta a carico e requisiti tecnici.",
       },
       {
         type: "table",
         caption:
-          "Aliquote e limite per le spese di sostituzione con pompa di calore o geotermia a bassa entalpia. L’ultima colonna rappresenta il testo approvato dal Parlamento il 29 dicembre; l’applicazione è subordinata alla verifica della legge pubblicata e delle decorrenze.",
-        head: ["Voce", "Spese 2026, norme in vigore", "Spese 2027, disciplina precedente", "Spese 2027, testo approvato (pubblicazione da verificare)"],
+          "Confronto fra spese 2026 e disciplina vigente per le spese 2027. Importi teorici, subordinati alle condizioni del beneficio e agli ulteriori limiti di costo.",
+        head: ["Voce", "Spese 2026", "Spese 2027, legge 242"],
         rows: [
           [
             "Abitazione principale",
-            "50%, pagina Agenzia e vademecum ENEA",
-            "36%, legge n. 199/2025 e articolo 372 del TUIR",
-            "50%, se paga il proprietario o il titolare di un diritto reale",
+            "50% alle condizioni del regime 2026",
+            "50%, con proprietà o diritto reale e abitazione principale",
           ],
           [
             "Altri casi",
             "36%",
-            "30%",
             "36%",
           ],
           [
-            "Limite indicato per questa sostituzione",
-            "Detrazione massima 30.000 euro per unità",
-            "Stesso limite nel vademecum; l'articolo 372 non nomina la voce",
-            "Dentro il tetto di spesa di 96.000 euro per unità",
+            "Limite della sostituzione",
+            "Detrazione massima 30.000 euro",
+            "Tetto complessivo di spesa di 96.000 euro per unità",
           ],
           [
-            "Detrazione massima teorica sul tetto pieno",
+            "Detrazione massima teorica",
             "30.000 euro",
-            "30.000 euro, se la voce resta ammessa",
-            "48.000 euro al 50%, oppure 34.560 euro al 36%",
+            "48.000 euro al 50% o 34.560 euro al 36%, sul tetto pieno",
           ],
           [
             "Parti comuni",
-            "Schemi della tabella dell'Agenzia",
-            "Limiti differenziati dell'articolo 372",
-            "40.000 euro moltiplicati per il numero delle unità",
+            "Limiti differenziati secondo intervento",
+            "40.000 euro × numero unità",
           ],
           [
             "Rate",
-            "Dieci quote",
             "Dieci quote",
             "Dieci quote",
           ],
@@ -172,27 +174,27 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il dossier distingue due modi di scrivere un massimale, e la distinzione cambia il preventivo. A legislazione vigente l'articolo 372 prevede limiti massimi di detrazione differenziati: 100.000 euro per la riqualificazione energetica globale e per i micro-cogeneratori; 60.000 euro per involucro, pannelli solari e schermature; 30.000 euro per gli impianti con caldaie a condensazione e per i generatori a biomassa. Per alcuni interventi sulle parti comuni il limite è di spesa, 40.000 euro moltiplicato per le unità. La [tabella riepilogativa dell'Agenzia](https://www.agenziaentrate.gov.it/portale/tabelle-riepilogative) mette le pompe di calore ad alta efficienza e il geotermico a bassa entalpia nel gruppo della detrazione massima di 30.000 euro. Se il tetto è sulla detrazione, la spesa che lo satura si ottiene dividendo 30.000 per l'aliquota: 60.000 euro di spesa al 50%, circa 83.333 euro al 36%.",
+        text: "Il dossier distingueva due modi di scrivere un massimale, e la distinzione cambia il preventivo. Nella disciplina precedente l'articolo 372 prevedeva limiti massimi di detrazione differenziati: 100.000 euro per la riqualificazione energetica globale e per i micro-cogeneratori; 60.000 euro per involucro, pannelli solari e schermature; 30.000 euro per gli impianti con caldaie a condensazione e per i generatori a biomassa. Per alcuni interventi sulle parti comuni il limite era di spesa, 40.000 euro moltiplicato per le unità. La [tabella riepilogativa dell'Agenzia](https://www.agenziaentrate.gov.it/portale/tabelle-riepilogative) collocava le pompe di calore ad alta efficienza e il geotermico a bassa entalpia nel gruppo della detrazione massima di 30.000 euro. Se il tetto è sulla detrazione, la spesa che lo satura si ottiene dividendo 30.000 per l'aliquota: 60.000 euro al 50%, circa 83.333 euro al 36%.",
       },
       {
         type: "p",
-        text: "L'articolo 360-ter del disegno di legge sostituisce quei tetti distinti con un limite complessivo di spesa di 96.000 euro per unità immobiliare. Sulle parti comuni di edifici condominiali il limite è 40.000 euro moltiplicato per il numero delle unità. Il comma che il dossier cita è il comma 5. L'emendamento non riscrive questo comma. Se la voce delle pompe di calore entra nell'elenco, entra dentro quel tetto unico, insieme a involucro, infissi, schermature e alle altre lettere ammesse, non accanto a un massimale riservato all'impianto. Il Servizio Bilancio fa il conto che ne segue: 96.000 euro di spesa corrispondono a una detrazione massima di 48.000 euro con l'aliquota del 50% e di 34.560 euro con quella del 36%. Aggiunge che si tratta di importi verosimilmente superiori alla spesa media di questa tipologia, e richiama la richiesta, già fatta sull'articolo 4, di elementi per quantificare il passaggio dai limiti differenziati al limite unico. Quegli elementi, al 18 dicembre, non sono nel dossier.",
+        text: "L'articolo 360-ter, comma 5, nel testo pubblicato, fissa invece un limite di spesa complessivo di 96.000 euro per unità immobiliare; sulle parti comuni di edifici condominiali è 40.000 euro moltiplicato per il numero delle unità. La sostituzione con pompa di calore concorre a questo limite con le altre voci energetiche ammesse, non con un massimale separato. Per la mera prosecuzione di interventi iniziati negli anni precedenti il 2027 si considerano anche le spese sostenute in quegli anni per cui si è già fruito della detrazione. Sul tetto pieno, prima degli altri limiti, il conto teorico è 48.000 euro al 50% o 34.560 euro al 36%. Il dossier del Servizio Bilancio riteneva questi importi verosimilmente superiori alla spesa media della tipologia, e chiedeva ulteriori elementi per quantificare il passaggio al limite unico.",
       },
       {
         type: "h3",
-        text: "Due esempi aritmetici, non un provvedimento",
+        text: "Due esempi aritmetici, non una conferma del beneficio",
       },
       {
         type: "p",
-        text: "I numeri che seguono sono un'ipotesi costruita sui tetti pubblicati. Non sono un'istruttoria dell'Agenzia, non includono i massimali di costo unitari del decreto 6 agosto 2020 e non sostituiscono l'asseverazione. Servono a vedere quando il cambio di tetto si sente e quando no. Il committente dell'esempio è proprietario dell'abitazione principale e, per le spese del 2026, usa il 50% che l'Agenzia indica oggi.",
+        text: "I numeri che seguono sono ipotetici, calcolati sui due regimi. Non sono un’istruttoria dell’Agenzia, non includono i massimali di costo unitari del decreto 6 agosto 2020 e non sostituiscono le verifiche tecniche e fiscali. Il committente immaginario è proprietario dell’abitazione principale e soddisfa tutti i requisiti per l’aliquota del 50%, sia nel 2026 sia nel 2027.",
       },
       {
         type: "p",
-        text: "Primo caso, spesa contenuta. Sostituzione con pompa di calore, 28.000 euro. Al 50% la detrazione del 2026 è 14.000 euro, sotto il tetto di detrazione di 30.000. Se la stessa spesa fosse pagata nel 2027 e l'emendamento fosse legge insieme al tetto unico, 28.000 euro starebbero dentro i 96.000. Al 50% la detrazione sarebbe ancora 14.000 euro. Su un impianto residenziale di questa taglia il massimale, da solo, non è il vincolo. Il vincolo è se la voce è ammessa e se l'aliquota è il 50% del disegno di legge o il 36% che la legge n. 199/2025 scrive per il 2027.",
+        text: "Primo caso, spesa ipotetica di 28.000 euro per la sostituzione. Al 50% la detrazione del 2026 sarebbe 14.000 euro, sotto il precedente tetto di detrazione di 30.000. Per la stessa spesa sostenuta nel 2027, 28.000 euro rientrano nel nuovo tetto di spesa di 96.000, se interamente disponibile, e al 50% la detrazione teorica resterebbe 14.000 euro. Con l’aliquota ordinaria del 36% il valore teorico sarebbe 10.080 euro. Il massimale da solo non determina il beneficio: conta la qualificazione della spesa, l’aliquota effettivamente spettante e la verifica degli altri requisiti.",
       },
       {
         type: "p",
-        text: "Secondo caso, spesa alta e altri lavori nello stesso anno. Pompa di calore 70.000 euro. Nel 2026 il 50% darebbe 35.000 euro, ma il tetto di detrazione ferma il beneficio a 30.000. Nella simulazione basata sul testo approvato, se applicabile alle spese del 2027, 70.000 euro sono sotto i 96.000 e al 50% la detrazione sarebbe 35.000 euro: cinquemila euro in più rispetto al tetto attuale, prima di ogni massimale di costo specifico. Se nello stesso anno, sulla stessa unità, si aggiungono infissi per 40.000 euro, la spesa energetica complessiva diventa 110.000 euro. Il tetto unico la taglia a 96.000. Al 50% la detrazione massima dell'esempio è 48.000 euro, da ripartire fra le voci ammesse, non 35.000 più la detrazione degli infissi. È l'effetto che il testo base già produce su cappotto e infissi, e che con il 4.67 riguarderebbe anche questa sostituzione. I lavori già pagati negli anni precedenti sullo stesso intervento vanno chiesti al consulente prima del saldo: il rapporto fra prosecuzione e tetto è nel testo base, non in questo emendamento, ed è ricostruito nell'articolo dell'11 dicembre.",
+        text: "Secondo caso, spesa ipotetica di 70.000 euro e altri lavori nello stesso anno. Nel 2026 il 50% darebbe 35.000 euro, ma il tetto di detrazione fermerebbe il beneficio a 30.000. Nel 2027, a presupposti identici e tetto disponibile, 70.000 euro sono sotto i 96.000 e il 50% dà 35.000 euro teorici: cinquemila euro in più prima degli ulteriori massimali. Se nello stesso anno, sulla medesima unità, si aggiungessero 40.000 euro di infissi ammissibili, la spesa energetica diventerebbe 110.000 euro e il limite unitario la fermerebbe a 96.000. Al 50% la detrazione teorica complessiva sarebbe 48.000 euro, non 35.000 più quella sugli infissi. Se fosse invece la mera prosecuzione di un intervento precedente con 20.000 euro di spese già agevolate, la quota residua di spesa nel nuovo limite sarebbe 76.000, prima degli altri controlli. Non tutti i lavori sono prosecuzioni e occorre documentare il caso.",
       },
       {
         type: "h3",
@@ -200,11 +202,11 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Su una sostituzione dell'impianto centralizzato, se l'intervento è sulle parti comuni, il dossier richiama il limite di 40.000 euro moltiplicato per il numero delle unità dell'edificio, non 96.000 per ogni appartamento. In uno stabile di dieci unità il tetto di spesa dell'esempio è 400.000 euro. L'aliquota non diventa unica perché il lavoro è condominiale. Il 50% resta legato al proprietario o al titolare del diritto reale che interviene sull'unità adibita ad abitazione principale. In un condominio misto una quota può stare al 50% e un'altra al 36%, se il testo resterà questo. L'impresa può quotare la spesa. La detrazione di ciascun condomino la ricostruisce l'amministratore con il consulente.",
+        text: "Su una sostituzione dell'impianto centralizzato, quando l'intervento riguarda le parti comuni, il comma 5 stabilisce il limite di 40.000 euro moltiplicato per il numero delle unità dell'edificio. In uno stabile di dieci unità il tetto teorico di spesa è 400.000 euro. L'aliquota della detrazione non diventa unica perché il lavoro è condominiale. Va verificata la situazione del singolo avente diritto rispetto ai requisiti del comma 4; quote con condizioni diverse possono avere aliquote diverse. L'impresa quota la spesa, l’amministratore e il consulente ricostruiscono le quote e i requisiti.",
       },
       {
         type: "p",
-        text: "Il Servizio Bilancio aggiunge un canale parallelo, e chiede al Governo di confermarne il peso sui conti. Gli stessi interventi, se fatti su unità residenziali, possono comunque accedere, quando ne ricorrono i presupposti, alla detrazione per il recupero del patrimonio edilizio dell'articolo 360-quater del disegno di legge, con le medesime aliquote del 36% e del 50%. Il dossier non dice che la stessa fattura si porta due volte in detrazione. Dice che, se l'ecobonus non li coprisse, il bonus casa del disegno di legge potrebbe ancora essere il titolo, e che questa possibilità va considerata nelle previsioni tendenziali. La scelta fra i due articoli, sul caso concreto, è una qualificazione fiscale, non una somma.",
+        text: "Il Servizio Bilancio aveva richiamato un canale parallelo: la detrazione per il recupero del patrimonio edilizio. La legge oggi disciplina l’articolo 360-quater, comma 1, per le spese 2027, con 36% e 50% alle condizioni previste e il proprio limite di 96.000 euro per unità. Quando ricorrono tutti i presupposti, un intervento può trovare il pertinente titolo fiscale: non si porta automaticamente la stessa spesa due volte in detrazione. La scelta fra gli articoli sul caso concreto resta una qualificazione fiscale, non una somma.",
       },
       {
         type: "h2",
@@ -213,25 +215,25 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il dossier ricorda che l'articolo 360-ter riproduce le disposizioni vigenti su ripartizione in dieci quote, asseverazioni, controlli dell'ENEA e decreti attuativi, ai commi da 6 a 11. L'emendamento 4.67 non sostituisce quei commi e non pubblica una nuova tabella di COP o di efficienza stagionale. Chi installa nel 2026, e chi progetta un lavoro 2027 in attesa della legge definitiva, ha come riferimento operativo il vademecum ENEA del 23 settembre 2026, da rileggere se un decreto successivo cambierà i requisiti. Il foglio riguarda gli interventi con data di inizio lavori dal 6 ottobre 2020.",
+        text: "Nel testo vigente l'articolo 360-ter, commi 6–11, disciplina rate, asseverazioni, controlli ENEA e disposizioni attuative. Il comma 7 richiama il decreto ministeriale 6 agosto 2020; il comma 11 prevede la definizione dei requisiti tecnici, inclusi i massimali specifici, e l’adeguamento del portale. Non è stato pubblicato in questa legge un nuovo valore universale di COP. Il vademecum 2026 è utile per capire la disciplina tecnica precedente, da verificare rispetto al tipo di intervento, alla data e alle regole applicabili nel 2027. Il foglio riguarda gli interventi con data di inizio lavori dal 6 ottobre 2020.",
       },
       {
         type: "p",
-        text: "Il primo requisito è di qualificazione dell'opera, non di marca. L'intervento deve essere sostituzione, integrale o parziale, dell'impianto di climatizzazione invernale esistente, non una nuova installazione. L'immobile, alla data di inizio lavori, deve esistere, essere accatastato o con richiesta di accatastamento in corso, essere in regola con i tributi eventuali, e avere un impianto di climatizzazione invernale. La potenza termica complessiva del nuovo generatore non può superare di oltre il 10% la potenza del generatore sostituito, salvo che l'incremento sia motivato con la verifica dimensionale secondo la norma UNI 12831. Per il generatore unifamiliare combinato, climatizzazione invernale e acqua calda sanitaria, è ammessa una potenza nominale fino a 35 kW.",
+        text: "Nel quadro tecnico descritto dal vademecum ENEA 2026, da verificare per la fattispecie nel 2027, il primo requisito è la qualificazione dell'opera, non la marca: sostituzione integrale o parziale di un impianto di climatizzazione invernale esistente, non una nuova installazione. Il documento indica edificio esistente, accatastamento o domanda in corso, tributi eventualmente dovuti e impianto invernale preesistente. Riporta anche le condizioni di potenza del generatore sostitutivo, con la verifica dimensionale per gli eventuali incrementi oltre il 10%, e una soglia di 35 kW per il generatore unifamiliare combinato. Un’impresa deve far verificare dal tecnico le condizioni effettive, invece di usare questi valori come regole universali di dimensionamento.",
       },
       {
         type: "p",
-        text: "Le soglie di prestazione dipendono dalla data di inizio lavori. Per gli interventi iniziati prima del 4 febbraio 2026 la pompa di calore deve garantire un coefficiente di prestazione (COP o GUE) e, se fa anche il servizio estivo, un indice di efficienza energetica (EER) almeno pari ai valori dell'allegato F al decreto del Ministro dello sviluppo economico 6 agosto 2020. Se la macchina ha un variatore di velocità, quei valori sono ridotti del 5%. Per gli interventi iniziati dal 4 febbraio 2026, oltre a COP, GUE ed EER, il vademecum chiede le condizioni di SCOP, SEER e SPER secondo il decreto legislativo n. 5 del 2026, e la conformità ai requisiti di efficienza stagionale dell'allegato IV al decreto legislativo n. 199 del 2021. Sopra 100 kW di potenza termica utile il sistema di distribuzione va messo a punto ed equilibrato sulle portate. Per la sola sostituzione dello scaldacqua tradizionale con uno scaldacqua a pompa di calore il COP deve essere superiore a 2,6, misurato secondo la UNI EN 16147; dal 4 febbraio 2026 lo scaldacqua deve essere almeno in classe A di efficienza energetica di prodotto.",
+        text: "Il vademecum 2026 distingueva le soglie di prestazione secondo l’inizio dei lavori: COP, GUE ed EER secondo il decreto 6 agosto 2020; dal 4 febbraio 2026 anche SCOP, SEER e SPER e i riferimenti all’efficienza stagionale del decreto legislativo n. 5 del 2026 e dell’allegato IV del decreto legislativo n. 199 del 2021. Riportava condizioni specifiche per le macchine con variatore di velocità, impianti sopra 100 kW e scaldacqua a pompa di calore. Questi sono riferimenti tecnici del documento datato, non l’autorizzazione a dimensionare un impianto in base a un articolo. Le regole applicabili, i parametri e i massimali vanno verificati con un professionista e le istruzioni ufficiali aggiornate.",
       },
       {
         type: "p",
-        text: "Le spese che il vademecum indica come ammissibili sono quelle dell'articolo 5 del decreto 6 agosto 2020: smontaggio e dismissione dell'impianto esistente; fornitura e posa delle apparecchiature termiche, meccaniche, elettriche ed elettroniche; opere idrauliche e murarie necessarie alla sostituzione a regola d'arte; interventi sulla rete di distribuzione, sull'accumulo, sul trattamento dell'acqua, sui controlli e sui sistemi di emissione; prestazioni professionali, compresa la documentazione tecnica. Un listino che mette in detrazione una voce fuori da questo perimetro non trova appoggio nel vademecum, neppure alla luce del voto parlamentare. I decreti che il disegno di legge rinvia potranno ancora fissare massimali di costo per tipologia. Il tetto di 96.000 euro non è una promessa che ogni euro del preventivo entri in detrazione.",
+        text: "Le voci di spesa che il vademecum 2026 richiama dal decreto 6 agosto 2020 comprendono smontaggio e dismissione dell’impianto esistente, apparecchiature e opere necessarie alla sostituzione, interventi sulla distribuzione, accumulo, trattamento acqua, controlli ed emissione, prestazioni professionali e documentazione tecnica. L’articolo 360-ter, commi 7–8 e 11, conserva il riferimento ai requisiti e prevede ulteriori disposizioni. Il limite complessivo di 96.000 euro non è una promessa che ogni euro del preventivo sia ammissibile: qualificare ciascuna voce e i massimali specifici.",
       },
       {
         type: "list",
         items: [
           "Scheda descrittiva all'ENEA: termine ordinario di 90 giorni dalla fine dei lavori, tramite bonusfiscali.enea.it nella sezione Ecobonus dell'anno di conclusione; dal 1° gennaio 2027 occorre distinguere i casi previsti dall'avviso riportato qui sotto. Conservare scheda trasmessa e ricevuta con codice CPID.",
-          "Asseverazione di un tecnico abilitato, ai sensi dell'articolo 8 del decreto 6 agosto 2020, sulla rispondenza ai requisiti e sulla congruità delle spese, con computo metrico. Sotto i 100 kW di potenza nominale al focolare la parte sui requisiti può essere sostituita da una dichiarazione del fornitore, nei casi che il vademecum elenca.",
+          "Asseverazione e documentazione sulla rispondenza ai requisiti e sulla congruità delle spese, secondo la norma applicabile. Il vademecum 2026 contempla dichiarazioni del fornitore soltanto in specifiche fattispecie; verificare con il tecnico abilitato, senza assumere un esonero generalizzato.",
           "Schede tecniche della macchina, dichiarazione di conformità ai sensi del decreto ministeriale 37/2008 e libretto di impianto.",
           "Per chi non è titolare di reddito d'impresa, bonifico bancario o postale con causale, estremi della norma, codice fiscale di chi beneficia della detrazione e dati di fattura e beneficiario. I titolari di reddito d'impresa sono esonerati da quel bonifico e provano la spesa con altra documentazione idonea.",
           "In condominio: delibera, tabella millesimale e attestazione dell'amministratore sulla somma pagata dal condomino. Se paga il detentore: consenso del proprietario.",
@@ -243,7 +245,7 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Il vademecum ricorda anche il perimetro delle opzioni di cessione del credito e di sconto in fattura, rinviando all'articolo 121 del decreto-legge n. 34 del 2020 e alle successive strette dell'articolo 2 del decreto-legge n. 11 del 2023 e dell'articolo 1 del decreto-legge n. 39 del 2024. L'emendamento 4.67 non riapre quelle opzioni per le spese del 2027. Il disegno di legge, nei commi che il dossier riassume, descrive una detrazione in dieci quote. Per un committente senza capienza fiscale il confronto utile, quando l'intervento è fra quelli ammessi, resta un incentivo diretto già disciplinato, come il [Conto termico 3.0](/articolo/conto-termico-3-0-guida-incentivi/). È un altro procedimento, con altri requisiti, e è distinto dal nuovo ecobonus. Non si sommano da soli alla detrazione.",
+        text: "Il vademecum 2026 richiamava anche le restrizioni alle opzioni di cessione del credito e sconto in fattura. La nuova disciplina trattata qui è una detrazione in dieci quote annuali: non riapre in via generale quelle opzioni. Per chi non ha capienza fiscale, una misura distinta da esaminare, quando ne ricorrano le condizioni, può essere il [Conto termico 3.0](/articolo/conto-termico-3-0-guida-incentivi/). È un procedimento diverso, con requisiti e documenti propri; non sommare automaticamente incentivi sulla medesima spesa.",
       },
       {
         type: "h2",
@@ -252,15 +254,15 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Tre confini vanno tenuti distinti nel computo, perché il mercato li mescola nel nome «pompa di calore». Il primo è l'ibrido assemblato in fabbrica, pompa di calore integrata con caldaia a condensazione e concepita dal fabbricante per funzionare in abbinamento. Questa voce è già nella lettera c) del testo base. Il 4.67 non la crea. Il secondo è lo scaldacqua a pompa di calore al posto dello scaldacqua tradizionale, già alla lettera d), con il proprio COP. Il terzo è la sostituzione del generatore invernale con pompa di calore ad alta efficienza o con geotermia a bassa entalpia, che è la frase che l'emendamento vuole anteporre. Un'offerta che chiama «pompa di calore» un ibrido, uno scaldacqua e un generatore autonomo senza tre righe diverse non è leggibile né sul testo base né sull'emendamento.",
+        text: "Tre confini vanno tenuti distinti nel computo, perché il mercato li mescola nel nome «pompa di calore». Il primo è l'ibrido assemblato in fabbrica, pompa di calore integrata con caldaia a condensazione e concepita dal fabbricante per funzionare in abbinamento: lettera c). Il secondo è lo scaldacqua a pompa di calore in sostituzione dello scaldacqua tradizionale: lettera d). Il terzo è la sostituzione dell'impianto invernale con pompa di calore ad alta efficienza o geotermia a bassa entalpia, ora espressa alla lettera c). Un'offerta che li chiama tutti indistintamente pompa di calore non consente il controllo della pertinenza delle singole voci.",
       },
       {
         type: "p",
-        text: "Le caldaie uniche a combustibili fossili restano escluse, nel disegno di legge, sia dall'ecobonus sia dal recupero del patrimonio edilizio. Una proposta che sostituisce una caldaia a gas con un'altra caldaia a gas non trova, in questi articoli, una detrazione da citare per il 2027. Una proposta che sostituisce la caldaia con una pompa di calore ad alta efficienza è esattamente la voce che il 4.67 vuole scrivere. Fra le due non c'è una zona grigia nel testo dell'emendamento: o la macchina è la pompa di calore, o l'ibrido di fabbrica, o lo scaldacqua, oppure è una caldaia fossile unica e resta fuori.",
+        text: "Le caldaie uniche alimentate a combustibili fossili restano escluse sia dall'ecobonus (articolo 360-ter, comma 2, lettera c) sia dal recupero del patrimonio edilizio (articolo 360-quater, comma 1). La sola sostituzione di una caldaia a gas con un'altra caldaia fossile unica non trova in queste disposizioni una detrazione per le spese 2027. La sostituzione con pompa di calore ad alta efficienza rientra invece nell'elenco della prima misura, alle condizioni di legge. Non ricavare l’ammissibilità dalla denominazione commerciale di un apparecchio: verificare configurazione, destinazione e requisiti.",
       },
       {
         type: "p",
-        text: "Il bonus ristrutturazioni del disegno di legge, articolo 360-quater, ha per le spese del 2027 la stessa coppia di aliquote, 36% e 50% alle stesse condizioni di titolarità, entro 96.000 euro di spesa per unità. È un articolo diverso dall'ecobonus e, nel testo base, un tetto diverso quando il lavoro energetico è sulle parti comuni, dove l'ecobonus usa 40.000 euro per unità. La [guida sui bonus edilizi 2026](/articolo/bonus-edilizi-2026-guida-completa/) resta il punto di partenza per le spese di quest'anno, con i tetti di detrazione per tipologia che l'Agenzia pubblica oggi. Non va aggiornata, nel contratto, con aliquote del 2027 senza verificare il provvedimento pubblicato e la sua decorrenza. Il bonus mobili, nel testo base, è un'altra norma ancora: non finanzia la pompa di calore e non allunga il tetto energetico.",
+        text: "Il bonus ristrutturazioni, articolo 360-quater, comma 1, ha per le spese 2027 la stessa coppia di aliquote, 36% e 50% alle condizioni di titolarità e abitazione principale, entro 96.000 euro di spesa per unità. È un articolo diverso dall’ecobonus, che per gli interventi sulle parti comuni ha il limite specifico di 40.000 euro moltiplicato per le unità. La [guida sui bonus edilizi 2026](/articolo/bonus-edilizi-2026-guida-completa/) documenta invece il quadro delle spese del 2026. Per l’arredo degli immobili ristrutturati il comma 2 del 360-quater contiene una detrazione distinta, con presupposti propri: non incrementa il tetto energetico.",
       },
       {
         type: "p",
@@ -289,71 +291,71 @@ export const ecobonus2027PompeCalore: FullArticle[] = [
       },
       {
         type: "p",
-        text: "Per un cantiere su un edificio vincolato le due proposte non si fondono. Una pompa di calore, secondo il testo approvato e da verificare per efficacia, si valuta sull'ecobonus, con aliquote del 36% o del 50%, tetto di spesa e requisiti tecnici. Una spesa di manutenzione, protezione o restauro del bene vincolato, nella ricostruzione storica del 4-bis, resterebbe al 19%, senza tetto di spesa proprio, ma senza più la decurtazione progressiva, il tetto degli oneri e i 440 euro. Il dossier non dice che l'intervento energetico sul vincolato prenda da solo il 19% pieno, né che il restauro prenda l'ecobonus. Sono titoli diversi, soggetti diversi e, nel secondo caso, una certificazione della soprintendenza quando la spesa non è già obbligatoria per legge. Un computo che somma 50% e 19% sulla stessa fattura non ha un appoggio in nessuno dei due dossier.",
+        text: "Per un cantiere su un edificio vincolato i due titoli non si fondono. La sostituzione con pompa di calore si valuta secondo l’articolo 360-ter e i relativi requisiti. Per le spese di manutenzione, protezione e restauro di beni vincolati, la legge n. 242, articolo 1, comma 21, aggiunge invece le spese dell'articolo 14, comma 1, lettera q), del TUIR alle eccezioni dell’articolo 14, comma 10, e dell’articolo 18, comma 4, lettera a), e comma 6, lettera a). È il coordinamento dei tre tagli di reddito discusso nella proposta 4.047: non alza l’aliquota dell’ecobonus. Restano da verificare i presupposti della distinta detrazione del 19%, compresa la documentazione del bene e la necessità delle spese quando richiesta. Non sommare 50% e 19% su una stessa fattura come se si trattasse di un unico bonus.",
       },
       {
         type: "h2",
         id: "cosa-scrivere-nel-preventivo",
-        text: "Cosa può scrivere un preventivo il 18 dicembre",
+        text: "Cosa controllare prima di formulare un preventivo nel 2027",
       },
       {
         type: "p",
-        text: "Il criterio del disegno di legge è l'anno in cui la spesa è sostenuta. Un bonifico disposto entro il 31 dicembre 2026 resta una spesa del 2026: aliquote del 50% o del 36% secondo la pagina dell'Agenzia, detrazione massima di 30.000 euro per questa sostituzione, dieci rate, scheda ENEA e requisiti del vademecum in base alla data di inizio lavori. L'emendamento non migliora, e non peggiora, quel bonifico. Un bonifico del 2027 seguirà la norma in vigore quel giorno. Oggi, su quella pagina, la norma del 2027 è il 36% o il 30%, e la continuità della voce è il dubbio che il Servizio Bilancio ha messo per iscritto. Domani, se disegno di legge ed emendamento saranno legge, la stessa spesa starebbe nell'elenco espresso, al 36% o al 50%, dentro il tetto di spesa.",
+        text: "Il 1 gennaio 2027 la distinzione fra data della spesa e data di fine lavori resta centrale. Per una spesa sostenuta nel 2026 si valuta il regime 2026, con aliquote e tetti allora applicabili; per una spesa documentata sostenuta nel 2027 l’articolo 360-ter utilizza il tetto di spesa e le aliquote appena illustrati. Per la mera prosecuzione di un intervento iniziato in anni precedenti il comma 5 richiede di considerare anche le spese già agevolate. Quando e da chi sia sostenuta la spesa va verificato sul caso concreto, soprattutto per imprese e per pagamenti a cavallo d’anno. Non promettere il 50% sulla sola data del bonifico o sull’intestazione del preventivo.",
       },
       {
         type: "list",
         items: [
           "Separare nel computo le spese con ordine di pagamento nel 2026 e quelle che possono slittare al 2027. Accanto a ogni stato di avanzamento scrivere l'anno di cassa, non solo la fine lavori.",
-          "Qualificare la macchina: pompa di calore ad alta efficienza in sostituzione del generatore, geotermia a bassa entalpia, ibrido assemblato in fabbrica, oppure scaldacqua. Sono quattro righe diverse nel combinato disposto di testo base ed emendamento.",
-          "Distinguere il dossier del 18 dicembre dal testo parlamentare approvato il 29 dicembre. Prima di applicare l'ecobonus 2027 verificare pubblicazione, decorrenza e requisiti; non citare una circolare non disponibile.",
-          "Indicare chi sostiene la spesa e se l'unità è l'abitazione principale del proprietario o del titolare del diritto reale. Senza questi due dati il 50% del disegno di legge non si può promettere.",
-          "Per un lavoro sulle parti comuni, chiedere il numero delle unità dell'edificio prima di citare 40.000 euro. Per un lavoro sulla singola unità, il tetto di spesa del disegno di legge è 96.000 euro, condiviso con le altre voci energetiche ammesse.",
-          "Allegare, come condizioni del beneficio e non come carte facoltative, i requisiti del decreto 6 agosto 2020 e, per i lavori iniziati dal 4 febbraio 2026, i parametri aggiuntivi che il vademecum ENEA collega al decreto legislativo n. 5 del 2026 e all'allegato IV del decreto legislativo n. 199 del 2021.",
-          "Su un bene vincolato, tenere una colonna a parte per le spese della lettera q) dell'articolo 14. La proposta originaria dell'articolo 4-bis riguarda i tagli di reddito; verificare la disposizione pubblicata separatamente. Non trasforma quelle spese in ecobonus.",
+          "Qualificare la macchina: pompa di calore ad alta efficienza in sostituzione del generatore, geotermia a bassa entalpia, ibrido assemblato in fabbrica, oppure scaldacqua. Sono fattispecie distinte nel testo vigente.",
+          "Distinguere il dossier del 18 dicembre, il voto definitivo del 29 e la legge n. 242 pubblicata il 30 dicembre, in vigore dal 1 gennaio. Per la documentazione tecnica verificare le istruzioni ufficiali aggiornate e il caso concreto.",
+          "Indicare chi sostiene la spesa e se l'unità è l'abitazione principale di proprietario o titolare di diritto reale. L’aliquota maggiorata richiede queste e le altre condizioni di spettanza.",
+          "Per le parti comuni verificare le unità dell’edificio prima di citare il moltiplicatore di 40.000 euro. Per una singola unità il limite è 96.000 euro, condiviso con le altre voci ammesse e da verificare residuo in caso di prosecuzione.",
+          "Verificare i requisiti tecnici del decreto 6 agosto 2020 e degli eventuali provvedimenti pertinenti, secondo la data e la tipologia di intervento, con il tecnico abilitato. Il vademecum ENEA 2026 resta una fonte datata, non la certificazione di un nuovo intervento.",
+          "Su un bene vincolato mantenere distinta la detrazione della lettera q) dell'articolo 14: il comma 21 della legge n. 242 interviene sui tagli di reddito, non trasforma queste spese in ecobonus.",
         ],
       },
       {
         type: "p",
-        text: "La scheda del progetto di legge alla Camera, [A.C. 3174-bis](https://www.camera.it/leg19/126?idDocumento=3174-bis&leg=19), documenta il passaggio alla Camera, mentre il resoconto del Senato del 29 dicembre documenta l’approvazione definitiva. I dossier n. 567 e n. 568 sono verifiche istruttorie per i deputati, non il testo vigente. La relazione tecnica dell'emendamento sulle pompe di calore non allega un nuovo gettito perché considera le spese già dentro la base del disegno di legge. Il Servizio Bilancio ha scritto che questo non basta a escludere effetti ulteriori, e ha chiesto chiarimenti. Il preventivo tiene separate la disciplina applicabile al 2026 e le condizioni del 2027 da verificare sul provvedimento pubblicato.",
+        text: "La scheda del progetto di legge alla Camera, [A.C. 3174-bis](https://www.camera.it/leg19/126?idDocumento=3174-bis&leg=19), documenta il passaggio alla Camera, mentre il resoconto del Senato del 29 dicembre documenta l’approvazione definitiva. I dossier n. 567 e n. 568 sono verifiche istruttorie, non il testo di legge. La relazione tecnica dell'emendamento sulle pompe di calore considerava le spese già dentro la base stimata; il Servizio Bilancio chiedeva chiarimenti sugli effetti finanziari. Oggi il riferimento per le spese 2027 è la legge pubblicata. I passaggi parlamentari spiegano perché la voce è stata inserita, ma non costituiscono una prova di ammissibilità della singola spesa.",
       },
       {
         type: "h2",
         id: "conclusione",
-        text: "Conclusione: una voce in più nell'elenco, non una detrazione già spendibile",
+        text: "Conclusione: voce inclusa nella legge, beneficio da verificare sul singolo intervento",
       },
       {
         type: "p",
-        text: "Al 18 dicembre 2026 le pompe di calore ad alta efficienza e la geotermia a bassa entalpia sono scritte, in modo espresso, solo nella proposta. L'emendamento 4.67 le antepone alla lettera c) dell'articolo 360-ter, richiama il comma 286 della legge n. 244 del 2007 e lo mette fra le norme da abrogare perché, per il 2027, l'agevolazione confluirebbe nel nuovo articolo. Le aliquote non cambiano rispetto al resto del disegno di legge: 36%, oppure 50% per il proprietario o il titolare di un diritto reale sull'abitazione principale. Il limite non è più, in quella proposta, una detrazione massima di 30.000 euro riservata all'impianto. È il tetto di spesa di 96.000 euro per unità, o di 40.000 euro per il numero delle unità sulle parti comuni, con una detrazione che su 96.000 euro arriva a 48.000 o a 34.560 euro secondo l'aliquota. I requisiti di macchina, la scheda ENEA e l'asseverazione restano quelli che il vademecum e i commi del disegno di legge già descrivono.",
+        text: "Dal 1 gennaio 2027 la legge n. 242 include espressamente la sostituzione di impianti invernali con pompe di calore ad alta efficienza e geotermia a bassa entalpia nella lettera c) dell’articolo 360-ter, comma 2. Le aliquote delle spese ammesse sono 36%, oppure 50% quando valgono i requisiti di titolarità e abitazione principale; il limite è di spesa, 96.000 euro per unità o 40.000 euro moltiplicato per le unità sulle parti comuni. Le quote sono dieci; la mera prosecuzione tiene conto delle spese anteriori già agevolate. Aliquote e tetti non sostituiscono la verifica delle condizioni del singolo intervento, della congruità delle spese e delle modalità ENEA.",
       },
       {
         type: "p",
-        text: "Nello stesso pacchetto di metà dicembre, l'articolo 4-bis dell'emendamento 4.047 riguarderebbe un'altra detrazione: il 19% per manutenzione, protezione e restauro dei beni vincolati, sganciato dalla riduzione fra 120.000 e 240.000 euro, dal tetto degli oneri sopra 75.000 euro e dalla franchigia di 440 euro sopra 200.000 euro. La relazione tecnica stima 20,2 milioni di spese e circa 2,54 milioni di minore IRPEF l'anno. Il Servizio Bilancio chiede la distribuzione per fasce di reddito prima di considerare chiusa la cifra. La verifica di questa distinta misura va fatta sul testo pubblicato. Il voto definitivo è avvenuto il 29 dicembre, ma al momento dell’aggiornamento del 30 non abbiamo verificato la pubblicazione in Gazzetta. Un cantiere può essere progettato lo stesso: il contratto deve distinguere il testo approvato, la decorrenza effettiva e i requisiti del singolo caso.",
+        text: "La disciplina delle spese per manutenzione, protezione o restauro dei beni vincolati è invece distinta: il comma 21 della legge n. 242 ha recepito il coordinamento con le eccezioni ai limiti di reddito discusso nell'emendamento 4.047. Le stime e le richieste di chiarimento del dossier n. 568 appartengono alla storia della manovra; non dimostrano il beneficio di un singolo cantiere. Per il preventivo è essenziale distinguere l’efficacia della norma oggi dal completamento dei documenti e dall’operatività del portale: l'avviso ENEA del 22 dicembre continua a separare lavori terminati e spese integralmente sostenute nel 2026 dagli interventi con fine lavori o spese nel 2027. Non è una proroga generale.",
       },
     ],
     faqs: [
       {
         q: "L'emendamento 4.67 sulle pompe di calore è già in vigore?",
-        a: "No. Il Servizio Bilancio dello Stato, nel dossier n. 567 del 18 dicembre 2026, scrive che il Governo lo ha presentato nella seduta del 15 dicembre, riferito al disegno di legge di bilancio A.C. 3174-bis. Il testo è nell'allegato della V Commissione del 16 dicembre. La Camera ha approvato il disegno di legge il 22 dicembre; il Senato l'ha approvato definitivamente il 29 dicembre con 107 voti favorevoli e 60 contrari. Al 30 dicembre la pubblicazione in Gazzetta Ufficiale e la decorrenza non sono ancora verificate. Il voto non dimostra l'effettiva applicabilità al caso singolo.",
+        a: "La disposizione è in vigore: la legge 30 dicembre 2026, n. 242, pubblicata il 30 dicembre nella Gazzetta Ufficiale n. 302, supplemento ordinario n. 48, è efficace dal 1 gennaio 2027. Il testo recepisce la sostituzione con pompe di calore ad alta efficienza e geotermia nella lettera c) dell’articolo 360-ter, comma 2. La proposta 4.67 fu presentata il 15 dicembre; il Senato approvò definitivamente il bilancio il 29 dicembre. La vigenza non prova la spettanza per un intervento specifico.",
       },
       {
-        q: "Quale aliquota si applicherebbe a una pompa di calore pagata nel 2027?",
-        a: "Il testo approvato dal Parlamento prevede, nell'articolo 360-ter, 36%, elevata al 50% quando la spesa è del proprietario o del titolare di un diritto reale di godimento sull'abitazione principale. Non c'è un'aliquota speciale e non torna il 65%. A legislazione vigente l'Agenzia indica per il 2027 il 30%, o il 36% sull'abitazione principale.",
+        q: "Quale aliquota si applica a una pompa di calore pagata nel 2027?",
+        a: "L’articolo 360-ter, comma 4, prevede il 36% delle spese ammesse, elevato al 50% quando la spesa è del proprietario o del titolare di un diritto reale di godimento per l’intervento sull’abitazione principale. Non è un'aliquota speciale delle pompe di calore e non torna il 65%. Si applicano gli ulteriori requisiti del caso.",
       },
       {
         q: "Il tetto di 30.000 euro resta o diventa 96.000?",
-        a: "Nel vademecum ENEA aggiornato al 23 settembre 2026 il limite di questa sostituzione è una detrazione massima di 30.000 euro per unità. Il testo approvato include questa voce nell'articolo 360-ter: concorre al limite complessivo di spesa di 96.000 euro per unità; pubblicazione e decorrenza da verificare. Su quella spesa la detrazione massima è 48.000 euro al 50% e 34.560 euro al 36%. Sulle parti comuni il limite è 40.000 euro per il numero delle unità.",
+        a: "Per il 2026 il vecchio vademecum ENEA indica una detrazione massima di 30.000 euro per questa sostituzione. Nel regime 2027 il comma 5 introduce il limite complessivo di spesa di 96.000 euro per unità, o 40.000 euro moltiplicato per il numero delle unità sulle parti comuni. Per la mera prosecuzione conta anche la spesa precedente già agevolata. Sul tetto pieno, 48.000 al 50% e 34.560 al 36% sono valori puramente teorici, prima dei massimali specifici e degli altri requisiti.",
       },
       {
         q: "L'emendamento cambia i requisiti tecnici della pompa di calore?",
-        a: "No. Non sostituisce i commi su asseverazioni, controlli ENEA e decreti attuativi. Il vademecum ENEA chiede la sostituzione di un impianto esistente, il limite di potenza e, dal 4 febbraio 2026, anche SCOP, SEER e SPER secondo il decreto legislativo n. 5 del 2026 e l'efficienza stagionale dell'allegato IV al decreto legislativo n. 199 del 2021, oltre ai valori del decreto 6 agosto 2020. La scheda segue il termine ordinario di 90 giorni dalla fine lavori. L'avviso ENEA del 22 dicembre, richiamato nel testo, precisa quali schede il portale accetta dal 1° gennaio 2027 mentre si attende l'aggiornamento: verificare la propria combinazione di fine lavori e spese. Non stabilisce un nuovo termine generale.",
+        a: "La legge non introduce un valore unico di prestazione per tutte le pompe di calore. L’articolo 360-ter richiama il decreto 6 agosto 2020, prevede asseverazioni e controlli e ulteriori disposizioni attuative; il comma 8, lettera b), esenta gli interventi della lettera c) dall’attestato energetico ivi previsto, non dagli altri requisiti. Consultare le istruzioni tecniche ENEA applicabili. Il termine ordinario della scheda è 90 giorni dalla fine lavori; l'avviso ENEA del 22 dicembre precisa quali schede ammette il portale dal 1 gennaio in attesa di aggiornamento, senza stabilire una nuova scadenza generale.",
       },
       {
         q: "Cosa cambia per gli immobili vincolati?",
-        a: "È un altro emendamento, il 4.047, esaminato nel dossier n. 568. L'articolo 4-bis escluderebbe la detrazione del 19% per manutenzione, protezione e restauro dei beni vincolati dalla riduzione fra 120.000 e 240.000 euro di reddito, dal tetto degli oneri sopra 75.000 euro e dalla diminuzione di 440 euro sopra 200.000 euro. Non è l'ecobonus e non alza l'aliquota delle pompe di calore. Questa è la ricostruzione del dossier di dicembre, distinta dall'ecobonus: verificare separatamente il testo promulgato e la decorrenza.",
+        a: "Il comma 21 della legge n. 242 aggiunge la categoria di spese dell'articolo 14, comma 1, lettera q), del TUIR, relative ai beni vincolati, alle eccezioni dei tagli di reddito nei commi 10 dell’articolo 14 e 4, lettera a), e 6, lettera a), dell’articolo 18. È la distinta detrazione del 19% per le spese di manutenzione, protezione e restauro qualificate, non l'ecobonus delle pompe di calore. I presupposti e la documentazione restano da accertare separatamente.",
       },
       {
         q: "Un bonifico di dicembre 2026 segue l'emendamento?",
-        a: "No. Le regole nuove del disegno di legge riguardano le spese sostenute nel 2027. Un pagamento del 2026 resta nel regime che l'Agenzia e il vademecum ENEA descrivono per quest'anno, con detrazione massima di 30.000 euro per questa sostituzione. Un pagamento del 2027 seguirà la norma in vigore in quel momento.",
+        a: "No. La nuova disciplina temporanea riguarda le spese documentate sostenute nel 2027; i pagamenti del 2026 seguono il regime allora applicabile. Per la mera prosecuzione di interventi iniziati prima del 2027, il nuovo limite di spesa tiene conto anche delle spese precedentemente agevolate. Verificare la concreta imputazione delle spese e la distinta data di fine lavori.",
       },
     ],
     tags: [
